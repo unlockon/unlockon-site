@@ -313,7 +313,7 @@ header nav a{color:#2b4a4e} header nav a:hover{color:#0E9C99}
 .hero::before{background:radial-gradient(circle,rgba(34,184,207,.16),rgba(34,184,207,0) 62%)}
 .hero::after{background:radial-gradient(circle,rgba(15,163,160,.12),rgba(15,163,160,0) 62%)}
 .hero h1 em{color:#0E9C99}
-.hero p.sub{color:#3f5559} .hero p.sub b{color:#0B2E33}
+.hero p.sub{color:#3f5559} .hero p.sub b{color:#0E8C8A}
 .inds-chip li{color:#2b4a4e;border-color:#bfdcd9;background:#fff}
 .newad{color:#0B2E33}
 .hero .btn.g{border-color:#0B2E33;color:#0B2E33}
@@ -347,7 +347,8 @@ header nav a{color:#2b4a4e} header nav a:hover{color:#0E9C99}
   .inds{grid-template-columns:1fr 1fr}
   .page{aspect-ratio:auto;padding-bottom:48px}
   .sp{display:inline}
-  .sbar{display:block;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);box-shadow:0 -4px 16px rgba(0,0,0,.08)}
+  .sbar{display:block;transform:translateY(110%);transition:transform .25s ease;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);box-shadow:0 -4px 16px rgba(0,0,0,.08)}
+  .sbar.on{transform:none}
   .sbar a{display:block;text-align:center;background:var(--ograd);color:#fff;font-weight:900;text-decoration:none;border-radius:999px;padding:13px}
   footer{padding-bottom:96px}
 }
@@ -397,7 +398,6 @@ header nav a{color:#2b4a4e} header nav a:hover{color:#0E9C99}
     <div>
       <div class="for"><span class="fl">FOR</span><span class="ft">個人向け・高単価で、<br>面談を経て成約する商材の会社さまへ</span></div>
       <h1>欲しい顧客を、<br><em>適正なCPAで</em>獲得する<br>仕組みをつくる。</h1>
-      <p class="sub">狙う顧客に合わせた<b>診断コンテンツ</b>を企画し、<b>広告・LINE・予約</b>までの導線を設計。<br>リードの件数ではなく、<b>「誰を何円で獲得し、成約につながったか」</b>まで追って改善します。</p>
       <svg class="fv-illu fv-illu-sp" viewBox="0 0 560 150" role="img" aria-label="広告から診断・LINE・予約・面談までつながるイメージ">
   <defs><linearGradient id="fvg2" x1="0" x2="1"><stop offset="0" stop-color="#0E9C99"/><stop offset="1" stop-color="#22B8CF"/></linearGradient></defs>
   <path d="M52 70 C 80 30, 110 30, 132 60 C 170 110, 220 20, 270 62 S 360 112, 390 66 S 470 18, 502 70" fill="none" stroke="#9CCFCB" stroke-width="2.5" stroke-dasharray="6 7" stroke-linecap="round"/>
@@ -446,6 +446,8 @@ header nav a{color:#2b4a4e} header nav a:hover{color:#0E9C99}
     <text x="50" y="124">広告</text><text x="162" y="142">診断</text><text x="280" y="112">LINE</text><text x="390" y="118">予約</text><text x="514" y="128">面談・成約</text>
   </g>
 </svg>
+      <p class="sub">狙う顧客に合わせた<b>診断コンテンツ</b>を企画し、<b>広告・LINE・予約</b>までの導線を設計。<br>リードの件数ではなく、<b>「誰を何円で獲得し、成約につながったか」</b>まで追って改善します。</p>
+      
       <ul class="inds-chip"><li>投資用不動産</li><li>保険代理店</li><li>資産運用・IFA</li><li>住宅売買・注文住宅</li><li>自由診療</li><li>スクール</li><li>ほか高単価商材</li></ul>
       <p class="newad"><i>✓</i>広告をまだ出したことがない会社さまも対象です。媒体選び・予算の決め方から一緒に始めます。</p>
       <div class="cta-row">
@@ -839,5 +841,13 @@ header nav a{color:#2b4a4e} header nav a:hover{color:#0E9C99}
   </div>
 </footer>
 <div class="sbar"><a href="https://docs.google.com/forms/d/e/1FAIpQLScr0qs4FmNU3PDeHApabsbFEbv1v2HXzuLQebowi0GBQObMBw/viewform" target="_blank" rel="noopener">無料のUNLOCK集客診断を受ける</a></div>
+<script>
+(function(){var bar=document.querySelector('.sbar'),cta=document.querySelector('.hero .cta-row'),fin=document.querySelector('.final');
+if(!bar||!cta||!('IntersectionObserver' in window)){if(bar)bar.classList.add('on');return;}
+var heroVis=true,finVis=false;function u(){bar.classList.toggle('on',!heroVis&&!finVis);}
+new IntersectionObserver(function(e){heroVis=e[0].isIntersecting||e[0].boundingClientRect.top>0;u();}).observe(cta);
+if(fin)new IntersectionObserver(function(e){finVis=e[0].isIntersecting;u();}).observe(fin);})();
+</script>
+
 </body>
 </html>
