@@ -448,3 +448,7 @@ a{color:inherit}
 .todo li.dn span{color:#9aa0ac;text-decoration:line-through}
 @media(max-width:640px){.fvwin .w2{grid-template-columns:1fr}}
 .todo li span{flex:1}.todo li em{font-style:normal;flex:none}.todo li{align-items:center}.todo li i{margin-top:0;display:grid;place-items:center}.todo li.dn i:after{position:static}
+/* 30項目の分野見出しを紫に */
+.gh{background:var(--v);color:#fff;border-bottom:none}
+.gh span{color:var(--y)}
+.gx{border-top:none}
