@@ -549,3 +549,18 @@ a{color:inherit}
 .scn2{margin:6px 0 0;font-size:11.5px;color:var(--sub);line-height:1.5}
 mark.tbc{background:#FFE14D;color:#16181D;padding:0 3px;border-radius:3px}
 .fin .tl2{margin:18px 0 0}.fv .note{font-size:13px;color:#c3c0d2}
+/* 11/30 配色：深紫×黄（墨の面を深紫に） */
+:root{--dp:#241653;--dph:#1E1446}
+.hdr{background:rgba(30,20,70,.96)}
+.brand span{color:#b9b0e0}
+.fv{background:var(--dp)}
+.fv:before{background:radial-gradient(circle,rgba(140,110,255,.55) 0%,rgba(140,110,255,0) 68%)}
+.fv .lead{color:#ddd6f7}
+.for{background:rgba(255,255,255,.14);color:#fff}
+.eq span{background:rgba(255,255,255,.12);box-shadow:none}
+.eq span small{color:#d9d2ff}
+.fv .note,.fvwin .sample{color:#c9c1ea}
+.fvwin .win{border-color:#3a2d74}
+.sec.dk,.osr,.ft{background:var(--dp)}
+.ft{color:#bdb5dc}
+.sbar{background:rgba(30,20,70,.96)}
