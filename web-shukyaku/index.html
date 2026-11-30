@@ -1,0 +1,740 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WEB集客支援｜株式会社UNLOCK ON</title>
+<meta name="description" content="個人向け・高単価で、面談を経て成約する商材のためのWEB集客支援。診断コンテンツ×広告×LINEで、狙った顧客を適正なCPAで獲得する仕組みを、企画から予約まで設計します。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="WEB集客支援｜UNLOCK ON">
+<meta property="og:url" content="https://unlockon.jp/web-shukyaku/">
+<link rel="icon" href="../assets/UNLOCKON_icon_white-bg.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0B2E33; --navy2:#06201F; --ink:#12262A; --sub:#55666A; --line:#DCE6E6; --bg:#F3F7F7;
+  --blue:#0E8C8A; --cyan:#22B8CF; --bl:#E3F4F3;
+  --ac:#0FA3A0; --acl:#DDF3F1; --acm:#7FE6DA; --agrad:linear-gradient(100deg,#0E9C99 0%,#22B8CF 100%);
+  --or:#E0701F; --or2:#E37524; --orl:#FCEBDD; --orm:#7FE6DA;
+  --grad:linear-gradient(90deg,#0B2E33 0%,#0E8C8A 100%);
+  --ograd:linear-gradient(100deg,#E0701F 0%,#E37524 100%);
+  --w:1120px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Noto Sans JP",sans-serif;color:var(--ink);background:#fff;font-size:16px;line-height:1.8;-webkit-font-smoothing:antialiased}
+img{max-width:100%}
+a{color:inherit}
+.num{font-family:"Montserrat","Noto Sans JP",sans-serif;font-feature-settings:"tnum"}
+.in{max-width:var(--w);margin:0 auto;padding:0 24px}
+section{padding:96px 0}
+.eyebrow{font-family:Montserrat,"Noto Sans JP";font-size:13px;letter-spacing:.18em;font-weight:700;color:var(--blue);display:flex;align-items:center;gap:12px}
+.eyebrow::before{content:"";width:32px;height:2px;background:var(--grad)}
+h2.ttl{font-size:clamp(24px,3.4vw,34px);line-height:1.5;color:var(--navy);font-weight:900;margin-top:12px;letter-spacing:.01em}
+h2.ttl em{font-style:normal;color:var(--ac)}
+.lead{color:var(--sub);margin-top:16px;max-width:760px}
+.note{font-size:12.5px;color:var(--sub);line-height:1.7}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:2px 10px;border-radius:4px}
+.tag.s{background:var(--orl);color:var(--or)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;font-weight:900;border-radius:999px;padding:16px 32px;font-size:16px;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.o{background:var(--ograd);color:#fff;box-shadow:0 8px 24px rgba(232,121,47,.35)}
+.btn.g{border:1.5px solid rgba(255,255,255,.5);color:#fff}
+.btn.n{border:1.5px solid var(--navy);color:var(--navy)}
+.btn small{font-weight:500;font-size:12px;opacity:.9}
+.btn .ar{width:8px;height:8px;border-top:2px solid currentColor;border-right:2px solid currentColor;transform:rotate(45deg)}
+
+/* header */
+header.top{position:sticky;top:0;z-index:50;background:rgba(11,46,51,.96);backdrop-filter:blur(8px);color:#fff}
+header.top .in{display:flex;align-items:center;height:64px;gap:24px}
+.logo{text-decoration:none;display:flex;align-items:center;gap:10px;white-space:nowrap}
+.logo b{font-size:17px;font-weight:900;letter-spacing:.04em}
+.logo span{display:flex;align-items:center;gap:6px;font-family:Montserrat;font-size:11px;color:#aebbd3}
+.logo img{height:14px;width:auto}
+header nav{margin-left:auto;display:flex;gap:22px;font-size:13.5px}
+header nav a{text-decoration:none;color:#d5deec}
+header nav a:hover{color:#fff}
+header .btn{padding:9px 18px;font-size:13.5px}
+
+/* hero */
+.hero{background:var(--navy);color:#fff;padding:72px 0 88px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;right:-220px;top:-260px;width:720px;height:720px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.07),rgba(255,255,255,0) 62%)}
+.hero::after{content:"";position:absolute;left:-200px;bottom:-320px;width:640px;height:640px;border-radius:50%;background:radial-gradient(circle,rgba(34,184,207,.18),rgba(232,121,47,0) 62%)}
+.hero .in{position:relative;z-index:1;display:grid;grid-template-columns:1.12fr .88fr;gap:56px;align-items:center}
+.hero .eyebrow{color:#7FE6DA}
+.hero h1{font-size:clamp(30px,4.6vw,50px);line-height:1.38;font-weight:900;margin-top:22px;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:#4FE3D2}
+.hero p.sub{margin-top:20px;color:#c9d4e6;font-size:17px}
+.hero p.sub b{color:#fff}
+.for{display:inline-flex;align-items:stretch;border-radius:8px;overflow:hidden;background:#fff;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.for .fl{background:var(--agrad);color:#fff;font-family:Montserrat;font-weight:800;font-size:13px;letter-spacing:.14em;padding:10px 14px;display:flex;align-items:center}
+.for .ft{color:var(--navy);font-weight:900;font-size:clamp(15px,1.7vw,19px);padding:9px 18px;line-height:1.5;display:flex;align-items:center}
+.inds-chip{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.inds-chip li{font-size:13px;color:#dfe6f1;border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:3px 12px}
+.hero .cta-row .btn{padding:16px 22px}
+.hero .cta-row{margin-top:32px;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.hero .cta-note{font-size:12.5px;color:#aebbd3;margin-top:12px}
+
+/* report mock (hero) */
+.mock{background:#fff;color:var(--ink);border-radius:16px;padding:26px 26px 22px;box-shadow:0 24px 60px rgba(0,0,0,.4);position:relative}
+.mock::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:var(--ograd);border-radius:16px 16px 0 0}
+.mock .mt{display:flex;justify-content:space-between;align-items:center;font-size:12.5px;color:var(--sub);font-weight:700}
+.mock .score{display:flex;align-items:baseline;gap:8px;margin-top:10px}
+.mock .score b{font-family:Montserrat;font-size:56px;font-weight:800;color:var(--navy);line-height:1}
+.mock .score span{font-size:13px;color:var(--sub)}
+.mock .score em{font-style:normal;margin-left:auto;background:var(--navy);color:#fff;font-family:Montserrat;font-weight:700;font-size:13px;padding:3px 10px;border-radius:5px}
+.bars{margin-top:16px;display:grid;gap:9px}
+.bar{display:grid;grid-template-columns:104px 1fr 30px;align-items:center;gap:10px;font-size:13px}
+.bar .tr{height:9px;background:#eef1f5;border-radius:5px;overflow:hidden}
+.bar .tr i{display:block;height:100%;background:#9fb3cf;border-radius:5px}
+.bar.low .tr i{background:var(--or)}
+.bar.low{color:var(--or);font-weight:700}
+.bar .v{font-family:Montserrat;font-weight:700;text-align:right}
+.mock .gap{margin-top:16px;border-top:1px dashed #d5dbe4;padding-top:14px;font-size:13px}
+.mock .gap b{color:var(--or)}
+.mock .gap .yen{display:block;font-size:26px;font-weight:900;color:var(--or);margin-top:2px;line-height:1.3}
+.mock .cap{font-size:11.5px;color:var(--sub);margin-top:8px}
+
+/* problems */
+.probs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.probs div{background:var(--bg);border-radius:12px;padding:22px 22px 20px;position:relative}
+.probs div::before{content:"";position:absolute;left:22px;top:0;width:32px;height:3px;background:var(--grad)}
+.probs b{display:block;color:var(--navy);font-size:16.5px;line-height:1.55}
+.probs p{font-size:13.5px;color:var(--sub);margin-top:6px;line-height:1.7}
+
+.newad{margin-top:14px;font-size:14px;color:#fff;font-weight:700;display:flex;gap:8px;align-items:flex-start}
+.newad i{font-style:normal;flex:none;width:20px;height:20px;border-radius:50%;background:var(--agrad);font-size:12px;display:flex;align-items:center;justify-content:center;margin-top:2px}
+.pgrp{display:grid;grid-template-columns:1fr 2fr;gap:24px;margin-top:40px}
+.pgrp h3{font-size:15px;color:var(--navy);margin-bottom:12px;display:flex;align-items:center;gap:10px}
+.pgrp h3 span{font-size:12px;background:var(--navy);color:#fff;padding:2px 10px;border-radius:4px}
+.pgrp .new h3 span{background:var(--agrad)}
+.pgrp .probs{margin-top:0}
+.pgrp .new .probs div::before{background:var(--agrad)}
+.pgrp .new .probs{grid-template-columns:1fr}
+.pgrp .run .probs{grid-template-columns:1fr 1fr}
+/* approach funnel */
+.bg{background:var(--bg)}
+.funnel{margin-top:40px;display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.funnel div{background:#fff;padding:18px 6px 16px;text-align:center;font-weight:700;color:var(--navy);font-size:14px;line-height:1.4;clip-path:polygon(0 0,calc(100% - 12px) 0,100% 50%,calc(100% - 12px) 100%,0 100%,12px 50%)}
+.funnel div:first-child{clip-path:polygon(0 0,calc(100% - 12px) 0,100% 50%,calc(100% - 12px) 100%,0 100%)}
+.funnel div.k{background:var(--navy);color:#fff}
+.funnel small{display:block;font-weight:500;font-size:11px;color:var(--sub);margin-top:2px}
+.funnel div.k small{color:#7FE6DA}
+.fscope{display:grid;grid-template-columns:5fr 2fr;gap:6px;margin-top:8px;font-size:12px;text-align:center}
+.fscope span{border-top:2px solid var(--blue);padding-top:6px;color:var(--blue);font-weight:700}
+.fscope span+span{border-color:#9fb3cf;color:var(--sub)}
+.pts{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+.pts>div{background:#fff;border-radius:12px;padding:26px 24px;border:1px solid var(--line)}
+.pts .n{font-family:Montserrat;font-weight:800;font-size:28px;line-height:1;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.pts b{display:block;font-size:18px;color:var(--navy);margin-top:12px;line-height:1.5}
+.pts p{font-size:14px;color:var(--sub);margin-top:8px;line-height:1.75}
+
+/* target section */
+.tgrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;margin-top:40px;align-items:start}
+.conds{display:grid;gap:12px}
+.conds>div{display:flex;gap:14px;align-items:flex-start;padding:16px 18px;border-radius:10px;background:var(--bg)}
+.conds i{flex:none;width:26px;height:26px;border-radius:50%;background:var(--grad);color:#fff;font-style:normal;font-family:Montserrat;font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center;margin-top:2px}
+.conds b{display:block;color:var(--navy);font-size:16px}
+.conds span{font-size:13.5px;color:var(--sub)}
+.inds{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.inds div{border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.inds b{display:block;font-size:14.5px;color:var(--navy);line-height:1.45}
+.inds span{display:block;font-size:12px;color:var(--sub);margin-top:2px}
+.inds div.p{border-color:rgba(31,107,255,.4);background:var(--bl)}
+.inds-h{font-weight:700;color:var(--navy);margin-bottom:12px;font-size:15px}
+
+/* ROI */
+.roi-types{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.roi-types>div{border-radius:12px;padding:24px;background:#fff;border:1px solid var(--line);position:relative}
+.roi-types>div.m{border:2px solid var(--blue)}
+.roi-types .lb{font-size:12px;font-weight:700;color:var(--sub)}
+.roi-types>div>b{display:block;font-size:20px;color:var(--navy);margin-top:6px;line-height:1.45}
+.roi-types p b{color:var(--navy)}
+.roi-types .f{display:inline-block;margin-top:10px;font-size:13px;background:var(--bg);border-radius:6px;padding:4px 10px;color:var(--navy);font-weight:700}
+.roi-types p{font-size:13.5px;color:var(--sub);margin-top:10px;line-height:1.75}
+.ex{margin-top:28px;background:#fff;border-radius:14px;border:1px solid var(--line);overflow:hidden}
+.ex-h{display:flex;align-items:center;gap:12px;padding:18px 24px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.ex-h h3{font-size:18px;color:var(--navy)}
+.ex-h .tag{margin-left:auto}
+.ex-b{padding:24px}
+.calc{display:grid;grid-template-columns:repeat(4,1fr);gap:0;align-items:stretch}
+.calc>div{padding:16px 14px;text-align:center;position:relative}
+.calc>div+div::before{content:"";position:absolute;left:-7px;top:50%;width:12px;height:12px;border-top:2px solid var(--cyan);border-right:2px solid var(--cyan);transform:translateY(-50%) rotate(45deg)}
+.calc .k{font-size:12.5px;color:var(--sub);font-weight:700}
+.calc .v{font-family:Montserrat;font-weight:800;font-size:28px;color:var(--navy);line-height:1.2;margin-top:6px}
+.calc .v small{font-size:14px;font-family:"Noto Sans JP";font-weight:700;margin-left:2px}
+.calc .d{font-size:12px;color:var(--sub);margin-top:4px;line-height:1.5}
+.calc>div.hl{background:var(--bl);border-radius:10px}
+.calc>div.hl .v{color:var(--blue)}
+table.cmp{width:100%;border-collapse:collapse;font-size:14.5px}
+table.cmp th,table.cmp td{padding:12px 14px;text-align:right;border-bottom:1px solid var(--line)}
+table.cmp th:first-child,table.cmp td:first-child{text-align:left}
+table.cmp thead th{font-size:12.5px;color:var(--sub);font-weight:700;background:var(--bg)}
+table.cmp td{font-family:Montserrat,"Noto Sans JP";font-weight:600}
+table.cmp tr.key td{background:var(--bl);color:var(--navy);font-weight:800}
+table.cmp td.win{color:var(--blue)}
+.ex-msg{margin-top:16px;padding:14px 18px;border-left:3px solid var(--blue);background:var(--bg);font-size:14.5px;border-radius:0 8px 8px 0}
+.ex-msg b{color:var(--navy)}
+.ex-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.ltv{display:grid;gap:10px}
+.ltv div{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px dashed var(--line);padding:8px 0;font-size:14.5px}
+.ltv div b{white-space:nowrap;font-family:Montserrat;font-size:20px;color:var(--navy)}
+.ltv div.t b{color:var(--blue);font-size:26px}
+
+/* report sample */
+.rep{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:40px}
+.page{background:#fff;border-radius:6px;box-shadow:0 14px 40px rgba(15,31,61,.14);padding:30px 30px 24px;position:relative;overflow:hidden;font-size:13px;line-height:1.65;aspect-ratio:1/1.414}
+.page::after{content:"見本・数字はサンプル";position:absolute;right:-48px;top:26px;transform:rotate(35deg);background:var(--or);color:#fff;font-weight:900;font-size:12px;padding:5px 56px;letter-spacing:.06em}
+.page .ph{display:flex;flex-direction:column;margin-right:84px;font-size:10.5px;color:var(--sub);border-bottom:1px solid var(--line);padding-bottom:8px}
+.page .pn{font-family:Montserrat;font-weight:800;color:var(--or);font-size:12px;letter-spacing:.12em;margin-top:16px}
+.page h4{font-size:19px;color:var(--navy);line-height:1.45;margin-top:4px}
+.page h4 em{font-style:normal;color:var(--or)}
+.page .bars{margin-top:14px}
+.page .bar{grid-template-columns:96px 1fr 28px;font-size:12px}
+.page .box{margin-top:14px;border-radius:8px;background:var(--bg);padding:12px 14px}
+.page .box .k{font-size:11px;color:var(--sub);font-weight:700}
+.page .box b{display:block;color:var(--navy);font-size:15px}
+.page .box b.o{color:var(--or)}
+.page .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.page .eq{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:6px;align-items:center;margin-top:12px;text-align:center}
+.page .eq div{background:var(--bg);border-radius:6px;padding:8px 4px}
+.page .eq .k{font-size:10.5px;color:var(--sub)}
+.page .eq b{display:block;font-family:Montserrat;font-size:17px;color:var(--navy)}
+.page .eq i{font-style:normal;color:var(--sub);font-weight:700}
+.page .res{margin-top:10px;background:var(--navy);color:#fff;border-radius:8px;padding:12px 14px;display:flex;justify-content:space-between;align-items:center}
+.page .res b{font-size:20px;font-family:Montserrat}
+.page table{width:100%;border-collapse:collapse;font-size:11.5px;margin-top:12px}
+.page th,.page td{border-bottom:1px solid var(--line);padding:6px 6px;text-align:left;vertical-align:top}
+.page th{color:var(--sub);font-weight:700;background:var(--bg);white-space:nowrap}
+.page td:first-child{white-space:nowrap}
+.page td.p{color:var(--or);font-weight:700;white-space:nowrap}
+.page .pf{position:absolute;left:30px;right:30px;bottom:16px;font-size:10px;color:var(--sub);border-top:1px solid var(--line);padding-top:6px}
+.rep-get{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+.rep-get div{border-top:2px solid var(--ac);padding-top:12px}
+.rep-get b{display:block;color:var(--navy);font-size:16px}
+.rep-get p{font-size:13.5px;color:var(--sub);margin-top:4px}
+
+/* diag CTA */
+.diag{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.diag::before{content:"";position:absolute;right:-200px;top:-200px;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,rgba(34,184,207,.22),rgba(240,122,26,0) 62%)}
+.diag .in{position:relative;z-index:1}
+.diag .eyebrow{color:var(--acm)}
+.diag .eyebrow::before{background:var(--agrad)}
+.diag h2.ttl{color:#fff}
+.diag .lead{color:#c9d4e6}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}
+.steps div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:22px}
+.steps i{font-style:normal;font-family:Montserrat;font-weight:800;font-size:12px;letter-spacing:.16em;color:var(--acm)}
+.steps b{display:block;font-size:18px;margin-top:4px}
+.steps p{font-size:13.5px;color:#c9d4e6;margin-top:6px}
+.diag .cta-row{margin-top:36px;display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+.diag .badges{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px}
+.diag .badges span{border:1px solid var(--acm);color:#CFF7F2;font-size:13px;font-weight:700;padding:3px 12px;border-radius:999px}
+
+/* service */
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.svc>div{background:#fff;border-radius:12px;padding:24px 22px;border:1px solid var(--line)}
+.svc .n{font-family:Montserrat;font-weight:800;color:var(--blue);font-size:13px;letter-spacing:.12em}
+.svc b{display:block;font-size:17px;color:var(--navy);margin-top:6px}
+.svc ul{margin-top:10px;list-style:none;font-size:13.5px;color:var(--sub)}
+.svc li{padding-left:14px;position:relative;line-height:1.7}
+.svc li::before{content:"";position:absolute;left:0;top:.7em;width:6px;height:6px;border-radius:50%;background:var(--cyan)}
+.isopt{margin-top:20px;background:#fff;border:2px solid var(--ac);border-radius:14px;padding:26px 28px;display:grid;grid-template-columns:1fr 1.5fr;gap:28px;align-items:start}
+.isopt .tg{display:inline-block;background:var(--agrad);color:#fff;font-size:12px;font-weight:900;padding:2px 10px;border-radius:4px}
+.isopt h3{font-size:21px;color:var(--navy);margin-top:8px;line-height:1.45}
+.isopt>div>p{font-size:14px;color:var(--sub);margin-top:8px}
+.isopt ol{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.isopt li{background:var(--bg);border-radius:10px;padding:12px 14px;font-size:13.5px;color:var(--sub);line-height:1.6}
+.isopt li b{display:block;color:var(--navy);font-size:15px}
+.isopt .nt{grid-column:1/-1;font-size:12.5px;color:var(--sub);border-top:1px dashed var(--line);padding-top:12px}
+.flow6{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:28px}
+.flow6 div{border-top:3px solid var(--navy);padding-top:10px}
+.flow6 div:nth-child(n+5){border-color:var(--blue)}
+.flow6 i{font-style:normal;font-family:Montserrat;font-weight:800;font-size:12px;color:var(--blue);letter-spacing:.1em}
+.flow6 b{display:block;font-size:14.5px;color:var(--navy);line-height:1.45;margin-top:2px}
+.flow6 span{display:block;font-size:12px;color:var(--sub);margin-top:4px;line-height:1.55}
+.deliv{margin-top:28px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.deliv>div{background:var(--bg);border-radius:12px;padding:22px}
+.deliv b{color:var(--navy);font-size:16px}
+.deliv p{font-size:13.5px;color:var(--sub);margin-top:6px}
+
+/* price */
+.price{margin-top:40px;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.pc{border-radius:14px;padding:28px;border:1px solid var(--line);background:#fff}
+.pc.m{border:2px solid var(--blue)}
+.pc .k{font-size:13px;font-weight:700;color:var(--sub)}
+.pc .v{font-family:Montserrat;font-weight:800;font-size:44px;color:var(--navy);line-height:1.2;margin-top:4px}
+.pc .v small{font-size:16px;font-family:"Noto Sans JP";font-weight:700;margin-left:4px}
+.pc p{font-size:14px;color:var(--sub);margin-top:8px}
+table.opt{width:100%;border-collapse:collapse;margin-top:20px;font-size:14.5px}
+table.opt th,table.opt td{padding:13px 16px;border-bottom:1px solid var(--line);text-align:left}
+table.opt th{width:34%;color:var(--navy);background:var(--bg)}
+
+/* profile */
+.prof{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;margin-top:40px;align-items:start}
+.prof .nm{background:var(--navy);color:#fff;border-radius:14px;padding:28px}
+.prof .nm .r{font-size:13px;color:#7FE6DA;font-weight:700}
+.prof .nm b{display:block;font-size:26px;margin-top:4px}
+.prof .nm p{font-size:13.5px;color:#c9d4e6;margin-top:10px}
+.career{display:grid;gap:14px}
+.career>div{display:grid;grid-template-columns:40px 1fr;gap:14px;align-items:start;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.career i{font-style:normal;font-family:Montserrat;font-weight:800;color:var(--blue);font-size:22px;line-height:1.3}
+.career b{color:var(--navy);display:block}
+.career span{font-size:14px;color:var(--sub)}
+
+/* faq */
+.faq{margin-top:36px;display:grid;gap:12px}
+.faq details{background:#fff;border-radius:10px;border:1px solid var(--line);padding:18px 22px}
+.faq summary{font-weight:700;color:var(--navy);cursor:pointer;list-style:none;display:flex;gap:12px}
+.faq summary::before{content:"Q";font-family:Montserrat;font-weight:800;color:var(--blue)}
+.faq summary::-webkit-details-marker{display:none}
+.faq details p{margin-top:10px;padding-left:24px;font-size:14.5px;color:var(--sub)}
+
+/* final + footer */
+.final{background:var(--navy);color:#fff;text-align:center;padding:72px 0}
+.final h2{font-size:clamp(22px,3vw,30px);font-weight:900;line-height:1.5}
+.final p{margin-top:10px;color:#fff3e8}
+.final .btn{margin-top:28px;background:var(--ograd);color:#fff;box-shadow:0 8px 24px rgba(232,121,47,.35)}
+.final .sub2{margin-top:16px;font-size:13px}
+.final .sub2 a{color:#fff}
+footer{background:var(--navy);color:#aebbd3;padding:40px 0 32px;font-size:13px}
+footer .in{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between}
+footer b{color:#fff;font-size:15px}
+footer .cp{width:100%;border-top:1px solid rgba(255,255,255,.12);padding-top:16px;font-size:12px}
+.sp{display:none}
+.sbar{display:none}
+
+/* FV：ホワイト×ティール（11/30 決定） */
+header.top{background:rgba(255,255,255,.96);color:#0B2E33;border-bottom:1px solid #e1eceb}
+header nav a{color:#2b4a4e} header nav a:hover{color:#0E9C99}
+.logo span{color:#55666A}
+.hero{background:linear-gradient(180deg,#EEF8F7 0%,#FFFFFF 100%);color:#0B2E33}
+.hero::before{background:radial-gradient(circle,rgba(34,184,207,.16),rgba(34,184,207,0) 62%)}
+.hero::after{background:radial-gradient(circle,rgba(15,163,160,.12),rgba(15,163,160,0) 62%)}
+.hero h1 em{color:#0E9C99}
+.hero p.sub{color:#3f5559} .hero p.sub b{color:#0B2E33}
+.inds-chip li{color:#2b4a4e;border-color:#bfdcd9;background:#fff}
+.newad{color:#0B2E33}
+.hero .btn.g{border-color:#0B2E33;color:#0B2E33}
+.hero .cta-note{color:#55666A}
+.for{border:1px solid #d5e9e7;box-shadow:0 6px 18px rgba(11,46,51,.10)}
+.mock{box-shadow:0 20px 50px rgba(11,46,51,.16)}
+
+@media (max-width:960px){
+  section{padding:72px 0}
+  header nav{display:none}
+  header .in{justify-content:space-between}
+  .hero{padding:48px 0 64px}
+  .hero .in,.tgrid,.prof{grid-template-columns:1fr;gap:36px}
+  .pgrp,.pgrp .run .probs{grid-template-columns:1fr}
+  .probs,.pts,.roi-types,.steps,.rep-get{grid-template-columns:1fr}
+  .svc{grid-template-columns:1fr 1fr}
+  .funnel{grid-template-columns:1fr;gap:4px}
+  .funnel div,.funnel div:first-child{clip-path:polygon(0 0,100% 0,100% calc(100% - 8px),50% 100%,0 calc(100% - 8px));padding:12px 6px 18px}
+  .fscope{display:none}
+  .calc{grid-template-columns:1fr 1fr;gap:8px}
+  .calc>div+div::before{display:none}
+  .ex-grid,.rep,.price,.deliv{grid-template-columns:1fr}
+  .flow6{grid-template-columns:1fr 1fr}
+  .isopt{grid-template-columns:1fr;padding:22px 18px}
+  .isopt ol{grid-template-columns:1fr}
+  .inds{grid-template-columns:1fr 1fr}
+  .page{aspect-ratio:auto;padding-bottom:48px}
+  .sp{display:inline}
+  .sbar{display:block;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);box-shadow:0 -4px 16px rgba(0,0,0,.08)}
+  .sbar a{display:block;text-align:center;background:var(--ograd);color:#fff;font-weight:900;text-decoration:none;border-radius:999px;padding:13px}
+  footer{padding-bottom:96px}
+}
+@media (max-width:560px){
+  .in{padding:0 16px}
+  body{font-size:15px}
+  .svc{grid-template-columns:1fr}
+  .btn{width:100%;padding:16px 20px}
+  header .btn{width:auto}
+  .logo span{display:none}
+  table.cmp{font-size:12.5px}
+  table.cmp th,table.cmp td{padding:10px 6px}
+  .page{padding:24px 18px 48px}
+  .page .pf{left:18px;right:18px}
+}
+@media print{
+  .sbar{display:none!important}
+  header.top{position:static}
+  section{padding:56px 0}
+  .faq details{break-inside:avoid}
+  .page,.ex,.pc{break-inside:avoid}
+}
+</style>
+<script src="../assets/analytics.js" defer></script>
+</head>
+<body>
+
+<!-- ※公開前に差し替え：https://docs.google.com/forms/d/e/1FAIpQLScr0qs4FmNU3PDeHApabsbFEbv1v2HXzuLQebowi0GBQObMBw/viewform" target="_blank" rel="noopener（UNLOCK集客診断フォームのURL）を全箇所置換 -->
+<header class="top">
+  <div class="in">
+    <a class="logo" href="./"><b>WEB集客支援</b><span>by <img src="../assets/UNLOCKON_logo_color.svg" alt="UNLOCK ON"></span></a>
+    <nav>
+      <a href="#target">対象</a>
+      <a href="#approach">考え方</a>
+      <a href="#roi">費用対効果</a>
+      <a href="#report">診断レポート</a>
+      <a href="#service">サービス内容</a>
+      <a href="#faq">よくあるご質問</a>
+    </nav>
+    <a class="btn o" href="https://docs.google.com/forms/d/e/1FAIpQLScr0qs4FmNU3PDeHApabsbFEbv1v2HXzuLQebowi0GBQObMBw/viewform" target="_blank" rel="noopener">無料で集客診断</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="in">
+    <div>
+      <div class="for"><span class="fl">FOR</span><span class="ft">個人向け・高単価で、<br>面談を経て成約する商材の会社さまへ</span></div>
+      <h1>欲しい顧客を、<br><em>適正なCPAで</em>獲得する<br>仕組みをつくる。</h1>
+      <p class="sub">狙う顧客に合わせた<b>診断コンテンツ</b>を企画し、<b>広告・LINE・予約</b>までの導線を設計。<br>リードの件数ではなく、<b>「誰を何円で獲得し、成約につながったか」</b>まで追って改善します。</p>
+      <ul class="inds-chip"><li>投資用不動産</li><li>保険代理店</li><li>資産運用・IFA</li><li>住宅売買・注文住宅</li><li>自由診療</li><li>スクール</li><li>ほか高単価商材</li></ul>
+      <p class="newad"><i>✓</i>広告をまだ出したことがない会社さまも対象です。媒体選び・予算の決め方から一緒に始めます。</p>
+      <div class="cta-row">
+        <a class="btn o" href="https://docs.google.com/forms/d/e/1FAIpQLScr0qs4FmNU3PDeHApabsbFEbv1v2HXzuLQebowi0GBQObMBw/viewform" target="_blank" rel="noopener">無料のUNLOCK集客診断を受ける<span class="ar"></span></a>
+        <a class="btn g" href="#report">診断レポートの見本を見る</a>
+      </div>
+      <p class="cta-note">30問・約5分。結果レポートを無料でお届けします。</p>
+    </div>
+    <div class="mock" aria-label="診断結果のイメージ">
+      <div class="mt">UNLOCK集客診断　結果イメージ<span class="tag s">見本・数字はサンプル</span></div>
+      <div class="score"><b class="num">48</b><span>/ 100点</span><em>LEVEL 2</em></div>
+      <div class="bars">
+        <div class="bar"><span>認知</span><div class="tr"><i style="width:55%"></i></div><span class="v">55</span></div>
+        <div class="bar"><span>サイト・LP</span><div class="tr"><i style="width:45%"></i></div><span class="v">45</span></div>
+        <div class="bar low"><span>問い合わせ導線</span><div class="tr"><i style="width:35%"></i></div><span class="v">35</span></div>
+        <div class="bar"><span>追客・LINE</span><div class="tr"><i style="width:40%"></i></div><span class="v">40</span></div>
+        <div class="bar"><span>成約</span><div class="tr"><i style="width:65%"></i></div><span class="v">65</span></div>
+      </div>
+      <div class="gap">一番の取りこぼし：<b>問い合わせ導線</b><br>ここを整えた場合に増える成約件数の目安<span class="yen">年+5〜10件</span><span class="cap" style="display:block;margin-top:2px">月2.8件 → 3.2〜3.6件。売上換算で月+1,470万〜2,940万円（物件価格3,500万円の場合・概算）</span></div>
+      <div class="cap">※架空の会社・架空の数字による見本です。件数・金額は、任意の数字をご入力いただいた場合のみ表示します。</div>
+    </div>
+  </div>
+</div>
+
+<!-- PROBLEMS -->
+<section>
+  <div class="in">
+    <div class="eyebrow">PROBLEMS</div>
+    <h2 class="ttl">広告を出している会社も、<br class="sp">これから始める会社も</h2>
+    <div class="pgrp">
+      <div class="new"><h3><span>これから始める</span>広告をまだ出したことがない</h3>
+        <div class="probs">
+          <div><b>何から手をつければよいか<br>分からない</b><p>媒体・予算・LP・LINE。決めることが多く、判断できる人が社内にいない。</p></div>
+          <div><b>広告会社をどう選べばよいか<br>分からない</b><p>提案の良し悪しを見極められず、任せきりになるのが不安。</p></div>
+          <div><b>紹介・既存顧客だけでは<br>伸びが頭打ち</b><p>新しい見込み客をつくる入口がなく、売上が営業担当の人脈に頼っている。</p></div>
+        </div>
+      </div>
+      <div class="run"><h3><span>出している</span>広告を出しているが成果につながらない</h3>
+        <div class="probs">
+          <div><b>欲しい客層から<br>問い合わせが来ない</b><p>件数は出ていても、年収や検討時期が合わない問い合わせが多い。</p></div>
+          <div><b>問い合わせ1件あたりの<br>広告費（CPA）が下がらない</b><p>「無料相談」「資料請求」だけの入口では、検討が進んだ人しか動かない。</p></div>
+          <div><b>問い合わせが<br>予約・面談につながらない</b><p>すぐ予約しない人を追いかける仕組みがなく、放置されている。</p></div>
+          <div><b>広告会社から<br>新しい企画が出てこない</b><p>運用の調整はしてくれるが、「何を広告するか」の提案がない。</p></div>
+          <div><b>広告と営業が分断し、<br>成約までの数字が見えない</b><p>広告側はリード数、営業側は成約数。つなげて見ている人がいない。</p></div>
+          <div><b>広告費を増やしても<br>売上が比例しない</b><p>予算を上げるほど単価が上がり、どこに配分すべきか判断できない。</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- APPROACH -->
+<section class="bg" id="approach">
+  <div class="in">
+    <div class="eyebrow">APPROACH</div>
+    <h2 class="ttl">入口を<em>「診断」</em>に変え、<br class="sp">狙った層を集めて面談までつなぐ</h2>
+    <p class="lead">「あなたは何タイプ？」で手が止まる診断を入口にすると、まだ相談するほどではない層にも届きます。設問の中で年収や検討時期を自然に聞けるので、獲得した時点で見込み度が分かります。</p>
+    <div class="funnel">
+      <div>広告<small>Meta・Google</small></div>
+      <div class="k">診断LP・診断<small>入口を企画</small></div>
+      <div>結果表示<small>属性を取得</small></div>
+      <div>LINE登録<small>結果を届ける</small></div>
+      <div>予約<small>ステップ配信</small></div>
+      <div>面談<small>御社の営業</small></div>
+      <div>成約<small>数字を共有</small></div>
+    </div>
+    <div class="fscope"><span>当社が設計・改善する範囲</span><span>御社の営業（立ち上げ支援はオプション）</span></div>
+    <div class="pts">
+      <div><div class="n">01</div><b>売り込まずに<br>反応が取れる</b><p>相談・資料請求より心理的なハードルが低く、検討初期の層にも届く入口をつくります。</p></div>
+      <div><div class="n">02</div><b>獲得した時点で<br>見込み度が分かる</b><p>年収帯・年齢・検討時期などを設問に組み込み、欲しい顧客かどうかを申込み時点で判別します。</p></div>
+      <div><div class="n">03</div><b>テーマで<br>集まる層を選べる</b><p>診断のテーマそのものがターゲティングになります。結果はLINEで届け、そのまま追客につなげます。</p></div>
+    </div>
+    <p class="note" style="margin-top:20px">※入口は診断に限りません。シミュレーション・無料相談・資料請求・セミナーなど、商材に合う入口を「何を広告するか」から設計します。</p>
+  </div>
+</section>
+
+<!-- TARGET -->
+<section id="target">
+  <div class="in">
+    <div class="eyebrow">TARGET</div>
+    <h2 class="ttl">個人向け・高単価で、<br class="sp"><em>面談を経て成約する商材</em>のための支援です</h2>
+    <div class="tgrid">
+      <div class="conds">
+        <div><i>1</i><div><b>個人のお客さま向けの商材</b><span>法人向けの商材は対象外です。</span></div></div>
+        <div><i>2</i><div><b>客単価が高く、検討期間がある</b><span>目安は客単価 数十万円以上。すぐには買われない商材ほど、入口の設計が効きます。</span></div></div>
+        <div><i>3</i><div><b>面談・カウンセリングを経て成約する</b><span>問い合わせから面談、成約までの数字を一緒に追います。</span></div></div>
+        <div><i>4</i><div><b>年収・年齢などで見込み度が変わる</b><span>「どんな人を集めたいか」を数字で定義できる商材に向いています。</span></div></div>
+        <div><i>5</i><div><b>広告の経験は問いません</b><span>これから始める会社さまは、媒体選び・予算の決め方・LPやLINEの用意から一緒に進めます。</span></div></div>
+        <p class="note">広告費の目安は月100万円以上（始めるときの予算設計からご相談いただけます）。経営者さまと直接お話しできることを前提にしています。</p>
+      </div>
+      <div>
+        <div class="inds-h">対象業種の例<span class="note">（小さい文字＝診断で見極める主な属性）</span></div>
+        <div class="inds">
+          <div class="p"><b>投資用不動産</b><span>年収・勤務先規模</span></div>
+          <div class="p"><b>資産運用・IFA・FP相談</b><span>年収・金融資産</span></div>
+          <div class="p"><b>保険代理店</b><span>家族構成・世帯年収</span></div>
+          <div class="p"><b>住宅売買</b><span>世帯年収・自己資金</span></div>
+          <div><b>注文住宅・リフォーム</b><span>世帯年収・築年数</span></div>
+          <div><b>相続・終活</b><span>年齢・資産規模</span></div>
+          <div><b>結婚相談所</b><span>年齢・年収</span></div>
+          <div><b>自由診療クリニック</b><span>年齢・お悩み</span></div>
+          <div><b>スクール・資格講座</b><span>年齢・職種</span></div>
+          <div><b>太陽光・蓄電池</b><span>持ち家・電気代</span></div>
+          <div><b>高級時計・輸入車</b><span>年収・購入歴</span></div>
+          <div><b>その他の高単価商材</b><span>ご相談ください</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ROI -->
+<section class="bg" id="roi">
+  <div class="in">
+    <div class="eyebrow">COST EFFECTIVENESS</div>
+    <h2 class="ttl">成果は「リードの安さ」ではなく、<br><em>成約1件あたりの広告費</em>で見ます</h2>
+    <p class="lead">リード1件の単価（リードCPA）は途中の数字です。高単価の商材では、成約率まで掛け合わせた「成約CPA」、継続収益がある商材では「LTV（顧客生涯価値）」と比べて判断します。最初の企画で、商材ごとにどの数字を目標にするかを決めます。</p>
+
+    <div class="roi-types">
+      <div><div class="lb">途中の指標</div><b>リードCPA</b><span class="f">広告費 ÷ リード数</span><p>入口や広告ごとの比較に使います。ただし、安くても見込み度の低い人ばかりでは意味がないため、<b>狙った顧客の割合</b>とセットで見ます。</p></div>
+      <div class="m"><div class="lb">売り切り型の商材（不動産・住宅・自由診療など）</div><b>成約CPA</b><span class="f">広告費 ÷ 成約数</span><p>＝リードCPA ÷ リードからの成約率。粗利の何%までを広告費にかけられるかから、<b>許容できる成約CPA</b>を逆算して目標にします。</p></div>
+      <div class="m"><div class="lb">継続収益型の商材（保険・資産運用・会員制など）</div><b>LTV ÷ 獲得コスト</b><span class="f">LTV ÷ 成約CPA</span><p>初年度の売上だけで見ると割高に見える獲得でも、継続手数料や預かり資産を含めると採算が合う場合があります。</p></div>
+    </div>
+
+    <!-- 試算例1 -->
+    <div class="ex">
+      <div class="ex-h"><h3>試算例①　許容できる成約CPAから、目標を逆算する</h3><span class="tag s">試算例（架空の数字）</span></div>
+      <div class="ex-b">
+        <div class="calc">
+          <div><div class="k">成約1件の粗利</div><div class="v">300<small>万円</small></div><div class="d">商材の前提</div></div>
+          <div><div class="k">広告費にかけられる割合</div><div class="v">30<small>%</small></div><div class="d">粗利のうち</div></div>
+          <div class="hl"><div class="k">許容できる成約CPA</div><div class="v">90<small>万円</small></div><div class="d">300万 × 30%</div></div>
+          <div class="hl"><div class="k">目標のリードCPA</div><div class="v">9,000<small>円</small></div><div class="d">90万 × 成約率1%</div></div>
+        </div>
+        <div class="ex-msg">リードから面談が10%、面談から成約が10%（リードからの成約率1%）の場合、<b>リードCPAが9,000円以内なら採算に合う</b>計算です。成約率が上がれば、許容できるリードCPAも上がります。</div>
+      </div>
+    </div>
+
+    <!-- 試算例2 -->
+    <div class="ex">
+      <div class="ex-h"><h3>試算例②　リードCPAが安い入口が、成約CPAでも安いとは限らない</h3><span class="tag s">試算例（架空の数字）</span></div>
+      <div class="ex-b">
+        <table class="cmp">
+          <thead><tr><th>同じ広告費 月200万円</th><th>入口A</th><th>入口B</th></tr></thead>
+          <tbody>
+            <tr><td>リード数</td><td>400件</td><td>100件</td></tr>
+            <tr><td>リードCPA</td><td class="win">5,000円</td><td>20,000円</td></tr>
+            <tr><td>狙った顧客の割合</td><td>15%</td><td class="win">50%</td></tr>
+            <tr><td>面談数（面談率）</td><td>8件（2%）</td><td class="win">15件（15%）</td></tr>
+            <tr><td>成約数（面談からの成約率）</td><td>1件（12.5%）</td><td class="win">2件（13%）</td></tr>
+            <tr class="key"><td>成約CPA</td><td>200万円</td><td class="win">100万円</td></tr>
+          </tbody>
+        </table>
+        <div class="ex-msg">リードCPAだけを見るとAが有利ですが、<b>成約CPAで比べると評価が逆転</b>します。当社は入口・媒体ごとに、狙った顧客の割合・面談率・成約率まで並べて予算配分を決めます。</div>
+      </div>
+    </div>
+
+    <!-- 試算例3 -->
+    <div class="ex">
+      <div class="ex-h"><h3>試算例③　継続収益型の商材は、LTVと比べる</h3><span class="tag s">試算例（架空の数字）</span></div>
+      <div class="ex-b ex-grid">
+        <div class="ltv">
+          <div><span>成約CPA（獲得コスト）</span><b>30万円</b></div>
+          <div><span>初年度の手数料収入</span><b>20万円</b></div>
+          <div><span>2年目以降の継続収入（年10万円×5年）</span><b>50万円</b></div>
+          <div class="t"><span>LTV ÷ 獲得コスト</span><b>約2.3倍</b></div>
+        </div>
+        <div class="ex-msg" style="margin-top:0">初年度だけで見ると<b>獲得コスト30万円に対して収入20万円</b>で赤字に見えます。継続収入を含めたLTVは70万円で、獲得コストの約2.3倍です。<br><br>どの期間のLTVで判断するか、資金繰り上いつ回収したいかを最初に決め、<b>許容できる獲得コストの上限</b>を設定します。</div>
+      </div>
+    </div>
+    <p class="note" style="margin-top:16px">※上記はすべて考え方を説明するための架空の試算例です。成果を約束するものではありません。実際の目標値は、御社の粗利・成約率・継続率をお伺いして設定します。</p>
+  </div>
+</section>
+
+<!-- REPORT SAMPLE -->
+<section id="report">
+  <div class="in">
+    <div class="eyebrow">REPORT SAMPLE</div>
+    <h2 class="ttl">無料の集客診断で、<br class="sp">このようなレポートをお届けします</h2>
+    <p class="lead">30問の回答から、広告から成約までの5つの領域を点数化。一番の取りこぼしと、整えた場合の伸びしろの目安をレポートにまとめます。以下は架空の会社による見本です（全8ページから2ページを抜粋）。</p>
+    <div class="rep">
+      <!-- page 2 -->
+      <div class="page">
+        <div class="ph"><span>UNLOCK集客診断 結果レポート</span><span>株式会社サンプル住販 御中（架空）</span></div>
+        <div class="pn">02 SUMMARY</div>
+        <h4>問い合わせの<em>入口</em>に、<br>一番の伸びしろがあります</h4>
+        <div class="two" style="margin-top:12px">
+          <div class="box"><div class="k">総合スコア</div><b><span class="num" style="font-size:26px">48</span> / 100　LEVEL 2</b><span class="note">集客が一部の施策や人に頼っている段階</span></div>
+          <div class="box"><div class="k">一番の取りこぼし</div><b class="o">問い合わせ導線　35点</b><span class="note">検討初期の方が申し込める入口が少ない</span></div>
+        </div>
+        <div class="bars">
+          <div class="bar"><span>認知</span><div class="tr"><i style="width:55%"></i></div><span class="v">55</span></div>
+          <div class="bar"><span>サイト・LP</span><div class="tr"><i style="width:45%"></i></div><span class="v">45</span></div>
+          <div class="bar low"><span>問い合わせ導線</span><div class="tr"><i style="width:35%"></i></div><span class="v">35</span></div>
+          <div class="bar"><span>追客・LINE</span><div class="tr"><i style="width:40%"></i></div><span class="v">40</span></div>
+          <div class="bar"><span>成約</span><div class="tr"><i style="width:65%"></i></div><span class="v">65</span></div>
+        </div>
+        <table>
+          <tr><th>最初の3手</th><th>内容</th></tr>
+          <tr><td class="p">1</td><td>検討初期向けの入口（診断・シミュレーション等）を1つ足し、今の無料相談と並べて比べる</td></tr>
+          <tr><td class="p">2</td><td>年収・年代・検討時期を、診断の設問の中で無理なく聞く</td></tr>
+          <tr><td class="p">3</td><td>入口別に「狙った顧客の割合」を出し、予算を寄せる</td></tr>
+        </table>
+        <div class="pf">見本・数字はサンプルです。株式会社サンプル住販は表示例のための架空企業です。</div>
+      </div>
+      <!-- page 5 -->
+      <div class="page">
+        <div class="ph"><span>UNLOCK集客診断 結果レポート</span><span>株式会社サンプル住販 御中（架空）</span></div>
+        <div class="pn">05 ESTIMATE</div>
+        <h4>問い合わせ導線を整えると、<br>成約が<em>年5〜10件</em>増える目安です</h4>
+        <div class="eq">
+          <div><span class="k">月の問い合わせ</span><b>70件</b></div><i>×</i>
+          <div><span class="k">成約率</span><b>4%</b></div><i>＝</i>
+          <div><span class="k">今の成約</span><b>月2.8件</b></div>
+        </div>
+        <div class="eq">
+          <div><span class="k">今の成約</span><b>月2.8件</b></div><i>×</i>
+          <div><span class="k">想定改善率</span><b>15〜30%</b></div><i>×</i>
+          <div><span class="k">伸びしろ係数</span><b>1.00</b></div>
+        </div>
+        <div class="res"><span style="font-size:12px;font-weight:700">増える成約の目安（概算）</span><b>年+5〜10件</b></div>
+        <div class="res" style="background:var(--bg);color:var(--navy)"><span style="font-size:12px;font-weight:700">売上に換算すると（物件価格3,500万円）</span><b style="font-size:16px">月+1,470万〜2,940万円</b></div>
+        <table>
+          <tr><th>項目</th><th>考え方</th></tr>
+          <tr><td>入力値</td><td>ご回答の問い合わせ数・成約率・客単価をそのまま使用。年の件数は月の増分×12か月</td></tr>
+          <tr><td>売上換算</td><td>新規成約の売上のみ。継続収入（更新・継続手数料など）がある商材は、LTVで別途試算します</td></tr>
+          <tr><td>想定改善率</td><td>領域ごとに当社が置いた仮定の幅。成果を約束する数字ではありません</td></tr>
+          <tr><td>伸びしろ係数</td><td>（70点−今の点数）÷30。上限1.00</td></tr>
+        </table>
+        <div class="pf">見本・数字はサンプルです。実際の結果は商品・市場・実施内容によって変わります。</div>
+      </div>
+    </div>
+    <div class="rep-get">
+      <div><b>5領域の点数とLEVEL</b><p>認知／サイト・LP／問い合わせ導線／追客・LINE／成約を各100点で採点し、今の段階を5段階で示します。</p></div>
+      <div><b>一番の取りこぼし1か所</b><p>広告費を増やす前に、どこを直すと効くのかを1か所に絞り、最初の3手をお示しします。</p></div>
+      <div><b>伸びしろの目安（成約件数・売上）</b><p>問い合わせ数・成約率・客単価をご入力いただくと、増える成約件数と売上換算を幅で算出します（任意）。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- DIAG CTA -->
+<section class="diag" id="diag">
+  <div class="in">
+    <div class="eyebrow">FREE DIAGNOSIS</div>
+    <h2 class="ttl">まずは無料で、<br class="sp">集客の伸びしろを確かめる</h2>
+    <p class="lead">UNLOCK集客診断（無料）は、広告をまだ出していない会社さまも回答できます。結果を見たうえで、ご希望の方だけ初回ヒアリングにお進みください。</p>
+    <div class="badges"><span>無料</span><span>30問・約5分</span><span>結果レポート付き</span><span>広告未実施でも回答可</span></div>
+    <div class="steps">
+      <div><i>STEP 1</i><b>Webで30問に回答</b><p>約5分。問い合わせ数・成約率・客単価は任意入力です。</p></div>
+      <div><i>STEP 2</i><b>結果レポートをお届け</b><p>5領域の点数・一番の取りこぼし・伸びしろの目安をまとめてお送りします。</p></div>
+      <div><i>STEP 3</i><b>初回ヒアリング（60分・無料）</b><p>ご希望の方のみ。広告・LP・LINE・営業の数字を拝見し、改善策をご提案します。</p></div>
+    </div>
+    <div class="cta-row"><a class="btn o" href="https://docs.google.com/forms/d/e/1FAIpQLScr0qs4FmNU3PDeHApabsbFEbv1v2HXzuLQebowi0GBQObMBw/viewform" target="_blank" rel="noopener">無料のUNLOCK集客診断を受ける<span class="ar"></span></a></div>
+  </div>
+</section>
+
+<!-- SERVICE -->
+<section class="bg" id="service">
+  <div class="in">
+    <div class="eyebrow">SERVICE</div>
+    <h2 class="ttl">企画から分析まで、<br class="sp">4つの領域を一貫して設計します</h2>
+    <p class="lead">当社は社外のマーケティング責任者として、戦略・企画・数字の管理を担います。広告運用・制作・LINE運用は専門の運用パートナーと連携します（既存の広告会社のままでも導入できます）。</p>
+    <div class="svc">
+      <div><div class="n">01</div><b>戦略・企画</b><ul><li>狙う顧客の定義</li><li>良質リードの基準づくり</li><li>入口（診断等）の企画</li><li>目標CPA・KPIの設計</li></ul></div>
+      <div><div class="n">02</div><b>広告・クリエイティブ</b><ul><li>Meta・Google広告</li><li>診断LP・診断の実装</li><li>バナー・動画</li><li>制作・運用会社への指示</li></ul></div>
+      <div><div class="n">03</div><b>LINE</b><ul><li>診断結果の受け渡し</li><li>ステップ配信の設計</li><li>予約までの導線</li><li>掘り起こし配信</li></ul></div>
+      <div><div class="n">04</div><b>分析・改善</b><ul><li>月次KPIレポート</li><li>定例ミーティング</li><li>面談・成約の結果を反映</li><li>入口・媒体の予算配分</li></ul></div>
+    </div>
+    <div class="isopt">
+      <div><span class="tg">オプション</span><h3>インサイドセールスの<br>立ち上げも支援します</h3><p>集まった問い合わせを、面談につなげる社内の仕組みづくりです。電話・LINEでの初回連絡から面談設定までを、御社の社員さまが回せる状態にします。</p></div>
+      <ol>
+        <li><b>体制とKPIの設計</b>人数・役割・追いかける数字（連絡率・面談率など）を決める</li>
+        <li><b>トークスクリプト</b>初回連絡・ヒアリング・面談設定までの話し方の型をつくる</li>
+        <li><b>社員さまの育成</b>ロールプレイと通話の振り返りで、独り立ちまで伴走する</li>
+        <li><b>数字の振り返り</b>広告側の数字と同じ表で、連絡〜面談の転換率を毎月確認する</li>
+      </ol>
+      <p class="nt">※架電・面談の代行はお受けしていません。御社の社員さまが自走できる状態をつくる支援です。内容と期間は、御社の体制に合わせてご提案します。</p>
+    </div>
+    <div class="flow6">
+      <div><i>STEP 1</i><b>現状ヒアリング</b><span>広告・営業の数字を拝見（広告未経験なら商材と営業の流れから）</span></div>
+      <div><i>STEP 2</i><b>課題分析・戦略設計</b><span>狙う顧客と目標CPAを決める</span></div>
+      <div><i>STEP 3</i><b>集客企画・広告企画</b><span>入口と導線を設計</span></div>
+      <div><i>STEP 4</i><b>LP・広告・LINE構築</b><span>制作をディレクション</span></div>
+      <div><i>STEP 5</i><b>配信開始</b><span>契約から約3〜3.5か月が目安</span></div>
+      <div><i>STEP 6</i><b>分析・改善</b><span>月次で数字を見て改善</span></div>
+    </div>
+    <div class="deliv">
+      <div><b>初期企画でお渡しするもの</b><p>集客設計書（15〜20ページ）：狙う顧客と良質リードの定義／入口の企画書／導線図／KPI表と目標CPA／制作・運用会社への指示書。ご契約から3〜4週間でお渡しし、60分の説明会を行います。</p></div>
+      <div><b>毎月お渡しするもの</b><p>月次KPIレポート（翌月第5営業日まで）と元データの共有。立ち上げ3か月は隔週60分、その後は月1回の定例で改善を決めます。2本目以降の入口の企画もご支援します。</p></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- PROFILE -->
+<section class="bg">
+  <div class="in">
+    <div class="eyebrow">PROFILE</div>
+    <h2 class="ttl">経営の数字が分かる人間が、<br class="sp">集客を設計します</h2>
+    <div class="prof">
+      <div class="nm"><div class="r">株式会社UNLOCK ON 代表取締役</div><b>植田 昭洋</b><p>熊本県生まれ。福岡大学商学部卒。広告会社ではなく事業会社の経営側として、集客から営業・成約までの数字を見てきました。広告の数字を、粗利と資金繰りから逆算して設計します。</p></div>
+      <div class="career">
+        <div><i class="num">01</i><div><b>IT人材会社を創業</b><span>売上6.2億円・取引700社。ベストベンチャー100（2014年）に選出。2018年に株式売却。</span></div></div>
+        <div><i class="num">02</i><div><b>美容クリニック4院の企業再生でCEOに就任</b><span>着任期から2期連続で過去最高売上。</span></div></div>
+        <div><i class="num">03</i><div><b>売上96億円の不動産・建築会社でCOO</b><span>CFO・CMOの領域も担当。経営・事業・財務管理を担当し、広告・診断企画・LP・LINE・営業連携を事業会社側で一貫して運用。</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="in">
+    <div class="eyebrow">FAQ</div>
+    <h2 class="ttl">よくあるご質問</h2>
+    <div class="faq">
+      <details open><summary>成果の保証はありますか？</summary><p>成果の保証はしていません。その代わりに、初期企画の段階で「許容できる成約CPA」と途中の目標（リードCPA・狙った顧客の割合・面談率）を数字で合意し、毎月のレポートでその差を確認しながら改善します。</p></details>
+      <details open><summary>広告をまだ出していませんが、相談できますか？</summary><p>はい。無料の集客診断も広告未実施の会社さまが回答できる設計です。何から始めるか、どの媒体・入口で始めるかから一緒に決めます。</p></details>
+      <details open><summary>今の広告会社はそのままでも導入できますか？</summary><p>できます。当社が企画とディレクションを担当し、既存の広告会社には指示書の形で連携します。当社連携の運用パートナーへの切り替えもご相談いただけます。</p></details>
+      <details open><summary>インサイドセールスもお願いできますか？</summary><p>代行はお受けしていませんが、インサイドセールスの立ち上げはオプションでご支援します。体制とKPIの設計、トークスクリプト、社員さまの育成まで行い、御社の中で回る状態をつくります。</p></details>
+      <details open><summary>どのくらいの期間で配信を始められますか？</summary><p>契約から約3〜3.5か月が目安です（LP制作に約1か月、LINE構築に1.5〜2か月）。LINEを使わない構成であれば短くなります。</p></details>
+      <details open><summary>無料診断を受けたら営業されますか？</summary><p>結果レポートをお届けしたあと、初回ヒアリングはご希望の方のみです。レポートの確認だけでも構いません。</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL -->
+<div class="final">
+  <div class="in">
+    <h2>どこで売上を取りこぼしているか、<br class="sp">まず5分で確かめませんか。</h2>
+    <p>UNLOCK集客診断（無料）｜30問・約5分・結果レポート付き</p>
+    <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLScr0qs4FmNU3PDeHApabsbFEbv1v2HXzuLQebowi0GBQObMBw/viewform" target="_blank" rel="noopener">無料のUNLOCK集客診断を受ける<span class="ar"></span></a>
+    <p class="sub2">診断の前にご相談したい方は <a href="https://docs.google.com/forms/d/1Wadv1XWsuoTryicn_GsCDWkYl4f9sPdVw8x3bEHQk1c/viewform" target="_blank" rel="noopener">お問い合わせフォーム</a> へ</p>
+  </div>
+</div>
+
+<footer>
+  <div class="in">
+    <div><b style="margin-right:1em">株式会社UNLOCK ON</b><span style="display:inline-block">〒106-0032 東京都港区六本木2丁目1番19号 S-Building 3階</span></div>
+    <div class="cp"><a href="../">会社サイト</a>　｜　<a href="../privacy.html">プライバシーポリシー</a>　｜　<span style="display:inline-block">© 2026 UNLOCK ON</span></div>
+  </div>
+</footer>
+<div class="sbar"><a href="https://docs.google.com/forms/d/e/1FAIpQLScr0qs4FmNU3PDeHApabsbFEbv1v2HXzuLQebowi0GBQObMBw/viewform" target="_blank" rel="noopener">無料のUNLOCK集客診断を受ける</a></div>
+</body>
+</html>
