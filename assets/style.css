@@ -273,3 +273,11 @@ ul,ol{list-style:none}
 .svc-p{--c:#5A3FD6;--tint:#EFECFB}
 .grid4{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
 @media (max-width:880px){.grid4{grid-template-columns:1fr}}
+/* v14 売却準備を経営管理室の中へ・その他の事業（11/30） */
+.sub-svc{margin-top:28px;border-top:1px dashed var(--line);padding-top:24px}
+.sub-ttl{font-size:13px;font-weight:700;color:var(--c,var(--navy));margin-bottom:6px}
+.sub-ttl b{display:block;font-size:20px;color:var(--navy);margin-top:2px}
+.other-biz{margin-top:28px;background:var(--beige);border-radius:12px;padding:24px 28px}
+.other-biz .sub-ttl{color:var(--sub)}
+.other-biz p{font-size:14.5px;color:var(--sub)}
+.other-biz p b{display:block;color:var(--navy);font-size:16px;margin-bottom:2px}
