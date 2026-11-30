@@ -370,3 +370,9 @@ ul,ol{list-style:none}
 .hflow br.fb{display:none}
 .hflow .dl{flex:1;min-width:6px;margin-top:31px;border-top:2.5px dashed rgba(232,121,47,.65)}
 @media(max-width:640px){.hflow{margin:20px 0 24px}.hflow .fi{width:64px}.hflow .ic{width:48px;height:48px}.hflow .ic svg{width:28px;height:28px}.hflow .fi p{font-size:10.5px}.hflow br.fb{display:inline}.hflow .dl{margin-top:24px;border-top-width:2px}}
+/* v23 診断カードをサービスの色に（11/30） */
+.card-cta.dg-b{--c:#2563A8}.card-cta.dg-p{--c:#5A3FD6}.card-cta.dg-t{--c:#0E8C8A}.card-cta.dg-g{--c:#B8862B}
+.card-cta[class*="dg-"]{border-top:5px solid var(--c)}
+.card-cta[class*="dg-"] .card-sub{color:var(--c)!important}
+.card-cta[class*="dg-"] .btn{background:var(--c);border-color:var(--c);color:#fff}
+.card-cta[class*="dg-"] .btn:hover{filter:brightness(1.08)}
