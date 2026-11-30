@@ -269,3 +269,7 @@ ul,ol{list-style:none}
 .svc-o{--c:#B8862B;--tint:#F6EEDC}
 /* v12 フッターに社名・住所 */
 .ft-addr{font-size:12px;line-height:1.7;color:rgba(255,255,255,.7)}
+/* v13 サービス4つ（11/30）：営業資産化の専用色（紫）と、悩み・診断の2×2 */
+.svc-p{--c:#5A3FD6;--tint:#EFECFB}
+.grid4{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+@media (max-width:880px){.grid4{grid-template-columns:1fr}}
