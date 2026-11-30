@@ -564,3 +564,14 @@ mark.tbc{background:#FFE14D;color:#16181D;padding:0 3px;border-radius:3px}
 .sec.dk,.osr,.ft{background:var(--dp)}
 .ft{color:#bdb5dc}
 .sbar{background:rgba(30,20,70,.96)}
+/* FV illustration flow (11/30) */
+.fvflow{display:flex;align-items:flex-start;margin:26px 0 28px;max-width:600px}
+.fvflow .fi{flex:none;width:84px;text-align:center}
+.fvflow .ic{width:68px;height:68px;margin:0 auto;border-radius:50%;background:rgba(255,255,255,.1);border:1.5px solid rgba(255,255,255,.22);display:flex;align-items:center;justify-content:center}
+.fvflow .ic.os{background:var(--y);border-color:var(--y)}
+.fvflow svg{width:42px;height:42px}
+.fvflow .fi p{margin:8px 0 0;font-size:12.5px;font-weight:700;color:#fff;line-height:1.35}
+.fvflow .dl{flex:1;min-width:6px;margin-top:34px;border-top:2.5px dashed rgba(255,210,74,.6)}
+@media(max-width:640px){.fvflow{margin:20px 0 22px}.fvflow .fi{width:58px}.fvflow .ic{width:48px;height:48px}.fvflow svg{width:30px;height:30px}.fvflow .fi p{font-size:10px}.fvflow .dl{margin-top:24px;border-top-width:2px}}
+.fvflow .fi{width:100px}.fvflow .fi p{white-space:nowrap}.fvflow br.fb{display:none}
+@media(max-width:640px){.fvflow .fi{width:60px}.fvflow br.fb{display:inline}.fvflow .fi p{font-size:10.5px}}
