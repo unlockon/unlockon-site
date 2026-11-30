@@ -102,6 +102,16 @@ header .btn{padding:9px 18px;font-size:13.5px}
 .probs b{display:block;color:var(--navy);font-size:16.5px;line-height:1.55}
 .probs p{font-size:13.5px;color:var(--sub);margin-top:6px;line-height:1.7}
 
+.newad{margin-top:14px;font-size:14px;color:#fff;font-weight:700;display:flex;gap:8px;align-items:flex-start}
+.newad i{font-style:normal;flex:none;width:20px;height:20px;border-radius:50%;background:var(--ograd);font-size:12px;display:flex;align-items:center;justify-content:center;margin-top:2px}
+.pgrp{display:grid;grid-template-columns:1fr 2fr;gap:24px;margin-top:40px}
+.pgrp h3{font-size:15px;color:var(--navy);margin-bottom:12px;display:flex;align-items:center;gap:10px}
+.pgrp h3 span{font-size:12px;background:var(--navy);color:#fff;padding:2px 10px;border-radius:4px}
+.pgrp .new h3 span{background:var(--ograd)}
+.pgrp .probs{margin-top:0}
+.pgrp .new .probs div::before{background:var(--ograd)}
+.pgrp .new .probs{grid-template-columns:1fr}
+.pgrp .run .probs{grid-template-columns:1fr 1fr}
 /* approach funnel */
 .bg{background:var(--bg)}
 .funnel{margin-top:40px;display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
@@ -299,6 +309,7 @@ footer .cp{width:100%;border-top:1px solid rgba(255,255,255,.12);padding-top:16p
   header .in{justify-content:space-between}
   .hero{padding:48px 0 64px}
   .hero .in,.tgrid,.prof{grid-template-columns:1fr;gap:36px}
+  .pgrp,.pgrp .run .probs{grid-template-columns:1fr}
   .probs,.pts,.roi-types,.steps,.rep-get{grid-template-columns:1fr}
   .svc{grid-template-columns:1fr 1fr}
   .funnel{grid-template-columns:1fr;gap:4px}
@@ -365,6 +376,7 @@ footer .cp{width:100%;border-top:1px solid rgba(255,255,255,.12);padding-top:16p
       <h1>欲しい顧客を、<br><em>適正なCPAで</em>獲得する<br>仕組みをつくる。</h1>
       <p class="sub">狙う顧客に合わせた<b>診断コンテンツ</b>を企画し、<b>広告・LINE・予約</b>までの導線を設計。<br>リードの件数ではなく、<b>「誰を何円で獲得し、成約につながったか」</b>まで追って改善します。</p>
       <ul class="inds-chip"><li>投資用不動産</li><li>保険代理店</li><li>資産運用・IFA</li><li>住宅売買・注文住宅</li><li>自由診療</li><li>スクール</li><li>ほか高単価商材</li></ul>
+      <p class="newad"><i>✓</i>広告をまだ出したことがない会社さまも対象です。媒体選び・予算の決め方から一緒に始めます。</p>
       <div class="cta-row">
         <a class="btn o" href="https://docs.google.com/forms/d/e/1FAIpQLScr0qs4FmNU3PDeHApabsbFEbv1v2HXzuLQebowi0GBQObMBw/viewform" target="_blank" rel="noopener">無料のUNLOCK集客診断を受ける<span class="ar"></span></a>
         <a class="btn g" href="#report">診断レポートの見本を見る</a>
@@ -391,14 +403,25 @@ footer .cp{width:100%;border-top:1px solid rgba(255,255,255,.12);padding-top:16p
 <section>
   <div class="in">
     <div class="eyebrow">PROBLEMS</div>
-    <h2 class="ttl">広告を出しているのに、<br class="sp">売上につながらない理由</h2>
-    <div class="probs">
-      <div><b>欲しい客層から<br>問い合わせが来ない</b><p>件数は出ていても、年収や検討時期が合わない問い合わせが多い。</p></div>
-      <div><b>問い合わせ1件あたりの<br>広告費（CPA）が下がらない</b><p>「無料相談」「資料請求」だけの入口では、検討が進んだ人しか動かない。</p></div>
-      <div><b>問い合わせが<br>予約・面談につながらない</b><p>すぐ予約しない人を追いかける仕組みがなく、放置されている。</p></div>
-      <div><b>広告会社から<br>新しい企画が出てこない</b><p>運用の調整はしてくれるが、「何を広告するか」の提案がない。</p></div>
-      <div><b>広告と営業が分断し、<br>成約までの数字が見えない</b><p>広告側はリード数、営業側は成約数。つなげて見ている人がいない。</p></div>
-      <div><b>そもそも<br>何から手をつければよいか</b><p>LP・LINE・広告会社選び。担当者がおらず、判断できる人がいない。</p></div>
+    <h2 class="ttl">広告を出している会社も、<br class="sp">これから始める会社も</h2>
+    <div class="pgrp">
+      <div class="new"><h3><span>これから始める</span>広告をまだ出したことがない</h3>
+        <div class="probs">
+          <div><b>何から手をつければよいか<br>分からない</b><p>媒体・予算・LP・LINE。決めることが多く、判断できる人が社内にいない。</p></div>
+          <div><b>広告会社をどう選べばよいか<br>分からない</b><p>提案の良し悪しを見極められず、任せきりになるのが不安。</p></div>
+          <div><b>紹介・既存顧客だけでは<br>伸びが頭打ち</b><p>新しい見込み客をつくる入口がなく、売上が営業担当の人脈に頼っている。</p></div>
+        </div>
+      </div>
+      <div class="run"><h3><span>出している</span>広告を出しているが成果につながらない</h3>
+        <div class="probs">
+          <div><b>欲しい客層から<br>問い合わせが来ない</b><p>件数は出ていても、年収や検討時期が合わない問い合わせが多い。</p></div>
+          <div><b>問い合わせ1件あたりの<br>広告費（CPA）が下がらない</b><p>「無料相談」「資料請求」だけの入口では、検討が進んだ人しか動かない。</p></div>
+          <div><b>問い合わせが<br>予約・面談につながらない</b><p>すぐ予約しない人を追いかける仕組みがなく、放置されている。</p></div>
+          <div><b>広告会社から<br>新しい企画が出てこない</b><p>運用の調整はしてくれるが、「何を広告するか」の提案がない。</p></div>
+          <div><b>広告と営業が分断し、<br>成約までの数字が見えない</b><p>広告側はリード数、営業側は成約数。つなげて見ている人がいない。</p></div>
+          <div><b>広告費を増やしても<br>売上が比例しない</b><p>予算を上げるほど単価が上がり、どこに配分すべきか判断できない。</p></div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -439,7 +462,8 @@ footer .cp{width:100%;border-top:1px solid rgba(255,255,255,.12);padding-top:16p
         <div><i>2</i><div><b>客単価が高く、検討期間がある</b><span>目安は客単価 数十万円以上。すぐには買われない商材ほど、入口の設計が効きます。</span></div></div>
         <div><i>3</i><div><b>面談・カウンセリングを経て成約する</b><span>問い合わせから面談、成約までの数字を一緒に追います。</span></div></div>
         <div><i>4</i><div><b>年収・年齢などで見込み度が変わる</b><span>「どんな人を集めたいか」を数字で定義できる商材に向いています。</span></div></div>
-        <p class="note">目安：広告費 月100万円以上（これから広告を始める会社さまも可）。経営者さまと直接お話しできることを前提にしています。</p>
+        <div><i>5</i><div><b>広告の経験は問いません</b><span>これから始める会社さまは、媒体選び・予算の決め方・LPやLINEの用意から一緒に進めます。</span></div></div>
+        <p class="note">広告費の目安は月100万円以上（始めるときの予算設計からご相談いただけます）。経営者さまと直接お話しできることを前提にしています。</p>
       </div>
       <div>
         <div class="inds-h">対象業種の例<span class="note">（小さい文字＝診断で見極める主な属性）</span></div>
@@ -630,7 +654,7 @@ footer .cp{width:100%;border-top:1px solid rgba(255,255,255,.12);padding-top:16p
       <p class="nt">※架電・面談の代行はお受けしていません。御社の社員さまが自走できる状態をつくる支援です。内容と期間は、御社の体制に合わせてご提案します。</p>
     </div>
     <div class="flow6">
-      <div><i>STEP 1</i><b>現状ヒアリング</b><span>広告・LP・LINE・営業の数字を拝見</span></div>
+      <div><i>STEP 1</i><b>現状ヒアリング</b><span>広告・営業の数字を拝見（広告未経験なら商材と営業の流れから）</span></div>
       <div><i>STEP 2</i><b>課題分析・戦略設計</b><span>狙う顧客と目標CPAを決める</span></div>
       <div><i>STEP 3</i><b>集客企画・広告企画</b><span>入口と導線を設計</span></div>
       <div><i>STEP 4</i><b>LP・広告・LINE構築</b><span>制作をディレクション</span></div>
