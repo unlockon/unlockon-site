@@ -360,3 +360,13 @@ ul,ol{list-style:none}
 .sub-svc .btn-ghost-navy{border-color:#B8862B;color:#B8862B}
 .sub-svc .btn-ghost-navy:hover{background:#B8862B;color:#fff}
 .sub-svc .sub-ttl{color:#B8862B}
+/* v22 FVに流れのイラスト（11/30） */
+.hflow{display:flex;align-items:flex-start;max-width:460px;margin:26px 0 30px}
+.hflow .fi{flex:none;width:88px;text-align:center}
+.hflow .ic{width:62px;height:62px;margin:0 auto;border-radius:50%;background:rgba(255,255,255,.1);border:1.5px solid rgba(255,255,255,.22);display:flex;align-items:center;justify-content:center}
+.hflow .ic svg{width:36px;height:36px}
+.hflow .ic.on{background:#E8792F;border-color:#E8792F}
+.hflow .fi p{margin:8px 0 0;font-size:12px;font-weight:700;color:#fff;line-height:1.35;white-space:nowrap}
+.hflow br.fb{display:none}
+.hflow .dl{flex:1;min-width:6px;margin-top:31px;border-top:2.5px dashed rgba(232,121,47,.65)}
+@media(max-width:640px){.hflow{margin:20px 0 24px}.hflow .fi{width:64px}.hflow .ic{width:48px;height:48px}.hflow .ic svg{width:28px;height:28px}.hflow .fi p{font-size:10.5px}.hflow br.fb{display:inline}.hflow .dl{margin-top:24px;border-top-width:2px}}
