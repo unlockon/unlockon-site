@@ -305,7 +305,7 @@
 .cmpT .k{font-weight:900;background:#F6F7F9;font-size:14px!important}
 .cmpT .a{color:#7A8494}.cmpT .b{font-weight:700;background:#FFF6EF;color:var(--navy)}
 .cmpT .h>div{font-weight:900;font-size:15px;justify-content:center}.cmpT .h .a{background:#EEF0F3;color:#7A8494}.cmpT .h .b{background:var(--orange);color:#fff}
-.fd{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.fd{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .fc{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px 22px;text-align:center}
 .fc .r1{font-family:var(--en);font-weight:900;color:var(--orange);letter-spacing:.12em;font-size:13px;margin:0 0 6px}.fc b{font-size:18px;display:block;margin-bottom:10px}.fc p{font-size:14px;line-height:1.75;margin:0;color:#3A4A66}
 .fq{text-align:center;font-size:24px;font-weight:900;margin:44px 0 8px;line-height:1.6}.fn{text-align:center;font-size:14px;color:var(--sub);margin:0}
@@ -487,3 +487,17 @@ html{scroll-padding-top:80px}
 .kj .kj2{font-size:18px;font-weight:700;color:var(--navy);margin:0;line-height:1.7}
 .kj .kj3{font-size:15px;font-weight:500;color:var(--sub);margin:8px 0 0;line-height:1.7}
 @media (max-width:600px){.kj{padding:40px 0 8px}.kj .in{padding:0 18px}.kj .kj1{font-size:26px}.kj .kj2{font-size:15px}.kj .kj3{font-size:13px}}
+
+.madd{margin-top:4px}.madd b{color:var(--navy,#1E3560)}
+.ftdef{display:inline-block;margin-bottom:4px;color:rgba(255,255,255,.85)}
+@media (max-width:900px) and (min-width:601px){.fd{grid-template-columns:repeat(2,1fr)}}
+/* FVに流れのイラスト（11/30、HPのFVとトーンを統一・白背景用） */
+.kflow{display:flex;align-items:flex-start;width:100%;max-width:560px;margin:0 auto 22px}
+.kflow .fi{flex:none;width:96px;text-align:center}
+.kflow .ic{width:68px;height:68px;margin:0 auto;border-radius:50%;background:#EEF2F8;border:1.5px solid #D5DDEA;display:flex;align-items:center;justify-content:center}
+.kflow .ic svg{width:38px;height:38px}
+.kflow .ic.on{background:#E8792F;border-color:#E8792F}
+.kflow .fi p{margin:8px 0 0;font-size:13px;font-weight:700;color:#1E3560;line-height:1.35;white-space:nowrap}
+.kflow br.fb{display:none}
+.kflow .dl{flex:1;min-width:6px;margin-top:34px;border-top:2.5px dashed rgba(232,121,47,.65)}
+@media(max-width:640px){.kflow{margin:8px auto 20px}.kflow .fi{width:58px}.kflow .ic{width:44px;height:44px}.kflow .ic svg{width:26px;height:26px}.kflow .fi p{font-size:10px}.kflow br.fb{display:inline}.kflow .dl{margin-top:22px;border-top-width:2px}}
