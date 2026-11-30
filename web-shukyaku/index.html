@@ -62,14 +62,16 @@ header .btn{padding:9px 18px;font-size:13.5px}
 .hero::after{content:"";position:absolute;left:-200px;bottom:-320px;width:640px;height:640px;border-radius:50%;background:radial-gradient(circle,rgba(232,121,47,.16),rgba(232,121,47,0) 62%)}
 .hero .in{position:relative;z-index:1;display:grid;grid-template-columns:1.12fr .88fr;gap:56px;align-items:center}
 .hero .eyebrow{color:#F4B183}
-.hero h1{font-size:clamp(30px,4.6vw,50px);line-height:1.38;font-weight:900;margin-top:18px;letter-spacing:.01em}
+.hero h1{font-size:clamp(30px,4.6vw,50px);line-height:1.38;font-weight:900;margin-top:22px;letter-spacing:.01em}
 .hero h1 em{font-style:normal;color:#F4A161}
 .hero p.sub{margin-top:20px;color:#c9d4e6;font-size:17px}
 .hero p.sub b{color:#fff}
-.target{margin-top:28px;background:rgba(255,255,255,.07);border:1px solid rgba(244,177,131,.5);border-radius:12px;padding:16px 20px;display:flex;gap:16px;align-items:flex-start}
-.target .lb{flex:none;background:var(--grad);color:#fff;font-weight:900;font-size:13px;padding:4px 12px;border-radius:6px;margin-top:3px}
-.target b{display:block;font-size:19px;line-height:1.5}
-.target span{display:block;font-size:13px;color:#aebbd3;margin-top:4px;line-height:1.6}
+.for{display:inline-flex;align-items:stretch;border-radius:8px;overflow:hidden;background:#fff;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.for .fl{background:var(--ograd);color:#fff;font-family:Montserrat;font-weight:800;font-size:13px;letter-spacing:.14em;padding:10px 14px;display:flex;align-items:center}
+.for .ft{color:var(--navy);font-weight:900;font-size:clamp(15px,1.7vw,19px);padding:9px 18px;line-height:1.5;display:flex;align-items:center}
+.inds-chip{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.inds-chip li{font-size:13px;color:#dfe6f1;border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:3px 12px}
+.hero .cta-row .btn{padding:16px 22px}
 .hero .cta-row{margin-top:32px;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
 .hero .cta-note{font-size:12.5px;color:#aebbd3;margin-top:12px}
 
@@ -324,7 +326,6 @@ footer .cp{width:100%;border-top:1px solid rgba(255,255,255,.12);padding-top:16p
   .logo span{display:none}
   table.cmp{font-size:12.5px}
   table.cmp th,table.cmp td{padding:10px 6px}
-  .target{flex-direction:column;gap:8px}
   .page{padding:24px 18px 48px}
   .page .pf{left:18px;right:18px}
 }
@@ -360,13 +361,10 @@ footer .cp{width:100%;border-top:1px solid rgba(255,255,255,.12);padding-top:16p
 <div class="hero">
   <div class="in">
     <div>
-      <div class="eyebrow">WEB集客支援</div>
+      <div class="for"><span class="fl">FOR</span><span class="ft">個人向け・高単価で、<br>面談を経て成約する商材の会社さまへ</span></div>
       <h1>欲しい顧客を、<br><em>適正なCPAで</em>獲得する<br>仕組みをつくる。</h1>
       <p class="sub">狙う顧客に合わせた<b>診断コンテンツ</b>を企画し、<b>広告・LINE・予約</b>までの導線を設計。<br>リードの件数ではなく、<b>「誰を何円で獲得し、成約につながったか」</b>まで追って改善します。</p>
-      <div class="target">
-        <span class="lb">対象</span>
-        <div><b>個人向け・高単価で、<br class="sp">面談を経て成約する商材</b><span>不動産・保険・資産運用・住宅・自由診療・スクールなど。客単価が高く、年収や年齢で見込み度が変わる商材に向いています。</span></div>
-      </div>
+      <ul class="inds-chip"><li>投資用不動産</li><li>保険代理店</li><li>資産運用・IFA</li><li>住宅売買・注文住宅</li><li>自由診療</li><li>スクール</li><li>ほか高単価商材</li></ul>
       <div class="cta-row">
         <a class="btn o" href="https://docs.google.com/forms/d/e/1FAIpQLScr0qs4FmNU3PDeHApabsbFEbv1v2HXzuLQebowi0GBQObMBw/viewform" target="_blank" rel="noopener">無料のUNLOCK集客診断を受ける<span class="ar"></span></a>
         <a class="btn g" href="#report">診断レポートの見本を見る</a>
