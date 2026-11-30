@@ -508,3 +508,16 @@ a{color:inherit}
 .barr{display:flex;align-items:center;justify-content:center;color:var(--v);font-size:26px}
 @media(max-width:860px){.ba3{grid-template-columns:1fr}.barr{height:44px;transform:rotate(90deg)}.bc{padding:18px 14px}.bc .bt{font-size:19px}.bc li{font-size:14.5px;padding:10px 12px 10px 42px}}
 #os{background:#fff}#compare{background:var(--bg)}
+
+/* 答えの帯 */
+.reveal{background:linear-gradient(135deg,var(--vd),var(--v));color:#fff;border-radius:22px;padding:34px 32px 30px;text-align:center;margin:0 0 40px;box-shadow:0 18px 44px rgba(90,63,214,.3)}
+.reveal .rq{margin:0;font-size:16px;font-weight:700;color:#d9d2ff}
+.reveal .ra{margin:6px 0 22px;font-size:36px;font-weight:900;line-height:1.4}
+.reveal .ra em{font-style:normal;color:var(--y)}
+.r3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.r3 div{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:16px 12px}
+.r3 b{display:block;font-size:19px;color:var(--y)}
+.r3 span{display:block;font-size:14px;margin-top:4px;line-height:1.6;color:#efecff}
+.cmph{margin:0 0 14px;font-size:20px;font-weight:900}
+@media(max-width:760px){.reveal{padding:24px 16px}.reveal .ra{font-size:25px}.r3{grid-template-columns:1fr;gap:8px}.r3 span br{display:none}.r3 div{padding:12px}.r3 b{font-size:17px}.cmph{font-size:17px}}
+.wc3 .s{background:var(--vs);color:var(--vd)}.wc3 .s b{color:var(--v)}
