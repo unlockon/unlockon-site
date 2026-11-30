@@ -431,3 +431,20 @@ a{color:inherit}
 .cmp tbody th,.cmp thead th:first-child{border-right:1px solid #f3dc8f}
 .k2{border-right:1px solid #f3dc8f}
 @media(max-width:760px){.k2{background:#FFF6D6;padding:10px 16px;border-right:none}.a2{padding-top:10px}}
+
+/* FV：今日のToDo */
+.pn.todo{display:none}
+.fvwin .pn.todo{display:block}
+.fvwin .w2{grid-template-columns:1fr 1fr}
+.fvwin .bar1{grid-template-columns:44px 1fr 36px;gap:6px;font-size:11.5px}
+.todo .pt{display:flex;justify-content:space-between;align-items:baseline}
+.todo .pt span{font-size:10.5px;color:var(--v);font-weight:700}
+.todo ul{margin:0;padding:0;list-style:none}
+.todo li{display:flex;gap:8px;align-items:flex-start;font-size:12px;line-height:1.45;padding:6px 0;border-top:1px solid #f0eff4}
+.todo li:first-child{border-top:none}
+.todo li i{flex:none;width:14px;height:14px;border:2px solid var(--v);border-radius:4px;margin-top:2px}
+.todo li.dn i{background:var(--v);position:relative}
+.todo li.dn i:after{content:"✓";color:#fff;font-size:10px;font-style:normal;position:absolute;left:1px;top:-3px;font-weight:900}
+.todo li.dn span{color:#9aa0ac;text-decoration:line-through}
+@media(max-width:640px){.fvwin .w2{grid-template-columns:1fr}}
+.todo li span{flex:1}.todo li em{font-style:normal;flex:none}.todo li{align-items:center}.todo li i{margin-top:0;display:grid;place-items:center}.todo li.dn i:after{position:static}
