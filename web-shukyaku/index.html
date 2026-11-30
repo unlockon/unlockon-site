@@ -226,6 +226,14 @@ table.cmp td.win{color:var(--blue)}
 .svc ul{margin-top:10px;list-style:none;font-size:13.5px;color:var(--sub)}
 .svc li{padding-left:14px;position:relative;line-height:1.7}
 .svc li::before{content:"";position:absolute;left:0;top:.7em;width:6px;height:6px;border-radius:50%;background:var(--cyan)}
+.isopt{margin-top:20px;background:#fff;border:2px solid var(--or);border-radius:14px;padding:26px 28px;display:grid;grid-template-columns:1fr 1.5fr;gap:28px;align-items:start}
+.isopt .tg{display:inline-block;background:var(--ograd);color:#fff;font-size:12px;font-weight:900;padding:2px 10px;border-radius:4px}
+.isopt h3{font-size:21px;color:var(--navy);margin-top:8px;line-height:1.45}
+.isopt>div>p{font-size:14px;color:var(--sub);margin-top:8px}
+.isopt ol{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.isopt li{background:var(--bg);border-radius:10px;padding:12px 14px;font-size:13.5px;color:var(--sub);line-height:1.6}
+.isopt li b{display:block;color:var(--navy);font-size:15px}
+.isopt .nt{grid-column:1/-1;font-size:12.5px;color:var(--sub);border-top:1px dashed var(--line);padding-top:12px}
 .flow6{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:28px}
 .flow6 div{border-top:3px solid var(--navy);padding-top:10px}
 .flow6 div:nth-child(n+5){border-color:var(--blue)}
@@ -298,6 +306,8 @@ footer .cp{width:100%;border-top:1px solid rgba(255,255,255,.12);padding-top:16p
   .calc>div+div::before{display:none}
   .ex-grid,.rep,.price,.deliv{grid-template-columns:1fr}
   .flow6{grid-template-columns:1fr 1fr}
+  .isopt{grid-template-columns:1fr;padding:22px 18px}
+  .isopt ol{grid-template-columns:1fr}
   .inds{grid-template-columns:1fr 1fr}
   .page{aspect-ratio:auto;padding-bottom:48px}
   .sp{display:inline}
@@ -340,7 +350,6 @@ footer .cp{width:100%;border-top:1px solid rgba(255,255,255,.12);padding-top:16p
       <a href="#roi">費用対効果</a>
       <a href="#report">診断レポート</a>
       <a href="#service">サービス内容</a>
-      <a href="#price">料金</a>
       <a href="#faq">よくあるご質問</a>
     </nav>
     <a class="btn o" href="https://docs.google.com/forms/d/e/1FAIpQLScr0qs4FmNU3PDeHApabsbFEbv1v2HXzuLQebowi0GBQObMBw/viewform" target="_blank" rel="noopener">無料で集客診断</a>
@@ -411,7 +420,7 @@ footer .cp{width:100%;border-top:1px solid rgba(255,255,255,.12);padding-top:16p
       <div>面談<small>御社の営業</small></div>
       <div>成約<small>数字を共有</small></div>
     </div>
-    <div class="fscope"><span>当社が設計・改善する範囲</span><span>御社の営業（数字は一緒に確認）</span></div>
+    <div class="fscope"><span>当社が設計・改善する範囲</span><span>御社の営業（立ち上げ支援はオプション）</span></div>
     <div class="pts">
       <div><div class="n">01</div><b>売り込まずに<br>反応が取れる</b><p>相談・資料請求より心理的なハードルが低く、検討初期の層にも届く入口をつくります。</p></div>
       <div><div class="n">02</div><b>獲得した時点で<br>見込み度が分かる</b><p>年収帯・年齢・検討時期などを設問に組み込み、欲しい顧客かどうかを申込み時点で判別します。</p></div>
@@ -611,6 +620,16 @@ footer .cp{width:100%;border-top:1px solid rgba(255,255,255,.12);padding-top:16p
       <div><div class="n">03</div><b>LINE</b><ul><li>診断結果の受け渡し</li><li>ステップ配信の設計</li><li>予約までの導線</li><li>掘り起こし配信</li></ul></div>
       <div><div class="n">04</div><b>分析・改善</b><ul><li>月次KPIレポート</li><li>定例ミーティング</li><li>面談・成約の結果を反映</li><li>入口・媒体の予算配分</li></ul></div>
     </div>
+    <div class="isopt">
+      <div><span class="tg">オプション</span><h3>インサイドセールスの<br>立ち上げも支援します</h3><p>集まった問い合わせを、面談につなげる社内の仕組みづくりです。電話・LINEでの初回連絡から面談設定までを、御社の社員さまが回せる状態にします。</p></div>
+      <ol>
+        <li><b>体制とKPIの設計</b>人数・役割・追いかける数字（連絡率・面談率など）を決める</li>
+        <li><b>トークスクリプト</b>初回連絡・ヒアリング・面談設定までの話し方の型をつくる</li>
+        <li><b>社員さまの育成</b>ロールプレイと通話の振り返りで、独り立ちまで伴走する</li>
+        <li><b>数字の振り返り</b>広告側の数字と同じ表で、連絡〜面談の転換率を毎月確認する</li>
+      </ol>
+      <p class="nt">※架電・面談の代行はお受けしていません。御社の社員さまが自走できる状態をつくる支援です。内容と期間は、御社の体制に合わせてご提案します。</p>
+    </div>
     <div class="flow6">
       <div><i>STEP 1</i><b>現状ヒアリング</b><span>広告・LP・LINE・営業の数字を拝見</span></div>
       <div><i>STEP 2</i><b>課題分析・戦略設計</b><span>狙う顧客と目標CPAを決める</span></div>
@@ -620,31 +639,12 @@ footer .cp{width:100%;border-top:1px solid rgba(255,255,255,.12);padding-top:16p
       <div><i>STEP 6</i><b>分析・改善</b><span>月次で数字を見て改善</span></div>
     </div>
     <div class="deliv">
-      <div><b>初期企画でお渡しするもの</b><p>集客設計書（15〜20ページ）：狙う顧客と良質リードの定義／入口の企画書／導線図／KPI表と目標CPA／制作・運用会社への指示書。契約から3〜4週間でお渡しし、60分の説明会を行います。</p></div>
-      <div><b>毎月お渡しするもの</b><p>月次KPIレポート（翌月第5営業日まで）と元データの共有。立ち上げ3か月は隔週60分、その後は月1回の定例で改善を決めます。2本目以降の入口の企画も、6か月に1本まで月額に含みます。</p></div>
+      <div><b>初期企画でお渡しするもの</b><p>集客設計書（15〜20ページ）：狙う顧客と良質リードの定義／入口の企画書／導線図／KPI表と目標CPA／制作・運用会社への指示書。ご契約から3〜4週間でお渡しし、60分の説明会を行います。</p></div>
+      <div><b>毎月お渡しするもの</b><p>月次KPIレポート（翌月第5営業日まで）と元データの共有。立ち上げ3か月は隔週60分、その後は月1回の定例で改善を決めます。2本目以降の入口の企画もご支援します。</p></div>
     </div>
   </div>
 </section>
 
-<!-- PRICE -->
-<section id="price">
-  <div class="in">
-    <div class="eyebrow">PRICE</div>
-    <h2 class="ttl">料金</h2>
-    <div class="price">
-      <div class="pc"><div class="k">初期企画費</div><div class="v">100<small>万円</small></div><p>ターゲット定義・入口の企画・導線とKPIの設計・制作ディレクション。契約時に一括でお支払いいただきます。</p></div>
-      <div class="pc m"><div class="k">月額コンサルティング</div><div class="v">50<small>万円／月</small></div><p>月次KPIレポート・定例・改善指示・運用会社のディレクション・営業との連携。配信を開始した月からのご請求です。</p></div>
-    </div>
-    <table class="opt">
-      <tr><th>広告運用費</th><td>広告費の20%（当社連携の運用パートナーをご利用の場合）</td></tr>
-      <tr><th>広告媒体費</th><td>お客さまから媒体へ直接お支払いいただきます（当社での預かり・立替はしません）</td></tr>
-      <tr><th>診断LP・クリエイティブ</th><td>個別にお見積りします</td></tr>
-      <tr><th>LINE構築／運用</th><td>初期50万円／月40万円（必要な場合のみ）</td></tr>
-      <tr><th>最低契約期間</th><td>配信開始から6か月</td></tr>
-    </table>
-    <p class="note" style="margin-top:12px">※表示価格は税抜です。少数の会社さまに集中するため、同時にお受けできる社数に上限を設けています。</p>
-  </div>
-</section>
 
 <!-- PROFILE -->
 <section class="bg">
@@ -671,7 +671,7 @@ footer .cp{width:100%;border-top:1px solid rgba(255,255,255,.12);padding-top:16p
       <details open><summary>成果の保証はありますか？</summary><p>成果の保証はしていません。その代わりに、初期企画の段階で「許容できる成約CPA」と途中の目標（リードCPA・狙った顧客の割合・面談率）を数字で合意し、毎月のレポートでその差を確認しながら改善します。</p></details>
       <details open><summary>広告をまだ出していませんが、相談できますか？</summary><p>はい。無料の集客診断も広告未実施の会社さまが回答できる設計です。何から始めるか、どの媒体・入口で始めるかから一緒に決めます。</p></details>
       <details open><summary>今の広告会社はそのままでも導入できますか？</summary><p>できます。当社が企画とディレクションを担当し、既存の広告会社には指示書の形で連携します。当社連携の運用パートナーへの切り替えもご相談いただけます。</p></details>
-      <details open><summary>営業代行やインサイドセールス代行もお願いできますか？</summary><p>代行はお受けしていません。面談・成約の数字は一緒に確認し、必要に応じてオプションでインサイドセールスの立ち上げや社員さまの育成をご支援します。</p></details>
+      <details open><summary>インサイドセールスもお願いできますか？</summary><p>代行はお受けしていませんが、インサイドセールスの立ち上げはオプションでご支援します。体制とKPIの設計、トークスクリプト、社員さまの育成まで行い、御社の中で回る状態をつくります。</p></details>
       <details open><summary>どのくらいの期間で配信を始められますか？</summary><p>契約から約3〜3.5か月が目安です（LP制作に約1か月、LINE構築に1.5〜2か月）。LINEを使わない構成であれば短くなります。</p></details>
       <details open><summary>無料診断を受けたら営業されますか？</summary><p>結果レポートをお届けしたあと、初回ヒアリングはご希望の方のみです。レポートの確認だけでも構いません。</p></details>
     </div>
