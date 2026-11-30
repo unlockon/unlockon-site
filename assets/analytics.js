@@ -19,9 +19,9 @@
     '1Wadv1XWsuoTryicn_GsCDWkYl4f9sPdVw8x3bEHQk1c': 'お問い合わせ'
   };
   document.addEventListener('click', function(e){
-    var a = e.target.closest && e.target.closest('a[href*="docs.google.com/forms"]');
+    var a = e.target.closest && e.target.closest('a[href*="docs.google.com/forms"],a[href*="calendar.app.google"]');
     if (!a) return;
-    var form = 'その他';
+    var form = a.href.indexOf('calendar.app.google') > -1 ? '相談予約' : 'その他';
     for (var k in FORMS) if (a.href.indexOf(k) > -1) { form = FORMS[k]; break; }
     var sec = a.closest('section,header,footer,.sticky,.sbar');
     gtag('event', 'form_click', {
