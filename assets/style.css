@@ -331,3 +331,20 @@ ul,ol{list-style:none}
   .hero-vis{padding-bottom:48px;margin-right:12px}
   .hv2{right:-12px;width:64%}
 }
+/* v19 FV：重ねずに2画面を自動で切り替え（11/30） */
+.hero-vis{padding-bottom:0}
+.hv-frame{position:relative;aspect-ratio:1100/880;border-radius:12px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.35);background:#fff}
+.hv-frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center top;border-radius:0;box-shadow:none;background:#fff;right:auto;bottom:auto}
+.hv1{animation:hvA 10s infinite}
+.hv2{opacity:0;animation:hvB 10s infinite}
+@keyframes hvA{0%,42%{opacity:1}50%,92%{opacity:0}100%{opacity:1}}
+@keyframes hvB{0%,42%{opacity:0}50%,92%{opacity:1}100%{opacity:0}}
+.hv-tabs{display:flex;gap:8px;margin-top:16px}
+.hv-tabs span{font-size:13px;font-weight:700;padding:6px 14px;border-radius:999px;color:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.2)}
+.hv-tabs .t1{animation:tbA 10s infinite}
+.hv-tabs .t2{animation:tbB 10s infinite}
+@keyframes tbA{0%,42%{background:#2563A8;color:#fff;border-color:#2563A8}50%,92%{background:transparent;color:rgba(255,255,255,.55);border-color:rgba(255,255,255,.2)}100%{background:#2563A8;color:#fff;border-color:#2563A8}}
+@keyframes tbB{0%,42%{background:transparent;color:rgba(255,255,255,.55);border-color:rgba(255,255,255,.2)}50%,92%{background:#5A3FD6;color:#fff;border-color:#5A3FD6}100%{background:transparent;color:rgba(255,255,255,.55);border-color:rgba(255,255,255,.2)}}
+.hv-cap{position:static;margin-top:8px}
+@media (max-width:880px){.hero-vis{margin-right:0}}
+@media (prefers-reduced-motion:reduce){.hv1,.hv2,.hv-tabs span{animation:none}.hv2{opacity:0}.hv-tabs .t1{background:#2563A8;color:#fff}}
