@@ -269,3 +269,87 @@ ul,ol{list-style:none}
 .svc-o{--c:#B8862B;--tint:#F6EEDC}
 /* v12 フッターに社名・住所 */
 .ft-addr{font-size:12px;line-height:1.7;color:rgba(255,255,255,.7)}
+/* v13 サービス4つ（11/30）：営業資産化の専用色（紫）と、悩み・診断の2×2 */
+.svc-p{--c:#5A3FD6;--tint:#EFECFB}
+.grid4{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+@media (max-width:880px){.grid4{grid-template-columns:1fr}}
+/* v14 売却準備を経営管理室の中へ・その他の事業（11/30） */
+.sub-svc{margin-top:28px;border-top:1px dashed var(--line);padding-top:24px}
+.sub-ttl{font-size:13px;font-weight:700;color:var(--c,var(--navy));margin-bottom:6px}
+.sub-ttl b{display:block;font-size:20px;color:var(--navy);margin-top:2px}
+.other-biz{margin-top:28px;background:var(--beige);border-radius:12px;padding:24px 28px}
+.other-biz .sub-ttl{color:var(--sub)}
+.other-biz p{font-size:14.5px;color:var(--sub)}
+.other-biz p b{display:block;color:var(--navy);font-size:16px;margin-bottom:2px}
+/* v15 悩みカード（11/30）：サービス色で行き先と対応させる */
+.iss{--c:var(--navy);--tint:#F1F3F7;border:0;border-top:5px solid var(--c);box-shadow:0 2px 14px rgba(30,53,96,.06);padding:28px 28px 24px;position:relative}
+.iss-b{--c:#2563A8;--tint:#EEF4FB}.iss-p{--c:#5A3FD6;--tint:#EFECFB}.iss-o{--c:#B8862B;--tint:#F6EEDC}.iss-g{--c:#1F7A5C;--tint:#EDF6F2}
+.iss-no{font-family:var(--en);font-weight:800;font-size:30px;line-height:1;color:var(--c);margin-bottom:10px}
+.iss h3{font-size:20px;line-height:1.5;margin-bottom:16px}
+.iss li{font-size:15px;color:var(--ink)}
+.iss li::before{background:var(--c)}
+.iss-to{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--tint);color:var(--c);font-weight:700;font-size:14.5px;text-decoration:none;border-radius:8px;padding:12px 16px;margin-top:20px;transition:.2s}
+.iss-to span{font-size:18px;transition:transform .2s}
+.iss-to:hover{background:var(--c);color:#fff}.iss-to:hover span{transform:translateX(4px)}
+.iss ul{margin-bottom:4px}
+.svc{scroll-margin-top:90px}
+@media (max-width:560px){.iss{padding:24px 20px 20px}.iss h3{font-size:18px}}
+.card.iss{border:0;border-top:5px solid var(--c)}
+/* v16 サービス欄を「一言＋要点3つ」に（11/30、文字を減らす） */
+.pts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 0 14px}
+.pts li{background:var(--tint);border-radius:10px;padding:16px 18px;font-size:14px;color:var(--sub);line-height:1.7}
+.pts b{display:block;color:var(--c);font-size:16px;margin-bottom:4px}
+.svc-meta{font-size:13.5px;color:var(--sub)}
+.svc .svc-cta{margin-top:18px}
+.sub-svc .sub-txt{font-size:14.5px;color:var(--sub);margin-top:6px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.tags li{border:1px solid #1F7A5C;color:#1F7A5C;border-radius:999px;padding:4px 14px;font-size:13px;font-weight:700}
+.sub-svc .btn-ghost-navy{border-color:#1F7A5C;color:#1F7A5C}
+.sub-svc .btn-ghost-navy:hover{background:#1F7A5C;color:#fff}
+.sub-svc .sub-ttl{color:#1F7A5C}
+@media (max-width:880px){.pts{grid-template-columns:1fr;gap:8px}.pts li{padding:12px 16px}}
+/* v17 サービス欄に見本画面（11/30） */
+.svc-body{display:grid;grid-template-columns:1fr 1.1fr;gap:32px;align-items:start}
+.svc-body .pts{grid-template-columns:1fr;gap:8px;margin:16px 0 12px}
+.svc-body .pts li{padding:12px 16px}
+.svc-fig{margin:0}
+.svc-fig img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line);box-shadow:0 6px 24px rgba(30,53,96,.10);background:#fff}
+.svc-fig figcaption{font-size:12.5px;color:var(--sub);margin-top:8px;text-align:center}
+@media (max-width:880px){.svc-body{grid-template-columns:1fr;gap:20px}}
+/* v18 ファーストビュー：右に見本画面（11/30） */
+.hero{background-image:none;padding:96px 0 96px}
+.hero-in{display:grid;grid-template-columns:1fr 1.05fr;gap:48px;align-items:center}
+.hero-jp{font-size:clamp(30px,3.9vw,50px)}
+.hero-vis{position:relative;padding-bottom:64px}
+.hero-vis img{display:block;border-radius:12px;box-shadow:0 18px 50px rgba(0,0,0,.35);background:#fff}
+.hv1{width:100%}
+.hv2{position:absolute;width:62%;right:-18px;bottom:0}
+.hv-cap{position:absolute;left:0;bottom:-26px;font-size:11.5px;color:rgba(255,255,255,.55)}
+@media (max-width:880px){
+  .hero{padding:64px 0 72px}
+  .hero-in{grid-template-columns:1fr;gap:36px}
+  .hero-vis{padding-bottom:48px;margin-right:12px}
+  .hv2{right:-12px;width:64%}
+}
+/* v19 FV：重ねずに2画面を自動で切り替え（11/30） */
+.hero-vis{padding-bottom:0}
+.hv-frame{position:relative;aspect-ratio:1100/880;border-radius:12px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.35);background:#fff}
+.hv-frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center top;border-radius:0;box-shadow:none;background:#fff;right:auto;bottom:auto}
+.hv1{animation:hvA 10s infinite}
+.hv2{opacity:0;animation:hvB 10s infinite}
+@keyframes hvA{0%,42%{opacity:1}50%,92%{opacity:0}100%{opacity:1}}
+@keyframes hvB{0%,42%{opacity:0}50%,92%{opacity:1}100%{opacity:0}}
+.hv-tabs{display:flex;gap:8px;margin-top:16px}
+.hv-tabs span{font-size:13px;font-weight:700;padding:6px 14px;border-radius:999px;color:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.2)}
+.hv-tabs .t1{animation:tbA 10s infinite}
+.hv-tabs .t2{animation:tbB 10s infinite}
+@keyframes tbA{0%,42%{background:#2563A8;color:#fff;border-color:#2563A8}50%,92%{background:transparent;color:rgba(255,255,255,.55);border-color:rgba(255,255,255,.2)}100%{background:#2563A8;color:#fff;border-color:#2563A8}}
+@keyframes tbB{0%,42%{background:transparent;color:rgba(255,255,255,.55);border-color:rgba(255,255,255,.2)}50%,92%{background:#5A3FD6;color:#fff;border-color:#5A3FD6}100%{background:transparent;color:rgba(255,255,255,.55);border-color:rgba(255,255,255,.2)}}
+.hv-cap{position:static;margin-top:8px}
+@media (max-width:880px){.hero-vis{margin-right:0}}
+@media (prefers-reduced-motion:reduce){.hv1,.hv2,.hv-tabs span{animation:none}.hv2{opacity:0}.hv-tabs .t1{background:#2563A8;color:#fff}}
+.other-biz .note-s{font-size:12.5px;margin-top:6px}
+/* v20 WEB集客支援は見本なし：要点を横3列にして高さをそろえる（11/30） */
+.svc-body.nofig{grid-template-columns:1fr}
+.svc-body.nofig .pts{grid-template-columns:repeat(3,1fr)}
+@media (max-width:880px){.svc-body.nofig .pts{grid-template-columns:1fr}}
