@@ -632,3 +632,33 @@ mark.tbc{background:#FFE14D;color:#16181D;padding:0 3px;border-radius:3px}
 .dz-td.dn span{text-decoration:line-through;color:#7d74a8}
 .dz-td.dn i{background:#7C5CFF;border-color:#7C5CFF}
 .fvwin .sample{margin-top:10px}
+/* FV dashboard: white base (11/30) */
+.dz{background:#FFFFFF;border:1px solid #E4E0F5;color:#16181D;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.dz-top{background:#F4F2FB;border-bottom:1px solid #E9E5F7}
+.dz-top>i{background:#D6D0EE}
+.dz-ttl{color:#3B2A99}
+.dz-live{background:#E6F7EF;color:#178a5a}
+.dz-ring circle:first-of-type{stroke:#EFEBFF}
+.dz-ring span,.dz-lb,.dz-k3 p,.dz-sub{color:#6B6690}
+.dz-ring b,.dz-big{color:#241653}
+.dz-big small,.dz-k3 b small{color:#6B6690}
+.dz-gap{background:#FFF6D6;color:#8a6a00}
+.dz-gap b{color:#241653}
+.dz-chart,.dz-k3 div,.dz-pn{background:#F8F7FD;border-color:#ECE8F8}
+.dz-ch,.dz-pt{color:#3B2A99}
+.dz-lg{color:#8a85a8}
+.dz-lg i{border-top-color:#6d52f0}
+.dz-lg i.t{border-top-color:#E0A800}
+.dz-now{background:#241653;color:#fff}
+.dz-k3 b{color:#241653}
+.dz-k3 em.up{color:#178a5a}
+.dz-pt em{color:#6d52f0}
+.dz-br span{color:#4a4566}
+.dz-br div{background:#E9E5F7}
+.dz-br b{color:#241653}
+.dz-br.lo b{color:#d43f55}
+.dz-td{border-top-color:#ECE8F8;color:#241653}
+.dz-td em{background:#EFEBFF;color:#4a4566}
+.dz-td em.r{background:#FDE7EA;color:#c42f45}
+.dz-td em.y{background:#FFF6D6;color:#8a6a00}
+.dz-td.dn span{color:#a39fbf}
