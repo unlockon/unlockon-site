@@ -474,3 +474,12 @@ a{color:inherit}
 .wc.todo .pt span{color:var(--sub);font-weight:700}
 .wc.todo li{font-size:13px}
 .cd.todo ul{margin:4px 0 0}
+
+/* 画面紹介：スマホを右と同じ高さに */
+@media(min-width:901px){
+ .scr2{align-items:stretch}
+ .phwrap{display:flex}
+ .phwrap .phone{display:flex;flex-direction:column;width:100%}
+ .phwrap .scr{flex:1;display:flex;flex-direction:column;background:#f7f6fb}
+}
+.phwrap .rw .tg{min-width:34px;text-align:center}
