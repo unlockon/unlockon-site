@@ -286,3 +286,18 @@ a{color:inherit}
 .tabs button[aria-selected="true"]{background:var(--v);color:#fff}
 .g6[hidden]{display:none}
 @media(max-width:640px){.tabs{margin-top:-8px}.tabs button{flex:1;font-size:14px;padding:8px 10px}}
+
+/* FV：PC画面 */
+.fv .in{grid-template-columns:minmax(0,1fr) minmax(0,560px);align-items:center}
+.fvwin{padding:0 0 56px}
+.fvwin .win{box-shadow:0 0 60px rgba(90,63,214,.45);border-color:#34363f}
+.fvwin .sample{color:#a9a6b8}
+.fvwin .k4 b{font-size:18px}
+.phwrap .phone{border-radius:38px;border-bottom:3px solid #34363f;padding-bottom:12px;max-width:320px;margin:0 auto;box-shadow:0 18px 50px rgba(22,24,29,.18)}
+.phwrap .scr{border-radius:28px}
+.scr2{grid-template-columns:320px minmax(0,1fr)}
+@media(max-width:1080px){.fv .in{grid-template-columns:1fr}.fvwin{padding:0 0 40px}}
+@media(max-width:900px){.scr2{grid-template-columns:1fr}}
+.fvwin .win{color:var(--ink)}
+@media(min-width:1081px){.fv .in{grid-template-columns:minmax(0,1fr) 500px;gap:40px}.fv h1{font-size:36px}.eq{flex-wrap:nowrap;gap:6px}.eq span{font-size:15px;padding:7px 11px}.fvwin .k4 b{font-size:16px}}
+.fn small{white-space:nowrap;font-size:10px;letter-spacing:-.02em}
