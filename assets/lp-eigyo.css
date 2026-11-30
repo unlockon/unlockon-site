@@ -452,3 +452,16 @@ a{color:inherit}
 .gh{background:var(--v);color:#fff;border-bottom:none}
 .gh span{color:var(--y)}
 .gx{border-top:none}
+
+/* こんな経験、ありませんか */
+.want2{margin-top:40px}
+.wq2{margin:0 0 16px;text-align:center;font-size:22px;font-weight:900}
+.w3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.wc3{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 8px 24px rgba(22,24,29,.06)}
+.wc3 .t{margin:0;padding:18px 20px 4px;font-size:18px;font-weight:900}
+.wc3 .d{margin:0;padding:0 20px 18px;font-size:16px;color:#B42318;font-weight:700;flex:1}
+.wc3 .d span{color:var(--sub);font-weight:500;margin-right:2px}
+.wc3 .s{margin:0;padding:14px 20px;background:var(--v);color:#fff;font-size:15px;font-weight:700;line-height:1.55}
+.wc3 .s b{display:block;font-size:12px;color:var(--y);letter-spacing:.06em}
+.wa2{margin:22px 0 0;text-align:center;font-size:19px;font-weight:900}
+@media(max-width:860px){.w3{grid-template-columns:1fr;gap:10px}.wq2{font-size:19px}.wa2{font-size:16px}.wc3 .t{padding:14px 16px 2px;font-size:16px}.wc3 .d{padding:0 16px 12px;font-size:15px}.wc3 .s{padding:12px 16px;font-size:14px}}
