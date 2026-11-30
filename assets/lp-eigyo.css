@@ -313,3 +313,14 @@ a{color:inherit}
 #founder .cr dt,#founder .cr dd{border-bottom-color:#d6cff5}
 #founder .cr dt{color:var(--v)}
 #founder .cr dd b{color:var(--v)}
+/* FVの管理画面を控えめに */
+.fvwin .win{box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.fvwin .w2{grid-template-columns:1fr}
+.fvwin .w2 .pn:last-child,.fvwin .pn .pt[style],.fvwin .pn .pt[style]~.bar1{display:none}
+.fvwin .wc{padding:14px}
+.fvwin .k4 div{padding:8px 10px}
+.fvwin .k4 em{display:none}
+.fvwin{max-width:440px;width:100%;justify-self:end}
+@media(min-width:1081px){.fv .in{grid-template-columns:minmax(0,1fr) 440px}}
+@media(max-width:1080px){.fvwin{justify-self:center}}
+@media(max-width:640px){.fvwin .k4{grid-template-columns:1fr 1fr}}
