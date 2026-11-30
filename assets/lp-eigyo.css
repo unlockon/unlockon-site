@@ -356,3 +356,11 @@ a{color:inherit}
 .gh span{color:var(--v)}
 .gh em{background:var(--y);color:var(--ink)}
 .gx{border-top:4px solid var(--v)}
+
+/* 業種の切り替え：セグメント型 */
+.seg{display:flex;align-items:center;gap:12px;margin:-16px 0 18px;flex-wrap:wrap}
+.seg>span{font-size:14px;font-weight:700;color:var(--sub)}
+.seg .tabs{margin:0;display:inline-flex;gap:0;background:#ebeaf0;border-radius:999px;padding:4px}
+.seg .tabs button{border:none;background:transparent;color:var(--sub);padding:8px 20px;border-radius:999px;font-size:15px}
+.seg .tabs button[aria-selected="true"]{background:#fff;color:var(--ink);box-shadow:0 2px 6px rgba(0,0,0,.12)}
+@media(max-width:640px){.seg{margin-top:-8px}.seg .tabs{display:flex;width:100%}.seg .tabs button{flex:1;padding:8px 6px}}
