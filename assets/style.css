@@ -349,3 +349,7 @@ ul,ol{list-style:none}
 @media (max-width:880px){.hero-vis{margin-right:0}}
 @media (prefers-reduced-motion:reduce){.hv1,.hv2,.hv-tabs span{animation:none}.hv2{opacity:0}.hv-tabs .t1{background:#2563A8;color:#fff}}
 .other-biz .note-s{font-size:12.5px;margin-top:6px}
+/* v20 WEB集客支援は見本なし：要点を横3列にして高さをそろえる（11/30） */
+.svc-body.nofig{grid-template-columns:1fr}
+.svc-body.nofig .pts{grid-template-columns:repeat(3,1fr)}
+@media (max-width:880px){.svc-body.nofig .pts{grid-template-columns:1fr}}
