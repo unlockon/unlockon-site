@@ -301,3 +301,15 @@ a{color:inherit}
 .fvwin .win{color:var(--ink)}
 @media(min-width:1081px){.fv .in{grid-template-columns:minmax(0,1fr) 500px;gap:40px}.fv h1{font-size:36px}.eq{flex-wrap:nowrap;gap:6px}.eq span{font-size:15px;padding:7px 11px}.fvwin .k4 b{font-size:16px}}
 .fn small{white-space:nowrap;font-size:10px;letter-spacing:-.02em}
+
+/* 代表欄：黒をやめて薄紫に */
+#founder{background:var(--vs);color:var(--ink)}
+#founder .hd .en{color:var(--v)}
+#founder .hd h2 em{color:var(--v)}
+#founder .fd .id .role{color:var(--sub)}
+#founder .fd .id .name span{color:var(--v)}
+#founder .fd .id .msg{border-left-color:var(--v);color:var(--ink)}
+#founder .cr{border-top-color:#d6cff5}
+#founder .cr dt,#founder .cr dd{border-bottom-color:#d6cff5}
+#founder .cr dt{color:var(--v)}
+#founder .cr dd b{color:var(--v)}
