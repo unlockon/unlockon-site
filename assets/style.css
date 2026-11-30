@@ -353,3 +353,10 @@ ul,ol{list-style:none}
 .svc-body.nofig{grid-template-columns:1fr}
 .svc-body.nofig .pts{grid-template-columns:repeat(3,1fr)}
 @media (max-width:880px){.svc-body.nofig .pts{grid-template-columns:1fr}}
+/* v21 色の入れ替え（11/30）：WEB集客支援＝資料・チラシと同じ緑（ティール）、売却準備支援＝ゴールド */
+.svc-o,.iss-o{--c:#0E8C8A;--tint:#E3F4F3}
+.iss-g{--c:#B8862B;--tint:#F6EEDC}
+.tags li{border-color:#B8862B;color:#B8862B}
+.sub-svc .btn-ghost-navy{border-color:#B8862B;color:#B8862B}
+.sub-svc .btn-ghost-navy:hover{background:#B8862B;color:#fff}
+.sub-svc .sub-ttl{color:#B8862B}
