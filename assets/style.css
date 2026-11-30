@@ -376,3 +376,11 @@ ul,ol{list-style:none}
 .card-cta[class*="dg-"] .card-sub{color:var(--c)!important}
 .card-cta[class*="dg-"] .btn{background:var(--c);border-color:var(--c);color:#fff}
 .card-cta[class*="dg-"] .btn:hover{filter:brightness(1.08)}
+/* v24 その他の事業（解体）をカードに（12/1） */
+.other-biz{background:#fff;border:1px solid var(--line);border-left:6px solid #5B6B7A;border-radius:12px;box-shadow:0 2px 14px rgba(30,53,96,.05)}
+.ob-row{display:flex;align-items:center;gap:20px;margin:6px 0 4px}
+.ob-ic{flex:none;width:60px;height:60px;border-radius:50%;background:#5B6B7A;display:flex;align-items:center;justify-content:center}
+.ob-ic svg{width:34px;height:34px}
+.ob-txt{flex:1}.ob-txt p{margin:0}
+.ob-btn{flex:none;background:#5B6B7A;border-color:#5B6B7A;color:#fff}
+@media(max-width:640px){.ob-row{flex-wrap:wrap;gap:14px}.ob-ic{width:48px;height:48px}.ob-ic svg{width:28px;height:28px}.ob-btn{width:100%;text-align:center}}
