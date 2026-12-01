@@ -437,3 +437,4 @@ ul,ol{list-style:none}
 @media (max-width:880px){.hero-in{grid-template-columns:1fr;gap:32px}.hflow .fi{width:80px}.hflow .ic{width:60px;height:60px}.hflow .ic svg{width:34px;height:34px}.hflow .fi p{font-size:12.5px}.hflow .dl{margin-top:30px}}
 @media(max-width:640px){.hflow{margin:22px 0 26px}.hflow .fi{width:64px}.hflow .ic{width:48px;height:48px}.hflow .ic svg{width:28px;height:28px}.hflow .fi p{font-size:10.5px}.hflow .dl{margin-top:24px}.hero .btn{font-size:16px;padding:16px 32px}}
 .hero::after{display:none}
+.hero .eyebrow{font-size:clamp(16px,1.55vw,22px);letter-spacing:.08em;color:var(--navy)}
