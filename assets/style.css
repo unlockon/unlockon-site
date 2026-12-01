@@ -418,3 +418,22 @@ ul,ol{list-style:none}
 .hero-jp{font-size:clamp(26px,2.9vw,40px)}
 @media (min-width:881px){.hero-jp .nw{white-space:nowrap}}
 .hv-frame img.hv3{object-position:center}
+/* v26 FV バランス調整（12/1） */
+.hero{padding:72px 0 76px}
+.hero .wrap.hero-in{max-width:1240px}
+.hero-in{grid-template-columns:1fr 1.05fr;gap:64px;align-items:center}
+.hero .eyebrow{font-size:15px;letter-spacing:.12em}
+.hero-jp{font-size:clamp(30px,3.3vw,50px);line-height:1.4;margin-top:14px}
+.hero-body{font-size:clamp(16px,1.35vw,19px);margin-top:18px}
+.hflow{max-width:none;margin:34px 0 38px;justify-content:space-between}
+.hflow .fi{width:104px}
+.hflow .ic{width:74px;height:74px}
+.hflow .ic svg{width:42px;height:42px}
+.hflow .fi p{font-size:14px}
+.hflow .dl{flex:1;margin-top:37px;min-width:12px}
+.hero .btn{font-size:17px;padding:18px 40px}
+.hv-tabs{justify-content:center;margin-top:18px}
+.hv-cap{text-align:center}
+@media (max-width:880px){.hero-in{grid-template-columns:1fr;gap:32px}.hflow .fi{width:80px}.hflow .ic{width:60px;height:60px}.hflow .ic svg{width:34px;height:34px}.hflow .fi p{font-size:12.5px}.hflow .dl{margin-top:30px}}
+@media(max-width:640px){.hflow{margin:22px 0 26px}.hflow .fi{width:64px}.hflow .ic{width:48px;height:48px}.hflow .ic svg{width:28px;height:28px}.hflow .fi p{font-size:10.5px}.hflow .dl{margin-top:24px}.hero .btn{font-size:16px;padding:16px 32px}}
+.hero::after{display:none}
