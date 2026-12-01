@@ -15,6 +15,7 @@
     '1FAIpQLSe_AEtY58nITSL4fysFP0we7L3E5vW6d-9pd56apk4U8M7JZw': '経営診断',
     '1FAIpQLScr0qs4FmNU3PDeHApabsbFEbv1v2HXzuLQebowi0GBQObMBw': '集客診断',
     '1GCyr77BBxJ8v6hau07Pu1oZGEM-dN-XFCLn2GmGxDAE': '価値診断',
+    '1FAIpQLSdckROa0mvqe7EQVbhGR9SH9K7hKo3fzXE_mDEqKZ5QQpRPmw': '営業資産診断',
     '1bwQeg44xiwhhfptpTKZlq7jVCj8nYWYMxt1SSaVt6bg': '営業資産診断',
     '1Wadv1XWsuoTryicn_GsCDWkYl4f9sPdVw8x3bEHQk1c': 'お問い合わせ'
   };
