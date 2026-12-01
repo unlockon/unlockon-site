@@ -444,3 +444,4 @@ ul,ol{list-style:none}
 @media (max-width:1100px){.hero-cta{flex-wrap:wrap}.hero-dg{max-width:none}}
 .hero-dg{max-width:330px}.hero-dg b{white-space:nowrap}@media (max-width:560px){.hero-dg b{white-space:normal}}
 @media (min-width:561px){.hero-dg .nw{display:block}}
+.hero-jp{font-weight:900}
