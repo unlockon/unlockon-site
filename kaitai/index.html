@@ -320,7 +320,7 @@ footer a{color:#fff}
             <p class="hint">解体工事の進め方（更地にする時期・整地の仕上げ方など）の参考にします。当社は土地の売却・購入のご紹介は行いません。</p></div>
           <div class="f"><div class="fl">ご要望・気になること<span class="opt">任意</span></div><textarea id="memo" rows="2" placeholder="例：家財が残っている／立ち会いが難しい"></textarea></div>
           <div class="agree" id="f-agree">
-            <label><input type="checkbox" id="agree">入力した情報を、ご紹介する施工会社に提供することに同意します</label>
+            <label><input type="checkbox" id="agree">入力した情報を、ご紹介する解体工事会社及びその窓口となる提携会社（不動産会社を含みます）に提供することに同意します</label>
             <span class="pp"><a href="privacy.html" target="_blank" rel="noopener">プライバシーポリシー</a>をご確認のうえ、チェックしてください</span>
           </div>
           <p class="fee">ご紹介は無料です。当社は施工会社から紹介料を受け取ります。当社は紹介のみを行い、工事の請負・施工は行いません。見積もり・契約・施工・保証は、施工会社とお客さまとの間で行われます。</p>
@@ -484,7 +484,7 @@ $('f').addEventListener('submit',async e=>{
   const p=new URLSearchParams(location.search);
   const d={pref:ans.pref,ku:ans.city,kozo:ans.kozo,tsubo:ans.tsubo,when:ans.when,ref:$('refv').textContent,
     name:$('name').value.trim(),tel:$('tel').value.trim(),mail:$('mail').value.trim(),addr:$('addr').value.trim(),land:rv('land'),memo:$('memo').value.trim(),
-    consent_vendor:true,consent_text:'入力した情報を、ご紹介する施工会社に提供することに同意します',
+    consent_vendor:true,consent_text:'入力した情報を、ご紹介する解体工事会社及びその窓口となる提携会社（不動産会社を含みます）に提供することに同意します',
     gclid:p.get('gclid')||'',utm_term:p.get('utm_term')||'',utm_campaign:p.get('utm_campaign')||'',ts:new Date().toISOString(),lp:'v4'};
   try{
     await fetch(ENDPOINT,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:JSON.stringify(d)});
