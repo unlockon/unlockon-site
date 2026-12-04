@@ -410,3 +410,13 @@ h2{margin-bottom:32px}
 .cs .dn{display:block;width:0;height:0;margin:12px auto;border-left:9px solid transparent;border-right:9px solid transparent;border-top:11px solid var(--r)}
 .cs .res{margin:0;font-size:18px;font-weight:900;color:var(--r);line-height:1.45}
 .cs .say{white-space:nowrap;font-size:14.5px}.cs .res{white-space:nowrap;font-size:17px}
+
+/* そんなことまで v2 */
+.sc{text-align:center;padding:28px 20px 24px}
+.sc .sic{width:84px;height:84px;border-radius:22px;margin:0 auto 16px;display:flex;align-items:center;justify-content:center;background:color-mix(in srgb,var(--c) 12%,#fff)}
+.sc .sic svg{width:44px;height:44px;fill:none;stroke:var(--c);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.sc h3{font-size:19px;line-height:1.5;margin-bottom:14px}
+.sc h3 em{color:var(--r)}
+.sc .q{margin:0 0 10px;background:var(--bg);border-radius:10px;padding:9px 8px;font-size:14px;font-weight:700;color:var(--ink);white-space:nowrap}
+.sc .pt{margin:0;font-size:14.5px;color:var(--ink2);font-weight:700}
+.sc .pt:before{content:"✓ ";color:var(--r);font-weight:900}
