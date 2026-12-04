@@ -357,3 +357,4 @@ h2{margin-bottom:32px}
 @media (max-width:960px){.week.w4{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:640px){.week.w4{grid-template-columns:1fr}}
 .week.w4 .mini{flex:none;height:250px}@media (max-width:640px){.week.w4 .mini{height:auto}}
+.week>li>.d{align-self:center}.week:before{left:12%;right:12%}
