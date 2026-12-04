@@ -358,3 +358,9 @@ h2{margin-bottom:32px}
 @media (max-width:640px){.week.w4{grid-template-columns:1fr}}
 .week.w4 .mini{flex:none;height:250px}@media (max-width:640px){.week.w4 .mini{height:auto}}
 .week>li>.d{align-self:center}.week:before{left:12%;right:12%}
+/* 見出し・説明を時系列のすぐ下に */
+.week>li>.d{order:0}
+.week>li>b{order:1;text-align:center}
+.week>li>p{order:2;text-align:center;min-height:5.4em}
+.week>li>.mini{order:3;margin:14px 0 0}
+@media (max-width:640px){.week>li>p{min-height:0}}
