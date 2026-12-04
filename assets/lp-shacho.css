@@ -434,3 +434,7 @@ h2{margin-bottom:32px}
 .cs .top .co small{color:#c4cad6}
 .cs .sit,.cs .say,.cs .res{margin-left:22px;margin-right:22px}
 .cs .sit{margin-bottom:6px}
+/* hub: 墨塗り＋ルビーの輪（右側の赤と競合させない） */
+.hub{background:var(--ink);box-shadow:0 0 0 4px #fff,0 0 0 7px var(--r),0 14px 34px rgba(18,24,38,.18)}
+.hub svg{stroke:#F2A33A}
+.hub .s{color:#c4cad6;opacity:1}
