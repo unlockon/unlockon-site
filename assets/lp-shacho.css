@@ -271,3 +271,19 @@ h2{margin-bottom:32px}
 .week .mini .me{color:#fff;font-size:12.5px}
 .mini{height:220px;min-height:0}
 @media (max-width:640px){.mini{height:auto}}
+
+/* 活用シーン */
+.cases{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.cs{border-top:3px solid var(--ink);padding-top:18px;display:flex;flex-direction:column}
+.cs .no{font-family:Montserrat,sans-serif;font-weight:800;font-size:34px;line-height:1;color:var(--r);margin:0 0 10px}
+.cs .co{margin:0 0 14px;font-weight:900;font-size:17px;line-height:1.45;min-height:56px}
+.cs .co small{display:block;font-weight:500;font-size:12.5px;color:var(--ink2)}
+.bx{background:var(--r);color:#fff;border-radius:6px;padding:16px 16px 18px;margin-bottom:16px;flex:1}
+.bx .say{margin:0 0 12px;font-size:12.5px;line-height:1.6;opacity:.92;padding-bottom:12px;border-bottom:1px dashed rgba(255,255,255,.4)}
+.bx .res{margin:0;font-weight:900;font-size:19px;line-height:1.4}
+.bx .res:before{content:"→ ";opacity:.7}
+.cs .lb{margin:0 0 2px;font-size:12px;font-weight:900;color:var(--r)}
+.cs .tx{margin:0;font-size:14px;font-weight:700}
+.cnote{margin:22px 0 0;font-size:12px;color:var(--ink2)}
+@media (max-width:960px){.cases{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.cases{grid-template-columns:1fr;gap:28px}.cs .co{min-height:0}}
