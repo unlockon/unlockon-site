@@ -425,3 +425,4 @@ h2{margin-bottom:32px}
 .week>li>.mini{order:1;margin:0 0 18px}
 .week>li>b{order:2}
 .week>li>p{order:3;min-height:0;font-size:15px}
+.sec.wh{background:#fff}.sec.wh .cs,.sec.wh .fc{box-shadow:0 10px 30px rgba(18,24,38,.08);border:1px solid var(--line)}
