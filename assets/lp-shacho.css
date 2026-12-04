@@ -426,3 +426,11 @@ h2{margin-bottom:32px}
 .week>li>b{order:2}
 .week>li>p{order:3;min-height:0;font-size:15px}
 .sec.wh{background:#fff}.sec.wh .cs,.sec.wh .fc{box-shadow:0 10px 30px rgba(18,24,38,.08);border:1px solid var(--line)}
+/* cases: header band 墨 */
+.cs{padding:0 0 24px;overflow:hidden}
+.cs .top{background:var(--ink);padding:18px 16px 16px;margin:0 0 18px}
+.cs .top .no{background:var(--r);color:#fff}
+.cs .top .co{color:#fff}
+.cs .top .co small{color:#c4cad6}
+.cs .sit,.cs .say,.cs .res{margin-left:22px;margin-right:22px}
+.cs .sit{margin-bottom:6px}
