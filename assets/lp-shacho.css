@@ -345,3 +345,6 @@ h2{margin-bottom:32px}
 /* スマホ枠：墨 */
 .phone{background:var(--ink);box-shadow:0 30px 60px rgba(18,24,38,.2)}
 .ph-top .av{background:var(--r)}.ph-top .av svg{stroke:#fff}
+.mini{height:auto;min-height:0}.week li{display:flex;flex-direction:column}.week .mini{flex:1}.mini .ai .sm{font-size:12px;color:var(--ink2)}
+.week>li{display:flex;flex-direction:column}.week .mini .ai li{display:flex;flex-direction:row}.week>li>.d{align-self:flex-start}
+.week .mini{justify-content:center}
