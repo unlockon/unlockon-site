@@ -420,3 +420,8 @@ h2{margin-bottom:32px}
 .sc .q{margin:0 0 10px;background:var(--bg);border-radius:10px;padding:9px 8px;font-size:14px;font-weight:700;color:var(--ink);white-space:nowrap}
 .sc .pt{margin:0;font-size:14.5px;color:var(--ink2);font-weight:700}
 .sc .pt:before{content:"✓ ";color:var(--r);font-weight:900}
+
+/* 説明は画面の下へ */
+.week>li>.mini{order:1;margin:0 0 18px}
+.week>li>b{order:2}
+.week>li>p{order:3;min-height:0;font-size:15px}
