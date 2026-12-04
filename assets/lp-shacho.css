@@ -318,3 +318,9 @@ h2{margin-bottom:32px}
 .ph-top .av{background:#fff}
 .ph-top .av svg{stroke:var(--r)}
 .ph-body{background:#F4F5F8}
+/* 料金枠とボタンを同じ幅で中央そろえ */
+.fv .price{display:block;width:400px}
+.fv .btns .btn{width:400px}
+.fv .note{width:400px;text-align:center}
+@media (max-width:640px){.fv .price,.fv .btns .btn,.fv .note{width:100%}}
+.fv .pm{justify-content:center}.fv .ps{text-align:center}
