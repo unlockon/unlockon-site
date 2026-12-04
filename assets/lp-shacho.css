@@ -190,3 +190,22 @@ h3{font-size:18px;line-height:1.5;margin:0 0 10px;font-weight:900}
   .faq summary:before{left:18px}
   .faq details p{padding:0 18px 18px 48px}
 }
+
+/* すると、こうなる v2 */
+.wld{border:none;box-shadow:0 10px 30px rgba(18,24,38,.08)}
+.wld .cap{background:none;color:var(--r);text-align:left;padding:22px 24px 4px;font-size:14px;letter-spacing:.08em}
+.wld ul{padding:6px 24px 18px}
+.wld li{display:flex;justify-content:flex-start;gap:14px;padding:13px 0;font-size:17px;font-weight:900;line-height:1.45;color:var(--ink)}
+.wld li:before{content:"";flex:none;width:22px;height:22px;border-radius:50%;background:var(--r) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat}
+.wld li em{white-space:nowrap}
+@media (max-width:640px){.wld li{font-size:15px}.wld ul{padding:4px 18px 14px}.wld .cap{padding:18px 18px 2px}}
+
+/* アイコンに色 */
+.tl svg{width:58px;height:58px;padding:11px;border-radius:14px;stroke:var(--c);color:var(--c);background:color-mix(in srgb,var(--c) 12%,#fff);margin-bottom:6px}
+.tl:nth-child(1){--c:#4A5B85}.tl:nth-child(2){--c:#C0652B}.tl:nth-child(3){--c:#1F9D57}.tl:nth-child(4){--c:#2F6BD8}
+.tl:nth-child(5){--c:#06A94D}.tl:nth-child(6){--c:#7A4FD0}.tl:nth-child(7){--c:#2D8CFF}.tl:nth-child(8){--c:#D99500}
+@media (max-width:640px){.tl svg{width:48px;height:48px;padding:9px}}
+.wld li{display:block;position:relative;padding-left:36px}
+.wld li:before{position:absolute;left:0;top:14px}
+.src{border:none;box-shadow:0 10px 30px rgba(18,24,38,.08)}
+.src .cap{background:none;color:var(--ink2);text-align:left;padding:22px 24px 0;font-size:14px;letter-spacing:.08em}
