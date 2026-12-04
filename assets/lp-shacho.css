@@ -438,3 +438,7 @@ h2{margin-bottom:32px}
 .hub{background:var(--ink);box-shadow:0 0 0 4px #fff,0 0 0 7px var(--r),0 14px 34px rgba(18,24,38,.18)}
 .hub svg{stroke:#F2A33A}
 .hub .s{color:#c4cad6;opacity:1}
+/* hub: 白地＋ルビーの輪（軽く） */
+.hub{background:#fff;color:var(--ink);box-shadow:0 0 0 3px var(--r),0 0 0 12px var(--rt),0 14px 34px rgba(18,24,38,.10)}
+.hub svg{stroke:var(--r)}
+.hub .s{color:var(--ink2)}
