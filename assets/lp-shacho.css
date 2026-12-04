@@ -375,3 +375,10 @@ h2{margin-bottom:32px}
 .pbox .pm strong{font-size:112px!important}.pbox .pm strong .man{font-size:52px}
 @media (max-width:640px){.pm strong{font-size:84px!important}.pm strong .man{font-size:38px}}
 .fv .price{padding-top:30px}.pbox{padding-top:50px}
+/* 文字を大きく */
+.pains li{font-size:16px;padding:26px 26px}
+.pains b{font-size:20px;margin-bottom:8px}
+.sc p,.cg p,.flow p,.week>li>p,.fc span,.cs .tx{font-size:15.5px}
+.cg h3,.sc h3{font-size:20px}
+.fc b,.flow b,.week b{font-size:19px}
+@media (max-width:640px){.pains li{font-size:15px}.pains b{font-size:18px}}
