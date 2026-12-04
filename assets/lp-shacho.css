@@ -365,3 +365,13 @@ h2{margin-bottom:32px}
 .week>li>.mini{order:3;margin:14px 0 0}
 @media (max-width:640px){.week>li>p{min-height:0}}
 .conn li b small{display:block;font-size:10.5px;color:var(--ink2);font-weight:500;line-height:1.3}
+.pm{flex-wrap:wrap}.pm small:first-child{flex-basis:100%;text-align:center;margin:0 0 6px;font-size:13px}
+
+/* 5万円を目立たせる */
+.pm{align-items:baseline}
+.pm .mo{font-size:18px;font-weight:900;margin-right:6px}
+.pm strong{display:inline-flex;align-items:baseline;color:var(--r);font-size:96px!important;line-height:.95;letter-spacing:-.02em}
+.pm strong .man{font-family:"Noto Sans JP",sans-serif;font-size:44px;font-weight:900;margin-left:4px;letter-spacing:0}
+.pbox .pm strong{font-size:112px!important}.pbox .pm strong .man{font-size:52px}
+@media (max-width:640px){.pm strong{font-size:84px!important}.pm strong .man{font-size:38px}}
+.fv .price{padding-top:30px}.pbox{padding-top:50px}
