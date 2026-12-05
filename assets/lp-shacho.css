@@ -451,3 +451,8 @@ h2{margin-bottom:32px}
 .hub svg{width:40px;height:40px;stroke:#fff;background:linear-gradient(145deg,#E8475B,#D7263D);border-radius:14px;padding:12px;box-sizing:content-box;margin-bottom:12px;box-shadow:0 8px 18px rgba(215,38,61,.3)}
 .hub .s{color:rgba(18,24,38,.72);opacity:1}
 @media (max-width:640px){.hub{width:200px;height:220px}}
+/* hub: 白＋光る輪（12/5 植田さん決定） */
+.hub{border-radius:50%;width:220px;height:220px;color:#121826;border:6px solid transparent;background-image:linear-gradient(#fff,#fff),conic-gradient(from 210deg,#D7263D,#F2A33A,#D7263D);background-origin:border-box;background-clip:padding-box,border-box;box-shadow:0 0 46px rgba(215,38,61,.20),0 14px 34px rgba(18,24,38,.08)}
+.hub svg{width:52px;height:52px;stroke:#D7263D;background:none;border-radius:0;padding:0;margin-bottom:6px;box-shadow:none}
+.hub .s{color:rgba(18,24,38,.72);opacity:1}
+@media (max-width:640px){.hub{width:190px;height:190px}}
