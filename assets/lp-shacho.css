@@ -442,3 +442,7 @@ h2{margin-bottom:32px}
 .hub{background:#fff;color:var(--ink);box-shadow:0 0 0 3px var(--r),0 0 0 12px var(--rt),0 14px 34px rgba(18,24,38,.10)}
 .hub svg{stroke:var(--r)}
 .hub .s{color:var(--ink2)}
+/* hub: アンバー（12/5） */
+.hub{background:#F2A33A;color:#121826;box-shadow:0 0 0 10px rgba(242,163,58,.18),0 14px 34px rgba(18,24,38,.10)}
+.hub svg{stroke:#121826}
+.hub .s{color:#121826;opacity:.85}
