@@ -534,3 +534,6 @@ h2{margin-bottom:32px}
 .fin .get{margin-bottom:28px}
 .fin .fut{margin-bottom:30px}
 .fin .fut b{display:inline-block;margin-top:8px;font-size:1.25em;font-weight:900}
+/* CV前のメリハリ */
+.fin h2 em,.fin .fut em{font-style:normal;color:#FFD25E}
+.fin .fut b{background:#fff;color:var(--r);padding:6px 18px;border-radius:8px;margin-top:14px}
