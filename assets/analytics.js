@@ -17,7 +17,9 @@
     '1GCyr77BBxJ8v6hau07Pu1oZGEM-dN-XFCLn2GmGxDAE': '価値診断',
     '1FAIpQLSdckROa0mvqe7EQVbhGR9SH9K7hKo3fzXE_mDEqKZ5QQpRPmw': '営業資産診断',
     '1bwQeg44xiwhhfptpTKZlq7jVCj8nYWYMxt1SSaVt6bg': '営業資産診断',
-    '1Wadv1XWsuoTryicn_GsCDWkYl4f9sPdVw8x3bEHQk1c': 'お問い合わせ'
+    '1FAIpQLSfN5sHUkbF-5bIFTC90jlQ-4HpExoWNMAGVqssUt_ucIOELGA': '価値診断',
+    '1Wadv1XWsuoTryicn_GsCDWkYl4f9sPdVw8x3bEHQk1c': 'お問い合わせ',
+    '1FAIpQLSeVjwnahRD8sOen_SbAmuNZiZOn5C_UJL_BCA2171Ln_k0XfA': 'お問い合わせ'
   };
   document.addEventListener('click', function(e){
     var a = e.target.closest && e.target.closest('a[href*="docs.google.com/forms"],a[href*="calendar.app.google"]');
