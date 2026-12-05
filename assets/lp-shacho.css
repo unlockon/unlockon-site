@@ -457,3 +457,47 @@ h2{margin-bottom:32px}
 .hub .s{color:rgba(18,24,38,.72);opacity:1}
 @media (max-width:640px){.hub{width:190px;height:190px}}
 @media (max-width:640px){.hub{width:224px;height:224px;padding:0 18px}.hub svg{width:42px;height:42px;margin-bottom:4px}.hub .t{font-size:21px;line-height:1.3}.hub .s{font-size:11.5px;margin-top:4px}}
+/* dashboard v2（12/5 アプリ風に作り直し） */
+.dash.v2{border-radius:16px;border:1px solid rgba(18,24,38,.10);box-shadow:0 30px 70px rgba(18,24,38,.14);background:#fff}
+.db-win{display:flex;align-items:center;gap:7px;padding:11px 16px;background:#F1F2F5;border-bottom:1px solid var(--line)}
+.db-win i{width:11px;height:11px;border-radius:50%;background:#FF5F57}.db-win i:nth-child(2){background:#FEBC2E}.db-win i:nth-child(3){background:#28C840}
+.db-win span{margin-left:14px;font-size:12px;color:var(--ink2);background:#fff;border-radius:6px;padding:3px 14px}
+.db-body{display:flex}
+.db-nav{width:64px;flex:none;background:var(--ink);display:flex;flex-direction:column;align-items:center;gap:10px;padding:16px 0}
+.db-nav .lg{width:34px;height:34px;border-radius:10px;background:linear-gradient(145deg,#E8475B,#D7263D);color:#fff;font-family:Montserrat,sans-serif;font-weight:800;display:flex;align-items:center;justify-content:center;margin-bottom:10px}
+.db-nav i{width:38px;height:38px;border-radius:10px;display:flex;align-items:center;justify-content:center}
+.db-nav i.on{background:rgba(255,255,255,.12)}
+.db-nav svg{width:20px;height:20px;fill:none;stroke:#9AA3B5;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.db-nav i.on svg{stroke:#fff}
+.db-main{flex:1;min-width:0;background:#FAFAFB}
+.dash.v2 .db-top{border:none;padding:20px 24px 4px;background:none}
+.dash.v2 .db-top b{display:block;font-size:19px;font-weight:900}.dash.v2 .db-top b:before{display:none}
+.dash.v2 .db-top small{font-size:12px;color:var(--ink2)}
+.db-top .av{width:36px;height:36px;border-radius:50%;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:900}
+.dash.v2 .db-kpi div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;position:relative}
+.dash.v2 .db-kpi div:before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:3px;border-radius:0 3px 3px 0;background:var(--ink)}
+.dash.v2 .db-kpi .k-am:before{background:#F2A33A}.dash.v2 .db-kpi .k-r:before{background:var(--r)}.dash.v2 .db-kpi .k-ok:before{background:#1F8A4C}
+.dash.v2 .db-kpi strong{display:block;font-size:32px;color:var(--ink)}
+.dash.v2 .db-kpi .k-am strong{color:#D98410}.dash.v2 .db-kpi .k-r strong{color:var(--r)}
+.dash.v2 .db-kpi em{font-style:normal;font-size:11.5px;color:var(--ink2);font-weight:700}.dash.v2 .db-kpi em.up{color:#1F8A4C}
+.db-kpi .bar{display:block;height:6px;background:#EEF0F3;border-radius:3px;margin-top:6px;overflow:hidden}.db-kpi .bar b{display:block;height:100%;background:#1F8A4C;border-radius:3px}
+.dash.v2 .db-col{background:#fff;border-radius:12px}
+.dash.v2 .db-col li{justify-content:flex-start;padding:10px 0}
+.dash.v2 .db-col li .tt{flex:1;min-width:0}
+.dash.v2 .db-col li.done .tt{color:var(--ink2);text-decoration:line-through}
+.db-col .ck{width:18px;height:18px;border:2px solid #C9CED8;border-radius:50%;flex:none}
+.db-col .src{width:24px;height:24px;border-radius:7px;display:flex;align-items:center;justify-content:center;flex:none}
+.db-col .src svg{width:14px;height:14px;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.src.c-line{background:#E6F7EC}.src.c-line svg{stroke:#06C755}
+.src.c-mtg{background:#E8F0FE}.src.c-mtg svg{stroke:#2D8CFF}
+.src.c-mail{background:#EEF2FB}.src.c-mail svg{stroke:#3B6FD8}
+.src.c-tel{background:#E7F5EE}.src.c-tel svg{stroke:#1F8A4C}
+.src.c-rec{background:#FCECEE}.src.c-rec svg{stroke:var(--r)}
+.db-col .pa{width:26px;height:26px;border-radius:50%;color:#fff;font-size:11.5px;font-weight:900;display:flex;align-items:center;justify-content:center;flex:none}
+.pa.a1{background:#6C63D9}.pa.a2{background:#2D8CFF}.pa.a3{background:#1F8A4C}
+.dash.v2 .db-col em{background:#F1F2F5;color:var(--ink2)}
+.dash.v2 .db-col em.am{background:#FDF1DF;color:#B86E06}.dash.v2 .db-col em.r{background:#FCE7EA;color:var(--r)}.dash.v2 .db-col em.ok{background:#E5F5EC;color:#1F8A4C}
+@media (max-width:640px){.db-nav{display:none}.db-win span{display:none}.dash.v2 .db-top{padding:14px 14px 2px}.dash.v2 .db-col li{gap:8px}.db-col .src{display:none}}
+/* fit cards: 中央寄せ・見出しルビー（12/5） */
+.fc{text-align:center;border-left:none}
+.fc b{color:var(--r);margin-bottom:6px}
+.fc span{display:block}
