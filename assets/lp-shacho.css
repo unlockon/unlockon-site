@@ -533,3 +533,4 @@ h2{margin-bottom:32px}
 .fin .fut{font-size:17px;font-weight:700;line-height:1.8;margin:0 0 26px}@media (max-width:640px){.fin .fut{font-size:15px}}
 .fin .get{margin-bottom:28px}
 .fin .fut{margin-bottom:30px}
+.fin .fut b{display:inline-block;margin-top:8px;font-size:1.25em;font-weight:900}
