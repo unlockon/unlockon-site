@@ -517,3 +517,9 @@ h2{margin-bottom:32px}
 .fv .price .offer{left:auto;right:-14px;top:-30px;width:78px;height:78px;border-radius:50%;padding:0;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.3;font-size:12.5px;box-shadow:0 6px 16px rgba(215,38,61,.35)}
 .fv .ps{margin:0 32px}
 @media (max-width:640px){.fv .price .offer{right:-6px;top:-26px;width:70px;height:70px;font-size:11.5px}.fv .ps{margin:0 16px}}
+/* 料金欄：FVと同じ墨の帯＋丸いバッジ */
+.pbox{padding:0 44px 32px!important;border-radius:16px;overflow:visible}
+.pbox .pm small:first-child{background:#121826;color:#fff;padding:12px 0;margin:0 -44px 18px;border-radius:16px 16px 0 0;font-size:15px;flex-basis:calc(100% + 88px)}
+.pbox .offer{left:auto!important;transform:none!important;right:-18px;top:-34px;width:88px;height:88px;border-radius:50%;padding:0;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.3;font-size:14px;box-shadow:0 6px 16px rgba(0,0,0,.25);background:var(--r);border:3px solid #fff}
+@media (max-width:640px){.pbox{padding:0 20px 24px!important}.pbox .pm small:first-child{margin:0 -20px 14px;flex-basis:calc(100% + 40px)}.pbox .offer{right:-6px;top:-28px;width:72px;height:72px;font-size:12px}}
+.pbox .pm small:first-child{background:#EEF0F4;color:var(--ink)}
