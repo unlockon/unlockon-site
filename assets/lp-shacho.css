@@ -543,3 +543,5 @@ h2{margin-bottom:32px}
 .fv .price .offer{width:90px;height:90px;top:-38px;font-size:12.5px}
 .pbox .offer{width:96px;height:96px;top:-40px}
 @media (max-width:640px){.fv .price .offer{width:82px;height:82px;top:-34px;font-size:11.5px}.pbox .offer{width:84px;height:84px;top:-34px;font-size:12px}}
+/* CV前：墨の背景＋ルビー強調（12/5） */
+.fin{background:#121826}.fin h2 em,.fin .fut em,.fin .fut b{color:#FF5A6E}.fin .btn-w{background:#D7263D;color:#fff}.fin .kick{color:#FF5A6E;opacity:1}
