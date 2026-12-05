@@ -501,3 +501,10 @@ h2{margin-bottom:32px}
 .fc{text-align:center;border-left:none}
 .fc b{color:var(--r);margin-bottom:6px}
 .fc span{display:block}
+/* ctbl: 見出しに色・中央寄せ（12/5） */
+.ctbl tbody th{text-align:center;background:var(--ink);color:#fff;font-size:15px}
+.ctbl tbody tr+tr th{border-top:1px solid rgba(255,255,255,.12)}
+.ctbl thead th:first-child{background:transparent}
+.ctbl thead th:not(.us):not(:first-child){background:#E9ECF2;color:var(--ink);font-size:14.5px}
+.ctbl thead th:last-child{border-radius:0 10px 0 0}
+.ctbl thead th:first-child{background:var(--bg)}
