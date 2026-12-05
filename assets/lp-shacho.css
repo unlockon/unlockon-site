@@ -510,3 +510,4 @@ h2{margin-bottom:32px}
 .ctbl thead th:first-child{background:var(--bg)}
 .fin .kick:before{display:none!important}
 .ft a{white-space:nowrap}
+.fv .price{border:none;border-radius:16px;box-shadow:0 18px 44px rgba(18,24,38,.12)}
