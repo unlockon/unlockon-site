@@ -446,3 +446,8 @@ h2{margin-bottom:32px}
 .hub{background:#F2A33A;color:#121826;box-shadow:0 0 0 10px rgba(242,163,58,.18),0 14px 34px rgba(18,24,38,.10)}
 .hub svg{stroke:#121826}
 .hub .s{color:#121826;opacity:.85}
+/* hub: アプリアイコン風（12/5 案3） */
+.hub{border-radius:28px;width:210px;height:230px;background:#fff;color:#121826;border:1px solid rgba(18,24,38,.10);box-shadow:0 16px 40px rgba(18,24,38,.12)}
+.hub svg{width:40px;height:40px;stroke:#fff;background:linear-gradient(145deg,#E8475B,#D7263D);border-radius:14px;padding:12px;box-sizing:content-box;margin-bottom:12px;box-shadow:0 8px 18px rgba(215,38,61,.3)}
+.hub .s{color:rgba(18,24,38,.72);opacity:1}
+@media (max-width:640px){.hub{width:200px;height:220px}}
