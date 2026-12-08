@@ -589,3 +589,4 @@ h2{margin-bottom:32px}
 .fnote{font-size:13px;margin-top:16px;font-weight:500}
 @media(max-width:760px){.fn.core{padding:16px;gap:12px}.fn.core h3{font-size:17px}.fn.core p{font-size:13px}}
 @media(max-width:760px){.fn p br{display:none}.fn.core h3{flex-direction:column;align-items:flex-start;gap:4px}}
+.fn.core h3 small{font-size:14px;font-weight:700;color:var(--r)}
