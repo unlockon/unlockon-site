@@ -568,3 +568,14 @@ h2{margin-bottom:32px}
 .fn.core .tag{display:inline-block;background:var(--r);color:#fff;font-size:12px;font-weight:900;padding:3px 12px;border-radius:99px;margin:0 0 8px;letter-spacing:.06em}
 .fnote{text-align:center;font-size:14px;font-weight:700;margin:22px 0 0;color:var(--ink2)}
 @media(max-width:760px){.fns{grid-template-columns:1fr 1fr;gap:10px}.fn{padding:18px 12px}.fn h3{font-size:15px}.fn p{font-size:12.5px}.fn.core h3{font-size:18px}.fic{width:46px;height:46px}.fic svg{width:24px;height:24px}}
+/* 2段（基本機能→機能） */
+.two{display:grid;grid-template-columns:1fr 48px 1fr;align-items:stretch;gap:0;margin:40px auto 0;max-width:960px}
+.two .st{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:26px 24px;text-align:center}
+.two .no{margin:0 0 6px;font-weight:900;font-size:15px;color:#FF6B7D;letter-spacing:.08em;display:flex;align-items:center;justify-content:center;gap:8px}
+.two .no span{display:inline-flex;width:28px;height:28px;border-radius:50%;background:var(--r);color:#fff;align-items:center;justify-content:center;font-family:Montserrat,sans-serif;font-size:15px}
+.two h3{font-size:26px;font-weight:900;margin:0 0 10px;color:#fff;line-height:1.4}
+.two .tx{font-size:15px;line-height:1.8;margin:0 0 12px;color:rgba(255,255,255,.85)}
+.two .nt{font-size:13px;margin:0;color:rgba(255,255,255,.6)}
+.two .nt.core{font-size:16px;font-weight:900;color:#fff;background:var(--r);border-radius:6px;padding:8px 10px}
+.two .ar{display:flex;align-items:center;justify-content:center;font-size:30px;color:#FF6B7D;font-weight:900}
+@media(max-width:760px){.two{grid-template-columns:1fr;gap:0}.two .ar{transform:rotate(90deg);height:44px}.two h3{font-size:22px}.two .tx{font-size:14px}}
