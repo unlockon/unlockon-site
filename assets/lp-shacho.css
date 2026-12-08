@@ -787,3 +787,11 @@ h2{margin-bottom:32px}
 .fvcut b{font-size:42px}
 @media(max-width:760px){.fvcut{display:flex;width:100%;font-size:15px;padding:6px 12px}.fvcut b{font-size:30px}}
 .cutsum b,.tcut em{color:#1F6FD8}
+/* 12/8 FV左列の幅そろえ */
+@media(min-width:761px){
+.fv .fvcut,.fv .price{width:460px;max-width:460px;box-sizing:border-box}
+.fv .fvcut{display:flex;justify-content:center;align-items:center;padding:10px 18px;font-size:17px;gap:10px}
+.fv .fvcut b{font-size:38px}
+.fv .fvcut a{align-self:flex-start;margin-top:4px}
+.fv .btns .btn{width:460px;box-sizing:border-box}
+}
