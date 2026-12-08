@@ -552,3 +552,19 @@ h2{margin-bottom:32px}
 .fv .pm small:first-child,.pbox .pm small:first-child{background:none!important;color:var(--ink2)!important;padding:0!important;margin:0 0 6px!important;border-radius:0!important;font-size:14px!important;flex-basis:100%!important}
 @media (max-width:640px){.pbox .band{margin:0 -20px 14px}.price .band,.pbox .band{font-size:14px}}
 .pbox .band{background:#D7263D}.pbox .band b{color:#fff}
+/* できること（12/8 基本業務） */
+#funcs{background:#fff}
+.fns{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:36px}
+.fn{background:var(--bg);border-radius:10px;padding:24px 20px;text-align:center;border:1px solid var(--line)}
+.fic{width:56px;height:56px;margin:0 auto 12px;border-radius:50%;background:var(--rt);display:flex;align-items:center;justify-content:center}
+.fic svg{width:30px;height:30px;fill:none;stroke:var(--r);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.fn h3{font-size:18px;font-weight:900;margin:0 0 6px;line-height:1.5}
+.fn p{font-size:14px;color:var(--ink2);margin:0;line-height:1.7}
+.fn.core{grid-column:1/-1;background:var(--ink);color:#fff;border:none;padding:28px 24px}
+.fn.core .fic{background:rgba(255,255,255,.1)}
+.fn.core .fic svg{stroke:#FF5A6E}
+.fn.core h3{font-size:22px}
+.fn.core p{color:rgba(255,255,255,.82)}
+.fn.core .tag{display:inline-block;background:var(--r);color:#fff;font-size:12px;font-weight:900;padding:3px 12px;border-radius:99px;margin:0 0 8px;letter-spacing:.06em}
+.fnote{text-align:center;font-size:14px;font-weight:700;margin:22px 0 0;color:var(--ink2)}
+@media(max-width:760px){.fns{grid-template-columns:1fr 1fr;gap:10px}.fn{padding:18px 12px}.fn h3{font-size:15px}.fn p{font-size:12.5px}.fn.core h3{font-size:18px}.fic{width:46px;height:46px}.fic svg{width:24px;height:24px}}
