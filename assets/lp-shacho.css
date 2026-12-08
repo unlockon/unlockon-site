@@ -799,3 +799,7 @@ h2{margin-bottom:32px}
 .fv .fvcut,.fv .price,.fv .btns .btn{width:100%;max-width:none}
 .fv .fvcut b{font-size:44px}.fv .fvcut{font-size:19px}
 }
+/* 12/8 FVラベル拡大 */
+.fv .label{font-size:22px;gap:16px;margin-bottom:22px}
+.fv .label span{font-size:24px;padding:6px 18px;border-radius:6px}
+@media(max-width:760px){.fv .label{font-size:16px;gap:10px}.fv .label span{font-size:18px;padding:5px 12px}}
