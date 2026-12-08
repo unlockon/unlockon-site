@@ -579,3 +579,13 @@ h2{margin-bottom:32px}
 .two .nt.core{font-size:16px;font-weight:900;color:#fff;background:var(--r);border-radius:6px;padding:8px 10px}
 .two .ar{display:flex;align-items:center;justify-content:center;font-size:30px;color:#FF6B7D;font-weight:900}
 @media(max-width:760px){.two{grid-template-columns:1fr;gap:0}.two .ar{transform:rotate(90deg);height:44px}.two h3{font-size:22px}.two .tx{font-size:14px}}
+/* 芯カード：明るく・横並び（12/8） */
+.fn.core{display:flex;align-items:center;gap:18px;text-align:left;background:#fff;color:var(--ink);border:2px solid var(--r);padding:18px 26px;box-shadow:0 6px 20px rgba(215,38,61,.10)}
+.fn.core .fic{margin:0;flex:none;background:var(--rt)}
+.fn.core .fic svg{stroke:var(--r)}
+.fn.core h3{font-size:20px;margin:0 0 2px;display:flex;align-items:center;gap:10px}
+.fn.core p{color:var(--ink2);font-size:15px}
+.fn.core .tag{background:var(--r);color:#fff;font-size:12px;font-weight:900;padding:2px 10px;border-radius:99px;letter-spacing:.06em}
+.fnote{font-size:13px;margin-top:16px;font-weight:500}
+@media(max-width:760px){.fn.core{padding:16px;gap:12px}.fn.core h3{font-size:17px}.fn.core p{font-size:13px}}
+@media(max-width:760px){.fn p br{display:none}.fn.core h3{flex-direction:column;align-items:flex-start;gap:4px}}
