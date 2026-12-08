@@ -643,3 +643,4 @@ h2{margin-bottom:32px}
 .flowin i:nth-child(1):after{border-top-color:#2F6BD8}.flowin i:nth-child(2):after{border-top-color:#1F9D57}.flowin i:nth-child(3):after{border-top-color:#D9821A}
 @media(max-width:760px){.flowin i:after{border-top-color:var(--r)!important}}
 @media(max-width:760px){.todo .ts br{display:inline}}
+.pains b{white-space:nowrap}
