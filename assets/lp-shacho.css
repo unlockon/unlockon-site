@@ -619,3 +619,27 @@ h2{margin-bottom:32px}
 .g li small{font-size:13px;color:var(--ink2);line-height:1.5}
 .i svg,.tdt svg{fill:none;stroke:var(--r);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
 .i svg{width:22px;height:22px}
+/* Todo管理 バナー（12/8 v2） */
+.todo{background:linear-gradient(120deg,#D7263D 0%,#E5484D 55%,#EE6A4A 100%);border:none;color:#fff;box-shadow:0 14px 36px rgba(215,38,61,.28);padding:30px 36px;grid-template-columns:1fr 1.9fr;gap:32px}
+.todo .tag{background:#fff;color:var(--r)}
+.todo .tdt{color:#fff;font-size:34px;margin:10px 0 6px}
+.todo .tdt svg{stroke:#fff;width:34px;height:34px}
+.todo .ts{color:rgba(255,255,255,.9);font-size:15px;font-weight:700}
+.tsteps2{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);position:relative}
+.tsteps2:before{content:"";position:absolute;left:16%;right:16%;top:32px;border-top:2px dashed rgba(255,255,255,.6)}
+.tsteps2 li{display:flex;flex-direction:column;align-items:center;text-align:center;position:relative}
+.tsteps2 .si{width:64px;height:64px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 16px rgba(120,10,25,.25);margin-bottom:10px}
+.tsteps2 .si svg{width:32px;height:32px;fill:none;stroke:var(--r);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.tsteps2 b{font-size:20px;font-weight:900;line-height:1.3}
+.tsteps2 small{font-size:13px;color:rgba(255,255,255,.88);margin-top:2px}
+@media(max-width:760px){.todo{padding:22px 18px;gap:18px}.todo .tdt{font-size:26px}.tsteps2 .si{width:52px;height:52px}.tsteps2 .si svg{width:26px;height:26px}.tsteps2:before{top:26px}.tsteps2 b{font-size:16px}.tsteps2 small{font-size:11px;padding:0 2px}}
+@media(max-width:760px){.todo{grid-template-columns:1fr;text-align:center}.todo .tdl{text-align:center}.todo .tdt{justify-content:center}.todo .ts br{display:none}}
+/* グループ色分け */
+.g.c1{--gc:#2F6BD8;--gt:#EEF3FC}.g.c2{--gc:#1F9D57;--gt:#EAF6EF}.g.c3{--gc:#D9821A;--gt:#FCF3E6}
+.g{border-top:4px solid var(--gc)}
+.g .gh{background:var(--gt)}.g .gh b{color:var(--gc)}
+.g .i{background:var(--gt)}.g .i svg{stroke:var(--gc)}
+.ga .g:nth-child(1)~.x{}
+.flowin i:nth-child(1):after{border-top-color:#2F6BD8}.flowin i:nth-child(2):after{border-top-color:#1F9D57}.flowin i:nth-child(3):after{border-top-color:#D9821A}
+@media(max-width:760px){.flowin i:after{border-top-color:var(--r)!important}}
+@media(max-width:760px){.todo .ts br{display:inline}}
