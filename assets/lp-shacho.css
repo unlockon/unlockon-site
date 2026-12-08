@@ -644,3 +644,13 @@ h2{margin-bottom:32px}
 @media(max-width:760px){.flowin i:after{border-top-color:var(--r)!important}}
 @media(max-width:760px){.todo .ts br{display:inline}}
 .pains b{white-space:nowrap}
+/* 各機能を1つずつ目立たせる（12/8） */
+.g ul{padding:14px;display:grid;gap:10px;background:var(--gt)}
+.g .gh{background:#fff}
+.g li{background:#fff;border:1px solid rgba(18,24,38,.08);border-left:4px solid var(--gc);border-radius:10px;padding:14px 14px;grid-template-columns:48px 1fr;column-gap:14px;box-shadow:0 3px 10px rgba(18,24,38,.05)}
+.g li:last-child{border-bottom:1px solid rgba(18,24,38,.08)}
+.g .i{width:48px;height:48px;border-radius:12px;background:var(--gc)}
+.g .i svg{stroke:#fff;width:26px;height:26px}
+.g li b{font-size:18px;font-weight:900}
+.g li small{font-size:13px}
+.g li:last-child{border:1px solid rgba(18,24,38,.08);border-left:4px solid var(--gc)}
