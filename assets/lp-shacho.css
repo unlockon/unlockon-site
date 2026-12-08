@@ -758,3 +758,5 @@ h2{margin-bottom:32px}
 #pain h2 em{font-style:normal;color:var(--r)}
 .painmsg{text-align:center;margin:26px 0 0;font-size:20px;font-weight:900}
 @media(max-width:760px){.painmsg{font-size:17px}}
+.cutnote{font-size:10px;line-height:1.6;opacity:.85}
+@media(max-width:760px){.cutnote{font-size:9px;line-height:1.55}}
