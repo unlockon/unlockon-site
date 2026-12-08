@@ -795,3 +795,7 @@ h2{margin-bottom:32px}
 .fv .fvcut a{align-self:flex-start;margin-top:4px}
 .fv .btns .btn{width:460px;box-sizing:border-box}
 }
+@media(min-width:761px){
+.fv .fvcut,.fv .price,.fv .btns .btn{width:100%;max-width:none}
+.fv .fvcut b{font-size:44px}.fv .fvcut{font-size:19px}
+}
