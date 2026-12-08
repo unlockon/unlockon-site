@@ -686,3 +686,11 @@ h2{margin-bottom:32px}
 .olead{text-align:center;font-weight:700;font-size:16px;color:var(--ink2);margin:10px 0 0}
 @media(max-width:760px){.orbit{width:100%}.tl.ob{width:70px;font-size:11px}.tl.ob svg{width:50px;height:50px;padding:10px;border-radius:13px}.hub.ohub{width:128px;height:128px}.hub.ohub svg{width:34px;height:34px}.hub.ohub .t{font-size:18px}.olead{font-size:14px}}
 @media(min-width:761px){.orbit{width:540px}}
+/* 最後のCTA：白メイン（12/8） */
+.fin h2 em,.fin .fut em,.fin .fut b{color:#fff}
+.fin .fut{color:rgba(255,255,255,.78)}
+.fin .fut em{font-weight:900}
+.fin .kick{color:#fff;opacity:1;display:inline-flex;border:1px solid rgba(255,255,255,.55);border-radius:99px;padding:4px 16px;font-size:14px}
+.fin .kick:before{display:none}
+.fin h2 em{border-bottom:3px solid #fff;padding-bottom:2px}
+.fin h2 em{color:#FF5A6E;border-bottom:none;padding-bottom:0}
