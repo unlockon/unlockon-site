@@ -821,3 +821,10 @@ h2{margin-bottom:32px}
 #dash .db-row2{display:none!important}
 }
 @media(min-width:761px){.swipe{display:none}}
+@media(max-width:760px){
+#funcs .ga.set{display:flex!important;flex-wrap:nowrap!important;grid-template-columns:none!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-left:-20px;margin-right:-20px;padding:4px 20px 14px;scrollbar-width:none;align-items:stretch}
+#funcs .ga.set::-webkit-scrollbar{display:none}
+#funcs .ga.set>.g{flex:0 0 84%!important;width:84%!important;scroll-snap-align:center;margin:0!important}
+#funcs .ga.set::after{content:"";flex:0 0 8px}
+}
+@media(max-width:760px){#funcs .tdx .list li:nth-child(n+3){display:none}#funcs .ga.set>.g{flex-basis:88%!important;width:88%!important}}
