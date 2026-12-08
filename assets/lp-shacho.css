@@ -863,3 +863,14 @@ h2{margin-bottom:32px}
 #flow .flow li>p{margin:3px 0 0!important}
 .fv .phone{margin-top:-20px}
 }
+@media(max-width:760px){
+#diff .ctbl-wrap{overflow:visible!important;margin:0!important}
+#diff .ctbl{min-width:0!important;width:100%!important;table-layout:fixed;font-size:11px}
+#diff .ctbl tr>*:nth-child(4){display:none}
+#diff .ctbl tr>*:first-child{width:24%}
+#diff .ctbl th,#diff .ctbl td{padding:8px 4px!important;font-size:11px!important;line-height:1.35}
+#diff .ctbl thead th{font-size:11px!important}
+#diff .ctbl thead th br{display:none}
+#diff .ctbl td .mk{display:block;font-size:15px;margin:0 auto 2px!important}
+#diff .ctbl td b{font-size:15px}
+}
