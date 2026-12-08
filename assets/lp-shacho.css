@@ -810,3 +810,14 @@ h2{margin-bottom:32px}
 @media(max-width:760px){#price p.sub.v2{font-size:16px}}
 #price p.sub.v2{margin-bottom:36px}
 #price p.sub.v2{font-size:24px;margin-top:-8px}@media(max-width:760px){#price p.sub.v2{font-size:18px}}
+/* SP: 横スワイプでたてを短く（12/8） */
+@media(max-width:760px){
+#fit .cases,#change .chg,#week .week.w4{display:flex!important;flex-wrap:nowrap!important;grid-template-columns:none!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-left:-20px;margin-right:-20px;padding:4px 20px 14px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+#fit .cases::-webkit-scrollbar,#change .chg::-webkit-scrollbar,#week .week.w4::-webkit-scrollbar{display:none}
+#fit .cases>.cs,#change .chg>.cg,#week .week.w4>li{flex:0 0 82%!important;width:82%!important;max-width:none!important;scroll-snap-align:center;margin:0!important}
+#week .week.w4::before,#week .week.w4>li::before,#week .week.w4>li::after{display:none!important}
+#fit .cases::after,#change .chg::after,#week .week.w4::after{content:"";flex:0 0 8px}
+.swipe{display:block;text-align:right;font-size:12px;color:#8A8F9C;margin:-4px 0 6px}
+#dash .db-row2{display:none!important}
+}
+@media(min-width:761px){.swipe{display:none}}
