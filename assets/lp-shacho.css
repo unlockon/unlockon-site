@@ -752,3 +752,5 @@ h2{margin-bottom:32px}
 .cutnote{max-width:900px;margin:14px auto 0;font-size:11px;line-height:1.7;color:var(--ink2)}
 @media(max-width:760px){.cutsum b{font-size:30px}.cutsum span{font-size:13px}.ga.set li small .cut{margin-left:0;margin-top:3px}}
 .ga.set li small .cut{display:table;margin:4px 0 0}
+.cutmsg{text-align:center;margin:16px 0 0;font-size:18px;font-weight:900}.cutmsg em{font-style:normal;color:var(--r)}
+@media(max-width:760px){.cutmsg{font-size:16px}}
