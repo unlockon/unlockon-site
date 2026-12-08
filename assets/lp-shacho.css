@@ -774,3 +774,4 @@ h2{margin-bottom:32px}
 /* 12/8 FV見出し変更 */
 .fv .lead{font-size:21px;font-weight:900;color:var(--ink)}
 @media(max-width:760px){.fv .lead{font-size:17px}}
+.fin h2{margin-bottom:32px}
