@@ -778,3 +778,8 @@ h2{margin-bottom:32px}
 .fvcut{background:var(--r);border-color:var(--r);color:#fff}
 .fvcut b{color:#FFD25E}
 .fvcut a{color:rgba(255,255,255,.8)}
+/* 12/8 FV削減表示＝③薄いグレーの丸帯＋青 */
+.fvcut{background:#F4F5F8;border:none;border-radius:999px;padding:6px 22px;color:var(--ink2);max-width:400px;margin:0 0 26px;font-size:15px}
+.fvcut b{color:#1F6FD8;font-size:32px}
+.fvcut a{color:var(--ink2)}
+@media(max-width:760px){.fvcut{font-size:14px;padding:6px 14px;margin-bottom:22px}.fvcut b{font-size:26px}}
