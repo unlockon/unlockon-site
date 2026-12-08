@@ -760,3 +760,14 @@ h2{margin-bottom:32px}
 @media(max-width:760px){.painmsg{font-size:17px}}
 .cutnote{font-size:10px;line-height:1.6;opacity:.85}
 @media(max-width:760px){.cutnote{font-size:9px;line-height:1.55}}
+.cutsum{max-width:960px;padding:24px 20px;gap:6px 14px}
+.cutsum p{font-size:22px}.cutsum b{font-size:60px}.cutsum span{font-size:20px}.cutsum sup{font-size:12px}
+@media(max-width:760px){.cutsum p{font-size:17px}.cutsum b{font-size:44px}.cutsum span{font-size:15px}}
+.cutsum{flex-direction:column;align-items:center;gap:2px}
+.fvcut{display:inline-flex;align-items:baseline;gap:8px;margin:18px 0 0;padding:8px 18px;background:#fff;border:2px solid var(--r);border-radius:12px;font-weight:900;font-size:18px;color:var(--ink)}
+.fvcut b{font-family:Montserrat,"Noto Sans JP",sans-serif;font-size:34px;color:var(--r);line-height:1.1}
+.fvcut a{font-size:11px;color:var(--ink2);text-decoration:none;align-self:flex-start}
+@media(max-width:760px){.fvcut{font-size:15px;padding:6px 14px;gap:6px}.fvcut b{font-size:28px}}
+.fvcut{display:flex;justify-content:center;box-sizing:border-box;width:100%;max-width:400px;margin:0 0 12px;white-space:nowrap;font-size:16px;padding:8px 12px}
+.fvcut b{font-size:30px}
+@media(max-width:760px){.fvcut{max-width:none;font-size:14px;gap:5px}.fvcut b{font-size:25px}}
