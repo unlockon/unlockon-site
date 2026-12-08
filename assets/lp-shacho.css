@@ -786,3 +786,4 @@ h2{margin-bottom:32px}
 .fvcut{font-size:18px;max-width:none;width:auto;display:inline-flex;padding:8px 26px}
 .fvcut b{font-size:42px}
 @media(max-width:760px){.fvcut{display:flex;width:100%;font-size:15px;padding:6px 12px}.fvcut b{font-size:30px}}
+.cutsum b,.tcut em{color:#1F6FD8}
