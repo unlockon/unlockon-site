@@ -754,3 +754,7 @@ h2{margin-bottom:32px}
 .ga.set li small .cut{display:table;margin:4px 0 0}
 .cutmsg{text-align:center;margin:16px 0 0;font-size:18px;font-weight:900}.cutmsg em{font-style:normal;color:var(--r)}
 @media(max-width:760px){.cutmsg{font-size:16px}}
+/* 12/8 悩みの投げかけ */
+#pain h2 em{font-style:normal;color:var(--r)}
+.painmsg{text-align:center;margin:26px 0 0;font-size:20px;font-weight:900}
+@media(max-width:760px){.painmsg{font-size:17px}}
