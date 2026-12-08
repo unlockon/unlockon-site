@@ -775,3 +775,6 @@ h2{margin-bottom:32px}
 .fv .lead{font-size:21px;font-weight:900;color:var(--ink)}
 @media(max-width:760px){.fv .lead{font-size:17px}}
 .fvcut b span{color:var(--ink);font-size:.62em;margin-left:2px}
+.fvcut{background:var(--r);border-color:var(--r);color:#fff}
+.fvcut b{color:#FFD25E}
+.fvcut a{color:rgba(255,255,255,.8)}
