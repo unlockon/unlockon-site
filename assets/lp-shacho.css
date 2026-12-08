@@ -675,3 +675,14 @@ h2{margin-bottom:32px}
 .pains.chk li{display:flex;align-items:center;gap:12px;padding:16px 20px;font-size:17px;font-weight:900;color:var(--ink);border-radius:10px;white-space:nowrap}
 .pains.chk li:before{content:"";flex:none;width:24px;height:24px;border-radius:6px;background:var(--r) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12l4 4 8-8' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
 @media(max-width:760px){.pains.chk{gap:8px}.pains.chk li{padding:13px 16px;font-size:16px}}
+/* 基本機能：放射図（12/8） */
+.orbit{position:relative;width:min(620px,100%);aspect-ratio:1/1;margin:28px auto 0}
+.orbit .ol{position:absolute;inset:0;width:100%;height:100%;z-index:0}
+.orbit .ol line{stroke:rgba(215,38,61,.35);stroke-width:.35;stroke-dasharray:1.2 1.2}
+.tl.ob{position:absolute;transform:translate(-50%,-50%);z-index:1;font-size:14px;width:96px}
+.tl.ob svg{width:68px;height:68px;padding:14px;border-radius:18px;background:#fff;box-shadow:0 6px 18px rgba(18,24,38,.10);border:2px solid color-mix(in srgb,var(--c) 30%,#fff)}
+.hub.ohub{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:2;width:200px;height:200px;margin:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.hub.ohub .t{font-size:26px;margin:6px 0 0}
+.olead{text-align:center;font-weight:700;font-size:16px;color:var(--ink2);margin:10px 0 0}
+@media(max-width:760px){.orbit{width:100%}.tl.ob{width:70px;font-size:11px}.tl.ob svg{width:50px;height:50px;padding:10px;border-radius:13px}.hub.ohub{width:128px;height:128px}.hub.ohub svg{width:34px;height:34px}.hub.ohub .t{font-size:18px}.olead{font-size:14px}}
+@media(min-width:761px){.orbit{width:540px}}
