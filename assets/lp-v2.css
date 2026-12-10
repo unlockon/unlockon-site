@@ -501,3 +501,5 @@ html{scroll-padding-top:80px}
 .kflow br.fb{display:none}
 .kflow .dl{flex:1;min-width:6px;margin-top:34px;border-top:2.5px dashed rgba(232,121,47,.65)}
 @media(max-width:640px){.kflow{margin:8px auto 20px}.kflow .fi{width:58px}.kflow .ic{width:44px;height:44px}.kflow .ic svg{width:26px;height:26px}.kflow .fi p{font-size:10px}.kflow br.fb{display:inline}.kflow .dl{margin-top:22px;border-top-width:2px}}
+
+.bk2{margin:14px 0 0;font-size:13.5px;text-align:center}.bk2 a{color:inherit;opacity:.85;text-decoration:underline;text-underline-offset:3px}
