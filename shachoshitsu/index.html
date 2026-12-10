@@ -56,7 +56,7 @@
     <p class="lead">今やっている事務は、<br class="sp"><em>AIで大幅に減らせる見込みです。</em></p>
     <p class="fvcut">事務作業を<b>月30時間前後</b>削減の見込み<small class="est">（当社試算<a href="#cutnote">※</a>）</small></p>
     <div class="price">
-      <p class="band">12月申込限定　<b>初月無料</b></p>
+      <p class="band" data-cp="on">12月申込限定　<b>初月無料</b></p>
       <p class="pm"><small>社長お一人あたり</small><span class="mo">月額</span><strong>5<span class="man">万円</span></strong><small>（税別）</small></p>
       <p class="ps">＋初期費用30万円（税別）・12か月契約</p>
     </div>
@@ -102,6 +102,11 @@
 </div></section>
 
 <!-- しくみ -->
+<!-- 30秒動画の枠：動画確定後に hidden を外し、iframe の src にYouTubeの埋め込みURLを入れる -->
+<section class="sec" id="movie" hidden><div class="in">
+  <p class="kick">30秒でわかる UNLOCK社長室</p>
+  <div class="mv"><iframe src="" title="UNLOCK社長室 30秒紹介動画" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+</div></section>
 <section class="sec" id="how"><div class="in">
   <p class="kick">1　基本機能：つなぐ</p>
   <h2>社長の仕事が生まれる場所を、<br class="sp">UNLOCK社長室につなぐ。</h2>
@@ -283,7 +288,7 @@
   <h2>月5万円で、<br class="sp"><em>月30時間前後</em>の事務作業をAIに。</h2>
   <p class="sub v2">空く時間は、<br class="sp"><em>社長にしかできない仕事</em>へ。<small class="est2">（削減時間は当社試算<a href="#cutnote">※</a>）</small></p>
   <div class="pbox">
-    <p class="band">12月申込限定　<b>初月無料</b></p>
+    <p class="band" data-cp="on">12月申込限定　<b>初月無料</b></p>
     <p class="pm"><small>社長お一人あたり</small><span class="mo">月額</span><strong>5<span class="man">万円</span></strong><small>（税別）</small></p>
     <p class="ps">＋初期費用30万円（税別）・12か月契約</p>
     <ul class="inc">
@@ -295,7 +300,7 @@
       <li>使い方の調整・ご相談はチャットで（平日10〜18時、1営業日以内に返信）</li>
       <li>AIの利用料も月額に含みます（AIの契約は不要です）</li>
     </ul>
-    <p class="fine">※2026年12月31日までのお申込みが対象。無料は初月（利用開始月）の月額のみで、初期費用はかかります。<br>初年度のお支払いは、初期費用30万円＋月額5万円×11か月＝85万円（税別）です。<br>Web会議ツールの有料プラン代は含みません。</p>
+    <p class="fine"><span data-cp="on">※2026年12月31日までのお申込みが対象。無料は初月（利用開始月）の月額のみで、初期費用はかかります。<br>初年度のお支払いは、初期費用30万円＋月額5万円×11か月＝85万円（税別）です。<br></span><span data-cp="off" hidden>※初年度のお支払いは、初期費用30万円＋月額5万円×12か月＝90万円（税別）です。<br></span>Web会議ツールの有料プラン代は含みません。</p>
   </div>
 </div></section>
 
@@ -336,7 +341,7 @@
 
 <!-- 最後のCTA（ルビー全面） -->
 <section class="fin" id="contact"><div class="in">
-  <p class="kick">12月申込限定　初月無料</p>
+  <p class="kick" data-cp="on">12月申込限定　初月無料</p>
   <h2>御社のAI化は、<br class="sp">まず<em>社長の仕事</em>から。</h2>
   <p class="fut">社長が使わないAIを、<em>社員は使いません。</em><br>社長が後回しにすれば、<br class="sp"><em>会社ごとAI化に乗り遅れます。</em><br><b>まず社長が、最初の一人に。</b></p>
   <a class="btn btn-w" href="https://calendar.app.google/yqqunZe4autxdJMt8" target="_blank" rel="noopener">オンライン無料相談 30分を予約する →</a>
@@ -344,5 +349,6 @@
 </main>
 
 <footer class="ft"><a href="../">株式会社UNLOCK ON</a>　｜　<a href="../ai-keiei-kanri/">UNLOCK経営管理室</a>　｜　<a href="../eigyo-shisanka/">UNLOCK営業資産化</a>　｜　<a href="../web-shukyaku/">WEB集客支援</a>　｜　<a href="../privacy.html">プライバシーポリシー</a><br>© 2026 UNLOCK ON</footer>
+<script>/* 12月申込限定キャンペーン：2027/1/1 0:00（日本時間）で自動終了。延長時はこの日時だけ変える */(function(){if(Date.now()<Date.parse("2027-01-01T00:00:00+09:00"))return;document.documentElement.classList.add("cp-end");document.querySelectorAll("[data-cp=on]").forEach(function(e){e.hidden=true;e.style.display="none"});document.querySelectorAll("[data-cp=off]").forEach(function(e){e.hidden=false})})();</script>
 </body>
 </html>
