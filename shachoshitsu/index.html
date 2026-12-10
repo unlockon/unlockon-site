@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/lp-shacho.css?v=20261210b">
+<link rel="stylesheet" href="../assets/lp-shacho.css?v=20261210c">
 <script src="../assets/analytics.js" defer></script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Service","name":"UNLOCK社長室","serviceType":"社長専用AIエージェント","description":"メール・LINEの返信や御礼の下書き、日程調整、議事録、商談の事前シートなど社長の事務をAIが引き受け、指示と約束は終わるまで追いかける社長専用AIエージェント。","provider":{"@type":"Organization","name":"株式会社UNLOCK ON","url":"https://unlockon.jp/"},"areaServed":"JP","audience":{"@type":"BusinessAudience","name":"年商3億円以上の会社の社長"},"offers":{"@type":"Offer","price":"50000","priceCurrency":"JPY","description":"社長お一人あたり月額5万円（税別）。別途初期費用がかかります。12か月契約。"}}
@@ -102,10 +102,10 @@
 </div></section>
 
 <!-- しくみ -->
-<!-- 30秒動画の枠：動画確定後に hidden を外し、iframe の src にYouTubeの埋め込みURLを入れる -->
+<!-- 紹介動画：shachoshitsu/video/ の12月版（dec）を、2027/1/1 0:00（日本時間）から通常版（std）に自動で差し替える（下のスクリプト） -->
 <section class="sec" id="movie" hidden><div class="in">
-  <p class="kick">30秒でわかる UNLOCK社長室</p>
-  <div class="mv"><iframe src="" title="UNLOCK社長室 30秒紹介動画" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+  <p class="kick">動画でわかる UNLOCK社長室</p>
+  <div class="mv"><video controls playsinline preload="none" poster="video/shachoshitsu-video-poster.jpg" title="UNLOCK社長室 紹介動画" aria-label="UNLOCK社長室 紹介動画"></video></div>
 </div></section>
 <section class="sec" id="how"><div class="in">
   <p class="kick">1　基本機能：つなぐ</p>
@@ -300,7 +300,7 @@
       <li>使い方の調整・ご相談はチャットで（平日10〜18時、1営業日以内に返信）</li>
       <li>AIの利用料も月額に含みます（AIの契約は不要です）</li>
     </ul>
-    <p class="fine"><span data-cp="on">※2026年12月31日までのお申込みが対象。無料は利用開始月（ご契約月の翌々月）の月額のみで、初期費用はかかります。<br>初期設定・試運転はご契約月の翌月に行い、ご契約月の翌々月1日を利用開始日として、月額と12か月の契約期間を数えます（例：12月にご契約→1月に初期設定・試運転→2月1日から利用開始）。初期設定・試運転の月は、月額はかかりません。当社の都合で初期設定が延びた場合は、利用開始日もその分後ろにずらします。<br></span><span data-cp="off" hidden>※初期設定・試運転はご契約月の翌月に行い、ご契約月の翌々月1日を利用開始日として、月額と12か月の契約期間を数えます（例：12月にご契約→1月に初期設定・試運転→2月1日から利用開始）。初期設定・試運転の月は、月額はかかりません。当社の都合で初期設定が延びた場合は、利用開始日もその分後ろにずらします。<br></span>Web会議ツールの有料プラン代は含みません。</p>
+    <p class="fine"><span data-cp="on">※2026年12月31日までのお申込みが対象。無料は利用開始月（ご契約月の翌々月）の月額のみで、初期費用はかかります。無料の月も12か月の契約期間に含みます。利用開始は2027年2月（2月1日開始）までに限ります（当社の都合で遅れた場合を除く）。<br>初期設定・試運転はご契約月の翌月に行い、ご契約月の翌々月1日を利用開始日として、月額と12か月の契約期間を数えます（例：12月にご契約→1月に初期設定・試運転→2月1日から利用開始）。初期設定・試運転の月は、月額はかかりません。当社の都合で初期設定が延びた場合は、利用開始日もその分後ろにずらします。<br></span><span data-cp="off" hidden>※初期設定・試運転はご契約月の翌月に行い、ご契約月の翌々月1日を利用開始日として、月額と12か月の契約期間を数えます（例：12月にご契約→1月に初期設定・試運転→2月1日から利用開始）。初期設定・試運転の月は、月額はかかりません。当社の都合で初期設定が延びた場合は、利用開始日もその分後ろにずらします。<br></span>Web会議ツールの有料プラン代は含みません。</p>
   </div>
 </div></section>
 
@@ -349,6 +349,7 @@
 </main>
 
 <footer class="ft"><a href="../">株式会社UNLOCK ON</a>　｜　<a href="../ai-keiei-kanri/">UNLOCK経営管理室</a>　｜　<a href="../eigyo-shisanka/">UNLOCK営業資産化</a>　｜　<a href="../web-shukyaku/">WEB集客支援</a>　｜　<a href="../privacy.html">プライバシーポリシー</a><br>© 2026 UNLOCK ON</footer>
+<script>/* 紹介動画：2027/1/1 0:00（日本時間）より前は12月版、以後は通常版。端末の時刻設定に関係なく日本時間で判定 */(function(){var v=document.querySelector("#movie video");if(!v)return;var k=Date.now()>=Date.parse("2027-01-01T00:00:00+09:00")?"std":"dec";var s=document.createElement("source");s.src="video/shachoshitsu-video-"+k+".mp4";s.type="video/mp4";v.appendChild(s);var t=document.createElement("track");t.kind="subtitles";t.srclang="ja";t.label="日本語";t.src="video/shachoshitsu-video-"+k+".vtt";t.default=true;v.appendChild(t);document.getElementById("movie").hidden=false;})();</script>
 <script>/* 12月申込限定キャンペーン：2027/1/1 0:00（日本時間）で自動終了。延長時はこの日時だけ変える */(function(){if(Date.now()<Date.parse("2027-01-01T00:00:00+09:00"))return;document.documentElement.classList.add("cp-end");document.querySelectorAll("[data-cp=on]").forEach(function(e){e.hidden=true;e.style.display="none"});document.querySelectorAll("[data-cp=off]").forEach(function(e){e.hidden=false})})();</script>
 </body>
 </html>
