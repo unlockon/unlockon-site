@@ -102,10 +102,10 @@
 </div></section>
 
 <!-- しくみ -->
-<!-- 30秒動画の枠：動画確定後に hidden を外し、iframe の src にYouTubeの埋め込みURLを入れる -->
+<!-- 紹介動画の枠：data-yt-on（12月版）と data-yt-off（通常版）にYouTubeの動画IDを入れるだけで表示される。2027/1/1 0:00（日本時間）で通常版へ自動切替。IDが空なら枠ごと非表示のまま -->
 <section class="sec" id="movie" hidden><div class="in">
-  <p class="kick">30秒でわかる UNLOCK社長室</p>
-  <div class="mv"><iframe src="" title="UNLOCK社長室 30秒紹介動画" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+  <p class="kick">動画でわかる UNLOCK社長室</p>
+  <div class="mv"><iframe data-yt-on="" data-yt-off="" title="UNLOCK社長室 紹介動画" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
 </div></section>
 <section class="sec" id="how"><div class="in">
   <p class="kick">1　基本機能：つなぐ</p>
@@ -349,6 +349,7 @@
 </main>
 
 <footer class="ft"><a href="../">株式会社UNLOCK ON</a>　｜　<a href="../ai-keiei-kanri/">UNLOCK経営管理室</a>　｜　<a href="../eigyo-shisanka/">UNLOCK営業資産化</a>　｜　<a href="../web-shukyaku/">WEB集客支援</a>　｜　<a href="../privacy.html">プライバシーポリシー</a><br>© 2026 UNLOCK ON</footer>
+<script>/* 紹介動画：2027/1/1 0:00（日本時間）より前は12月版、以後は通常版。端末の時刻設定に関係なく日本時間で判定 */(function(){var f=document.querySelector("#movie iframe");if(!f)return;var end=Date.now()>=Date.parse("2027-01-01T00:00:00+09:00");var id=end?f.getAttribute("data-yt-off"):f.getAttribute("data-yt-on");if(!id)return;f.src="https://www.youtube-nocookie.com/embed/"+id+"?rel=0";document.getElementById("movie").hidden=false;})();</script>
 <script>/* 12月申込限定キャンペーン：2027/1/1 0:00（日本時間）で自動終了。延長時はこの日時だけ変える */(function(){if(Date.now()<Date.parse("2027-01-01T00:00:00+09:00"))return;document.documentElement.classList.add("cp-end");document.querySelectorAll("[data-cp=on]").forEach(function(e){e.hidden=true;e.style.display="none"});document.querySelectorAll("[data-cp=off]").forEach(function(e){e.hidden=false})})();</script>
 </body>
 </html>
