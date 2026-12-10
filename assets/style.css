@@ -445,3 +445,5 @@ ul,ol{list-style:none}
 .hero-dg{max-width:330px}.hero-dg b{white-space:nowrap}@media (max-width:560px){.hero-dg b{white-space:normal}}
 @media (min-width:561px){.hero-dg .nw{display:block}}
 .hero-jp{font-weight:900}
+/* v14 UNLOCK社長室（12/8）：ルビー */
+.svc-r{--c:#D7263D;--tint:#FCEDEF}
