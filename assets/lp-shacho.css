@@ -884,3 +884,6 @@ h2{margin-bottom:32px}
 #movie .mv{position:relative;max-width:820px;margin:16px auto 0;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#111827;box-shadow:0 10px 30px rgba(0,0,0,.12)}
 #movie .mv iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 #movie .kick{text-align:center}
+/* 料金ボックスの中央寄せ（12/10 植田さん指示） */
+.price .pm,.pbox .pm{justify-content:center!important;text-align:center}
+.price .ps,.pbox .ps{text-align:center!important}
