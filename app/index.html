@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><title>UNLOCK社長室</title><meta name="apple-mobile-web-app-title" content="社長室"><meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="theme-color" content="#15171d">
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;background:#f3f4f7;color:#1d1f27;font-size:15px;line-height:1.55}
+header{position:sticky;top:0;z-index:5;background:#15171d;color:#fff;padding:12px 16px 10px;display:flex;justify-content:space-between;align-items:center}
+header b{font-size:16px}header small{opacity:.7;font-size:12px}
+.wrap{padding:12px 12px 110px;max-width:720px;margin:0 auto}
+.hero{background:linear-gradient(135deg,#23262f,#15171d);border-radius:16px;padding:14px;color:#fff;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:14px}
+.k{border-radius:12px;padding:10px;text-align:center;cursor:pointer}.k b{display:block;font-size:26px;line-height:1.1}.k span{font-size:12px}
+.k-or{background:#d9730d}.k-pu{background:#6b3fa0}.k-red{background:#D7263D}
+h3{font-size:14px;margin:18px 4px 8px;color:#444;display:flex;align-items:center;gap:6px}
+.card{background:#fff;border-radius:14px;padding:12px 14px;margin-bottom:10px;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+.card.l-or{border-left:4px solid #d9730d}.card.l-red{border-left:4px solid #D7263D}.card.l-pu{border-left:4px solid #6b3fa0}
+.meta{font-size:12px;color:#777}.t{font-weight:600;margin:2px 0}
+.chip{display:inline-block;font-size:11px;color:#fff;border-radius:999px;padding:1px 8px;margin-right:6px;vertical-align:1px}
+.c-pu{background:#6b3fa0}.c-or{background:#d9730d}.c-red{background:#D7263D}.c-gr{background:#0f8a5f}.c-gy{background:#8a8c96}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.b{border:0;border-radius:10px;padding:9px 14px;font-size:14px;font-weight:600;background:#eceef3;color:#1d1f27;cursor:pointer}
+.b.p{background:#0f8a5f;color:#fff}.b:disabled{opacity:.5}
+a{color:#1f6fd8}
+.seg{display:flex;gap:6px;margin:4px 0 10px;overflow-x:auto}.seg button{border:0;border-radius:999px;padding:7px 12px;background:#e3e5ec;font-size:13px;white-space:nowrap}.seg button.on{background:#15171d;color:#fff}
+nav{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #e3e5ec;display:flex;padding-bottom:env(safe-area-inset-bottom);z-index:6}
+nav button{flex:1;border:0;background:none;padding:10px 0 12px;font-size:12px;color:#888}nav button.on{color:#0f8a5f;font-weight:700}nav i{display:block;font-style:normal;font-size:20px}
+.log{display:flex;flex-direction:column;gap:8px}
+.bub{max-width:86%;padding:9px 12px;border-radius:14px;white-space:pre-wrap;word-break:break-word;font-size:14px}
+.me{align-self:flex-end;background:#0f8a5f;color:#fff;border-bottom-right-radius:4px}.ai{align-self:flex-start;background:#fff;border-bottom-left-radius:4px}
+.inbar{position:fixed;left:0;right:0;bottom:62px;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:#f3f4f7;display:flex;gap:8px;z-index:6}
+.inbar textarea{flex:1;font-size:16px;border:1px solid #d6d8df;border-radius:12px;padding:9px 10px;resize:none;height:44px;font-family:inherit}
+.inbar .b{min-width:60px}
+.sheet-bg{position:fixed;inset:0;background:rgba(0,0,0,.35);z-index:10;display:none}
+.sheet{position:fixed;left:0;right:0;bottom:0;background:#fff;border-radius:18px 18px 0 0;padding:16px 16px calc(18px + env(safe-area-inset-bottom));z-index:11;display:none;max-height:85vh;overflow:auto}
+.sheet label{display:block;font-size:12px;color:#666;margin:10px 0 4px}.sheet input{width:100%;font-size:16px;padding:9px 10px;border:1px solid #d6d8df;border-radius:10px}
+.toast{position:fixed;left:50%;bottom:130px;transform:translateX(-50%);background:#15171d;color:#fff;padding:9px 16px;border-radius:999px;font-size:13px;z-index:20;display:none}
+.empty{color:#999;font-size:13px;padding:6px 4px}
+.load{color:#888;font-size:13px;padding:8px 4px}
+pre.draft{white-space:pre-wrap;background:#f6f7f9;border-radius:10px;padding:10px;font-family:inherit;font-size:14px;margin:8px 0 0}
+
+.rec{text-align:center;padding:10px 0}.rec .dot{width:84px;height:84px;border-radius:50%;background:#D7263D;margin:10px auto;animation:pl 1.2s infinite}@keyframes pl{0%{box-shadow:0 0 0 0 rgba(215,38,61,.5)}100%{box-shadow:0 0 0 22px rgba(215,38,61,0)}}
+.rec .tm{font-size:28px;font-weight:700;font-variant-numeric:tabular-nums}
+#mic{min-width:48px;font-size:18px}
+</style></head><body>
+<header><b>UNLOCK社長室</b><small id="now"></small></header>
+<div class="wrap" id="main"><div class="load">読み込み中…</div></div>
+<div class="inbar" id="inbar" style="display:none"><textarea id="msg" placeholder="書くか、キーボードのマイクで話す" enterkeyhint="send"></textarea><button class="b" id="mic" onclick="recStart()" aria-label="録音">🎤</button><button class="b p" id="send" onclick="talk()">送る</button></div>
+<nav id="nav"></nav>
+<div class="sheet-bg" id="sbg" onclick="closeSheet()"></div><div class="sheet" id="sheet"></div>
+<div class="toast" id="toast"></div>
+<script>
+var D=null,TAB=sessionStorage.getItem('tab')||'home',SEG=sessionStorage.getItem('seg')||'live',LOG=[],BUSY=false;
+var TABS=[['home','⌂','ホーム'],['todo','✓','Todo'],['memo','✎','備忘録']];
+var ST={'未確認':['確認待ち','c-pu'],'進行中':['対応中','c-or'],'遅れ':['止まっている','c-red'],'完了':['完了','c-gr'],'不要':['不要','c-gy']};
+function $(i){return document.getElementById(i)}
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function toast(s){var t=$('toast');t.textContent=s;t.style.display='block';clearTimeout(t._h);t._h=setTimeout(function(){t.style.display='none'},2200)}
+var API='https://script.google.com/macros/s/AKfycbxhiyDL4HPU1SrZVWDAEpIkrULVVxsDniEe0SPGEEN3AaS_np15h4al7jt98othTyjWcQ/exec';
+var K=(location.hash.match(/k=([A-Za-z0-9]+)/)||[])[1]||localStorage.getItem('uk')||'';if(location.hash.indexOf('k=')>=0){localStorage.setItem('uk',K);history.replaceState(null,'',location.pathname)}
+var FN={appData:'data',appUpdate:'update',appTalk:'talk',appSearch:'search',appCalendar:'calendar',appRule:'rule',appConfirm:'confirm',appLog:'log',appMailDraft:'maildraft',appVoice:'voice'};
+function run(fn,args,ok,ng){args=args||[];fetch(API,{method:'POST',body:JSON.stringify({app:1,k:K,fn:FN[fn],a:args[0],b:args[1]})}).then(function(r){return r.json()}).then(function(j){if(j.error)throw new Error(j.error=='NG'?'鍵が合いません。メールのリンクから開き直してください':j.error);ok(j.r)}).catch(function(e){BUSY=false;if(ng)ng(e);toast('エラー：'+(e&&e.message||e));render()})}
+function load(cb){run('appData',[],function(d){D=d;$('now').textContent=d.now;render();if(cb)cb()})}
+function nav(){$('nav').innerHTML=TABS.map(function(t){return '<button class="'+(TAB==t[0]?'on':'')+'" onclick="go(\''+t[0]+'\')"><i>'+t[1]+'</i>'+t[2]+'</button>'}).join('')}
+function go(t){TAB=t;sessionStorage.setItem('tab',t);render();window.scrollTo(0,0);if(t=='memo'&&!LOG.length)loadLog()}
+function chip(s){var x=ST[s]||[s,'c-gy'];return '<span class="chip '+x[1]+'">'+x[0]+'</span>'}
+function dueTxt(d){if(!d)return '期限なし';if(d==D.today)return '今日';return d.slice(5).replace('-','/')}
+function item(r,mode){
+  var cls=r.status=='遅れ'||D.stuckIds.indexOf(r.id)>=0?'l-red':(r.status=='未確認'?'l-pu':(r.due&&r.due<=D.today?'l-or':''));
+  var who=r.who+(r.party?' → '+r.party:'');
+  var b=r.status=='未確認'
+    ?'<button class="b p" onclick="setSt(\''+r.id+'\',\'進行中\')">OK（追いかける）</button><button class="b" onclick="edit(\''+r.id+'\')">直す</button><button class="b" onclick="setSt(\''+r.id+'\',\'不要\')">不要</button>'
+    :(r.status=='完了'||r.status=='不要'?'<button class="b" onclick="setSt(\''+r.id+'\',\'進行中\')">戻す</button>'
+    :'<button class="b p" onclick="setSt(\''+r.id+'\',\'完了\')">完了</button><button class="b" onclick="edit(\''+r.id+'\')">直す</button><button class="b" onclick="stSheet(\''+r.id+'\')">状態</button>');
+  return '<div class="card '+cls+'">'+chip(D.stuckIds.indexOf(r.id)>=0&&r.status=='進行中'?'遅れ':r.status)+'<span class="meta">'+esc(who)+'・'+dueTxt(r.due)+(r.checks?'・確認'+r.checks+'回':'')+'</span><div class="t">'+esc(r.task)+'</div>'+(mode=='raw'&&r.raw?'<div class="meta">元の文：'+esc(r.raw.slice(0,80))+'</div>':'')+'<div class="btns">'+b+'</div></div>'}
+function byDue(a,b){return (a.due||'9999').localeCompare(b.due||'9999')}
+function home(){
+  var k=D.kpi,h='<div class="hero"><div class="k k-or" onclick="jump(\'sToday\')"><b>'+k.today+'</b><span>今日中</span></div><div class="k k-pu" onclick="SEG=\'confirm\';sessionStorage.setItem(\'seg\',SEG);go(\'todo\')"><b>'+k.confirm+'</b><span>確認待ち</span></div><div class="k k-red" onclick="jump(\'sStuck\')"><b>'+k.stuck+'</b><span>止まっている</span></div></div>';
+  h+='<h3>今日と明日の予定</h3>';
+  h+=D.events.length?D.events.map(function(e){var loc=e.loc?(/^https?:/.test(e.loc)?'<a href="'+esc(e.loc)+'">リンクを開く</a>':'<a href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(e.loc)+'">📍'+esc(e.loc)+'</a>'):'<span class="meta">場所未定</span>';
+    return '<div class="card"><span class="meta">'+e.day+' '+e.time+'</span><div class="t">'+esc(e.title)+'</div><div class="meta">'+loc+(e.meet?'　<a href="'+esc(e.meet)+'">会議に入る</a>':'')+'</div></div>'}).join(''):'<div class="empty">予定はありません</div>';
+  var today=D.live.filter(function(r){return r.status!='未確認'&&r.due&&r.due<=D.today&&D.stuckIds.indexOf(r.id)<0}).sort(byDue);
+  h+='<h3 id="sToday"><span class="chip c-or">今日中</span>期限が今日のもの</h3>'+(today.length?today.map(item).join(''):'<div class="empty">ありません</div>');
+  var st=D.live.filter(function(r){return D.stuckIds.indexOf(r.id)>=0}).sort(byDue);
+  h+='<h3 id="sStuck"><span class="chip c-red">止まっている</span>期限切れ・遅れ</h3>'+(st.length?st.map(item).join(''):'<div class="empty">ありません</div>');
+  var cf=D.live.filter(function(r){return r.status=='未確認'});
+  if(cf.length)h+='<h3><span class="chip c-pu">確認待ち</span>拾った約束 '+cf.length+'件</h3>'+cf.slice(0,3).map(function(r){return item(r,'raw')}).join('')+(cf.length>3?'<button class="b" onclick="SEG=\'confirm\';go(\'todo\')">残り'+(cf.length-3)+'件を見る</button>':'');
+  return h}
+function jump(id){var e=$(id);if(e)e.scrollIntoView({behavior:'smooth',block:'start'})}
+function todo(){
+  var segs=[['live','対応中'],['confirm','確認待ち'],['mine','自分'],['others','人に頼んだ'],['done','完了']];
+  var h='<div class="seg">'+segs.map(function(s){return '<button class="'+(SEG==s[0]?'on':'')+'" onclick="SEG=\''+s[0]+'\';sessionStorage.setItem(\'seg\',SEG);render()">'+s[1]+'</button>'}).join('')+'</div>';
+  var L=D.live.filter(function(r){return r.status!='未確認'});
+  var list=SEG=='confirm'?D.live.filter(function(r){return r.status=='未確認'}):SEG=='mine'?L.filter(function(r){return r.who=='自分'}):SEG=='others'?L.filter(function(r){return r.who!='自分'}):SEG=='done'?D.done:L;
+  if(SEG!='done')list=list.slice().sort(byDue);
+  return h+(list.length?list.map(function(r){return item(r,SEG=='confirm'?'raw':'')}).join(''):'<div class="empty">ありません</div>')}
+function find(id){return D.live.concat(D.done).filter(function(r){return r.id==id})[0]}
+function setSt(id,s){var r=find(id);if(r){r.status=s;if(s=='完了'||s=='不要'){D.live=D.live.filter(function(x){return x.id!=id});if(s=='完了')D.done.unshift(r)}else if(D.live.indexOf(r)<0){D.done=D.done.filter(function(x){return x.id!=id});D.live.push(r)}}
+  render();toast(ST[s]?ST[s][0]+'にしました':'変更しました');run('appUpdate',[{id:id,status:s}],function(){load()})}
+function sheet(h){$('sheet').innerHTML=h;$('sheet').style.display='block';$('sbg').style.display='block'}
+function closeSheet(){$('sheet').style.display='none';$('sbg').style.display='none'}
+function stSheet(id){sheet('<div class="t">状態を変える</div><div class="btns">'+['進行中','遅れ','完了','不要'].map(function(s){return '<button class="b" onclick="closeSheet();setSt(\''+id+'\',\''+s+'\')">'+ST[s][0]+'</button>'}).join('')+'</div>')}
+function edit(id){var r=find(id);sheet('<div class="t">直す</div><label>やる人（自分／社員名）</label><input id="eWho" value="'+esc(r.who)+'"><label>相手</label><input id="eParty" value="'+esc(r.party)+'"><label>内容</label><input id="eTask" value="'+esc(r.task)+'"><label>期限</label><input id="eDue" type="date" value="'+esc(/^\d{4}-\d\d-\d\d$/.test(r.due)?r.due:'')+'"><div class="btns"><button class="b p" onclick="saveEdit(\''+id+'\')">保存</button><button class="b" onclick="closeSheet()">やめる</button></div>')}
+function saveEdit(id){var r=find(id),u={id:id,oldWho:r.who};['who','party','task','due'].forEach(function(k){var v=$('e'+k.charAt(0).toUpperCase()+k.slice(1)).value.trim();if(v!==r[k]){u[k]=v;r[k]=v}});closeSheet();render();toast('保存しました');run('appUpdate',[u],function(){load()})}
+/* 備忘録 */
+function loadLog(){run('appLog',[30],function(l){LOG=l.map(function(x){return {me:x.me,text:x.text,t:x.t}});render();setTimeout(function(){window.scrollTo(0,document.body.scrollHeight)},50)})}
+function memo(){return '<div class="meta" style="margin:0 4px 8px">言ったこと・頼むこと・聞きたいことを書いて送ってください。LINEの社長室と同じ記録につながっています。</div><div class="log" id="log">'+LOG.map(function(m){return m.html?m.html:'<div class="bub '+(m.me?'me':'ai')+'">'+esc(m.text)+'</div>'}).join('')+(BUSY?'<div class="bub ai load">考えています…</div>':'')+'</div>'}
+function talk(){var v=$('msg').value.trim();if(!v||BUSY)return;$('msg').value='';LOG.push({me:true,text:v});BUSY=true;render();bottom();
+  run('appTalk',[v],function(a){BUSY=false;if(!a){render();return}
+    var x=a.reply+(a.notes&&a.notes.length?'\n\n台帳を更新しました。\n'+a.notes.join('\n'):'')+(a.boss?'\n\nボスへの依頼：'+a.boss+'\n結果はプロジェクトチャットに返します。':'');LOG.push({me:false,text:x});
+    (a.todos||[]).forEach(function(t){LOG.push({html:'<div class="card l-pu" id="td'+t.id+'">'+chip('未確認')+'<span class="meta">'+esc(t.who+(t.party?' → '+t.party:''))+'・'+(t.due||'期限なし')+'</span><div class="t">'+esc(t.task)+'</div><div class="btns"><button class="b p" onclick="tdo(\''+t.id+'\',\'進行中\',this)">OK（追いかける）</button><button class="b" onclick="load(function(){edit(\''+t.id+'\')})">直す</button><button class="b" onclick="tdo(\''+t.id+'\',\'不要\',this)">不要</button></div></div>'})});
+    if(a.confirm){window._cf=a.confirm.ups.map(function(x){return x.u});LOG.push({html:'<div class="card"><div class="t">'+esc(a.confirm.q)+'</div><div class="meta">'+a.confirm.ups.map(function(x){return esc(x.label)}).join('<br>')+'</div><div class="btns"><button class="b p" onclick="cfy(this)">はい</button><button class="b" onclick="done(this,\'いいえ\')">いいえ</button></div></div>'})}
+    if(a.draft){window._dr=a.draft.text;LOG.push({html:'<div class="card"><div class="meta">'+esc(a.draft.to||'相手')+'への文面</div><pre class="draft">'+esc(a.draft.text)+'</pre><div class="btns"><button class="b p" onclick="copyTxt(window._dr)">コピー</button><a class="b" style="text-decoration:none" href="https://line.me/R/share?text='+encodeURIComponent(a.draft.text)+'">LINEで送る</a><button class="b" onclick="mailDraft(this)">メールの下書き</button></div><div class="meta" style="margin-top:6px">LINEで送るは植田さんのLINEで送り先を選びます。メールはGmailの下書きに入るので、宛先を入れて送ってください。</div></div>'})}
+    if(a.events&&a.events.length)LOG.push({html:'<div class="card"><div class="t">カレンダーに入れますか？</div><div class="meta">'+a.events.map(function(e){return esc(e.start+'〜'+String(e.end).slice(-5)+' '+e.title+(e.location?'（'+e.location+'）':'')+(e.tb||e.ta?' 移動 前'+e.tb+'分・後'+e.ta+'分':''))}).join('<br>')+'</div><div class="btns"><button class="b p" onclick="cal(\''+a.evKey+'\',this)">登録する</button><button class="b" onclick="done(this,\'やめました\')">やめる</button></div></div>'});
+    if(a.rule)LOG.push({html:'<div class="card"><div class="t">通常ルールにしますか？</div><div class="meta">'+esc(a.rule)+'</div><div class="btns"><button class="b p" onclick="rule(\''+a.ruleKey+'\',1,this)">ルールにする</button><button class="b" onclick="rule(\''+a.ruleKey+'\',0,this)">今回だけ</button></div></div>'});
+    render();bottom();
+    if(a.search){BUSY=true;render();run('appSearch',[a.search],function(t){BUSY=false;LOG.push({me:false,text:t});render();bottom()})}
+    if((a.todos||[]).length||(a.notes||[]).length)load();
+  })}
+function mailDraft(btn){window._mt=window._dr;done(btn,'下書きを作っています…');run('appMailDraft',[window._dr],function(u){btn&&0;var c=document.querySelectorAll('.btns');toast('Gmailの下書きに入れました');window.open(u,'_blank')})}
+function bottom(){setTimeout(function(){window.scrollTo(0,document.body.scrollHeight)},30)}
+function done(btn,s){var c=btn.closest('.btns');c.innerHTML='<span class="meta">✓ '+esc(s)+'</span>'}
+function tdo(id,s,btn){done(btn,s=='進行中'?'追いかけます':'不要にしました');run('appUpdate',[{id:id,status:s}],function(){load()})}
+function cfy(btn){done(btn,'反映しました');run('appConfirm',[window._cf],function(){load()})}
+function cal(k,btn){done(btn,'登録中…');run('appCalendar',[k],function(l){btn&&0;toast('カレンダーに登録しました');load()})}
+function rule(k,y,btn){done(btn,y?'ルールにしました':'今回だけにしました');run('appRule',[k,!!y],function(){})}
+function copyTxt(t){(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){toast('コピーしました')},function(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove();toast('コピーしました')})}
+
+/* 録音：55秒ごとに区切って文字にする（Google Speech-to-Text の1回1分の上限のため） */
+var REC={st:null,mr:null,parts:[],t0:0,tick:null,on:false,cancel:false};
+function recStart(){if(BUSY)return;if(!navigator.mediaDevices||!window.MediaRecorder){toast('この端末では録音できません。キーボードのマイクを使ってください');return}
+  navigator.mediaDevices.getUserMedia({audio:true}).then(function(st){REC.st=st;REC.parts=[];REC.on=true;REC.cancel=false;REC.t0=Date.now();recSeg();
+    sheet('<div class="rec"><div class="t">録音しています</div><div class="dot"></div><div class="tm" id="rtm">0:00</div><div class="meta">話し終わったら押してください。止めるまで録り続けます。</div><div class="btns" style="justify-content:center"><button class="b p" onclick="recStop(true)">話し終わった</button><button class="b" onclick="recStop(false)">やめる（消す）</button></div></div>');
+    REC.tick=setInterval(function(){var s=Math.floor((Date.now()-REC.t0)/1000);var e=$('rtm');if(e)e.textContent=Math.floor(s/60)+':'+('0'+s%60).slice(-2)},500)},function(){toast('マイクが許可されていません。設定でマイクを許可してください')})}
+function recSeg(){var mr=new MediaRecorder(REC.st);var ch=[];mr.ondataavailable=function(e){if(e.data&&e.data.size)ch.push(e.data)};mr.onstop=function(){if(ch.length)REC.parts.push(new Blob(ch,{type:mr.mimeType||'audio/mp4'}));if(REC.on)recSeg();else recDone()};mr.start();REC.mr=mr;setTimeout(function(){if(REC.mr===mr&&REC.on)mr.stop()},55000)}
+function recStop(ok){REC.on=false;REC.cancel=!ok;clearInterval(REC.tick);closeSheet();if(REC.mr&&REC.mr.state!='inactive')REC.mr.stop();else recDone()}
+function recDone(){if(REC.st){REC.st.getTracks().forEach(function(t){t.stop()});REC.st=null}if(REC.cancel||!REC.parts.length)return;
+  var parts=REC.parts.slice();REC.parts=[];if(TAB!='memo')go('memo');BUSY=true;LOG.push({me:false,text:'聞き取っています…（'+parts.length+'区切り）'});render();bottom();var texts=[];
+  (function next(i){if(i>=parts.length){LOG.pop();var t=texts.join('').trim();BUSY=false;if(!t){LOG.push({me:false,text:'声が聞き取れませんでした。もう一度お願いします。'});render();return}$('msg').value=t;talk();return}
+    var fr=new FileReader();fr.onload=function(){run('appVoice',[String(fr.result).split(',')[1]],function(t){texts.push(t||'');next(i+1)},function(){LOG.pop();BUSY=false;render()})};fr.readAsDataURL(parts[i])})(0)}
+function noKey(){$('main').innerHTML='<div class="card"><div class="t">メールのリンクから開いてください</div><div class="meta">ueda@unlockon.jp に届いた「【UNLOCK社長室】アプリを開くリンク」を、このiPhoneで開くと使えるようになります。</div></div>'}
+function render(){nav();$('inbar').style.display=TAB=='memo'?'flex':'none';if(!D)return;$('main').innerHTML=TAB=='home'?home():TAB=='todo'?todo():memo()}
+$('msg').addEventListener('keydown',function(e){if(e.key=='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();talk()}});
+nav();if(!K){noKey()}else{load(function(){if(TAB=='memo')loadLog()})}
+</script></body></html>
