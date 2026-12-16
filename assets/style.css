@@ -447,3 +447,21 @@ ul,ol{list-style:none}
 .hero-jp{font-weight:900}
 /* v14 UNLOCK社長室（12/8）：ルビー */
 .svc-r{--c:#D7263D;--tint:#FCEDEF}
+
+/* 12/16 FVに社長AIを追加：4枚を20秒で切り替え */
+.hv1{animation:hv4A 20s infinite}.hv2{opacity:0;animation:hv4B 20s infinite}.hv3{opacity:0;animation:hv4C 20s infinite}.hv4{opacity:0;animation:hv4D 20s infinite}
+@keyframes hv4A{0%,21%{opacity:1}25%,96%{opacity:0}100%{opacity:1}}
+@keyframes hv4B{0%,21%{opacity:0}25%,46%{opacity:1}50%,100%{opacity:0}}
+@keyframes hv4C{0%,46%{opacity:0}50%,71%{opacity:1}75%,100%{opacity:0}}
+@keyframes hv4D{0%,71%{opacity:0}75%,96%{opacity:1}100%{opacity:0}}
+.hv-tabs .t1{animation:tb4A 20s infinite}.hv-tabs .t2{animation:tb4B 20s infinite}.hv-tabs .t3{animation:tb4C 20s infinite}.hv-tabs .t4{animation:tb4D 20s infinite}
+@keyframes tb4A{0%,21%{background:#D7263D;color:#fff;border-color:#D7263D}25%,96%{background:#fff;color:#6b7280;border-color:#C9D3E3}100%{background:#D7263D;color:#fff;border-color:#D7263D}}
+@keyframes tb4B{0%,21%{background:#fff;color:#6b7280;border-color:#C9D3E3}25%,46%{background:#2563A8;color:#fff;border-color:#2563A8}50%,100%{background:#fff;color:#6b7280;border-color:#C9D3E3}}
+@keyframes tb4C{0%,46%{background:#fff;color:#6b7280;border-color:#C9D3E3}50%,71%{background:#5A3FD6;color:#fff;border-color:#5A3FD6}75%,100%{background:#fff;color:#6b7280;border-color:#C9D3E3}}
+@keyframes tb4D{0%,71%{background:#fff;color:#6b7280;border-color:#C9D3E3}75%,96%{background:#0E8C8A;color:#fff;border-color:#0E8C8A}100%{background:#fff;color:#6b7280;border-color:#C9D3E3}}
+.hv-tabs{flex-wrap:wrap}
+@media (prefers-reduced-motion:reduce){.hv1,.hv2,.hv3,.hv4,.hv-tabs span{animation:none}.hv2,.hv3,.hv4{opacity:0}.hv-tabs .t1{background:#D7263D;color:#fff;border-color:#D7263D}}
+.hero-in>*{min-width:0}
+.hero-cta{align-items:center}.hero-cta .hero-dg{flex-basis:100%;max-width:none}
+.hv-tabs{flex-wrap:nowrap;gap:6px}.hv-tabs span{padding:6px 12px;font-size:12.5px;white-space:nowrap}
+.hero-cta{flex-wrap:wrap;gap:14px}.hero-cta .btn{padding:14px 26px}

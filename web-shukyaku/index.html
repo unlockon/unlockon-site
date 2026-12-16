@@ -387,6 +387,39 @@ header nav a{color:#2b4a4e} header nav a:hover{color:#0E9C99}
 }
 .for2{display:inline-block;margin:0 0 18px;padding:5px 14px;border-radius:999px;background:#fff;border:1px solid #CFE6E4;color:#0B2E33;font-weight:700;font-size:14px}
 .hero .sub{font-size:18px;font-weight:700}
+.cdz{background:#fff;border:1px solid #DCE6E6;border-radius:16px;box-shadow:0 20px 50px rgba(11,46,51,.16);overflow:hidden;color:#0B2E33;font-feature-settings:"palt"}
+.cdz-top{display:flex;align-items:center;gap:6px;padding:10px 14px;background:#F3F7F7;border-bottom:1px solid #E3ECEC}
+.cdz-top i{width:9px;height:9px;border-radius:50%;background:#D5DFDF}
+.cdz-ttl{margin-left:8px;font-size:12.5px;font-weight:700}
+.cdz-live{margin-left:auto;display:flex;align-items:center;gap:5px;font-size:11px;font-weight:700;color:#0E8C8A;background:#E3F4F3;padding:2px 9px;border-radius:999px}
+.cdz-live b{width:6px;height:6px;border-radius:50%;background:#0FA3A0}
+.cdz-body{padding:14px}
+.cdz-k4{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.cdz-k4 div{border:1px solid #E3ECEC;border-radius:10px;padding:9px 10px;line-height:1.25}
+.cdz-k4 div.hl{background:#0B2E33;border-color:#0B2E33;color:#fff}
+.cdz-k4 p{margin:0;font-size:11px;font-weight:700;color:#55666A}.cdz-k4 .hl p{color:#9fd8d3}
+.cdz-k4 b{display:block;margin-top:4px;font-family:Montserrat,sans-serif;font-size:22px;font-weight:800}
+.cdz-k4 b small{font-family:"Noto Sans JP",sans-serif;font-size:11px;margin-left:2px}
+.cdz-k4 em{display:block;margin-top:3px;font-style:normal;font-size:10.5px;font-weight:700;color:#0E8C8A}.cdz-k4 .hl em{color:#7FE6DA}
+.cdz-row{display:grid;grid-template-columns:1.1fr .9fr;gap:8px;margin-top:8px}
+.cdz-pn{border:1px solid #E3ECEC;border-radius:10px;padding:10px 12px}
+.cdz-h{margin:0 0 8px;font-size:12px;font-weight:700}.cdz-h small{font-size:10px;color:#55666A;font-weight:500}
+.cdz-fn div{display:grid;grid-template-columns:56px 1fr 30px;align-items:center;gap:6px;font-size:11px;margin:5px 0}
+.cdz-fn span{color:#55666A;font-weight:700}
+.cdz-fn i{display:block;height:9px;border-radius:5px;background:linear-gradient(90deg,#0E9C99,#22B8CF)}
+.cdz-fn b{font-family:Montserrat,sans-serif;text-align:right;font-size:12px}
+.cdz-fn .end i{background:#E0701F}.cdz-fn .end b{color:#E0701F}
+.cdz-pn svg{display:block;width:100%;height:96px}
+.cdz-ax{display:flex;justify-content:space-between;margin:4px 0 0;font-size:10px;color:#55666A}
+.cdz-ax span:nth-child(2){color:#E0701F}
+.cdz-ai{display:flex;align-items:center;gap:10px;margin-top:8px;background:#FCEBDD;border-radius:10px;padding:9px 12px}
+.cdz-ai span{flex:none;background:#E0701F;color:#fff;font-size:11px;font-weight:700;padding:2px 8px;border-radius:5px}
+.cdz-ai p{margin:0;font-size:12px;font-weight:700;line-height:1.5}.cdz-ai b{color:#C45A12}
+.cdz-cap{margin:10px 0 0;font-size:11.5px;color:#55666A}
+.hero .fv-illu-sp{display:block;max-width:480px;margin:22px 0 6px}
+.hero .fv-vis{align-self:center}.cdz-body{padding:16px}.cdz-k4 b{font-size:26px}.cdz-k4 div{padding:11px 12px}.cdz-pn{padding:12px 14px}.cdz-fn div{margin:9px 0;font-size:11.5px}.cdz-pn svg{height:124px}.cdz-ai{padding:11px 14px}.cdz-ai p{font-size:12.5px}
+@media (max-width:640px){.cdz-k4 b{font-size:22px}.cdz-pn svg{height:96px}}
+@media (max-width:640px){.cdz-k4{grid-template-columns:repeat(2,1fr)}.cdz-row{grid-template-columns:1fr}}
 /* 12/16 FVのサービス名札 */
 .svl{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin:0 0 18px;font-weight:700;font-size:17px;line-height:1.4}.svl span{padding:5px 14px;border-radius:6px;font-weight:900;font-size:18px;letter-spacing:.05em}@media(max-width:640px){.svl{font-size:13px;gap:8px;margin-bottom:14px}.svl span{font-size:14px;padding:4px 10px}}.svl{color:#0B2E33}.svl span{background:#0E8C8A;color:#fff}
 </style>
@@ -581,67 +614,36 @@ header nav a{color:#2b4a4e} header nav a:hover{color:#0E9C99}
       <p class="cta-note"><a href="https://calendar.app.google/WLnjiPfNyG2B4Cm67" target="_blank" rel="noopener" style="color:inherit">診断の前に相談したい方は、無料相談の予約へ →</a></p>
     </div>
     <div class="fv-vis">
-<svg class="fv-illu" viewBox="0 0 560 150" role="img" aria-label="広告から診断・LINE・予約・面談までつながるイメージ">
-  <defs><linearGradient id="fvg" x1="0" x2="1"><stop offset="0" stop-color="#0E9C99"/><stop offset="1" stop-color="#22B8CF"/></linearGradient></defs>
-  <path d="M52 70 C 80 30, 110 30, 132 60 C 170 110, 220 20, 270 62 S 360 112, 390 66 S 470 18, 502 70" fill="none" stroke="#9CCFCB" stroke-width="2.5" stroke-dasharray="6 7" stroke-linecap="round"/>
-  <!-- ad / megaphone -->
-  <g transform="translate(16,34)">
-    <circle cx="34" cy="34" r="34" fill="#0B2E33"/>
-    <path d="M18 29 h8 l18 -11 v32 l-18 -11 h-8 a3 3 0 0 1 -3 -3 v-4 a3 3 0 0 1 3 -3z" fill="#fff"/>
-    <path d="M24 40 l3 11 h6 l-3 -11z" fill="#fff"/>
-    <path d="M50 26 q6 8 0 16" stroke="#E0701F" stroke-width="3" fill="none" stroke-linecap="round"/>
-    <path d="M55 21 q11 13 0 26" stroke="#E0701F" stroke-width="3" fill="none" stroke-linecap="round"/>
-  </g>
-  <!-- phone / diagnosis -->
-  <g transform="translate(130,14)">
-    <rect x="0" y="0" width="64" height="104" rx="12" fill="#0B2E33"/>
-    <rect x="5" y="9" width="54" height="86" rx="6" fill="#fff"/>
-    <rect x="22" y="3.5" width="20" height="3" rx="1.5" fill="#2A5157"/>
-    <rect x="11" y="16" width="30" height="5" rx="2.5" fill="#0E8C8A"/>
-    <g fill="none" stroke="#0E8C8A" stroke-width="2"><rect x="11" y="29" width="8" height="8" rx="2"/><rect x="11" y="43" width="8" height="8" rx="2"/><rect x="11" y="57" width="8" height="8" rx="2"/></g>
-    <path d="M12.5 33 l2.2 2.2 l4-4.6" stroke="#E0701F" stroke-width="2.2" fill="none" stroke-linecap="round"/>
-    <path d="M12.5 47 l2.2 2.2 l4-4.6" stroke="#E0701F" stroke-width="2.2" fill="none" stroke-linecap="round"/>
-    <g fill="#DCE6E6"><rect x="23" y="30" width="28" height="5" rx="2.5"/><rect x="23" y="44" width="24" height="5" rx="2.5"/><rect x="23" y="58" width="26" height="5" rx="2.5"/></g>
-    <rect x="11" y="74" width="42" height="12" rx="6" fill="#E0701F"/>
-  </g>
-  <!-- chat -->
-  <g transform="translate(250,30)">
-    <circle cx="30" cy="30" r="30" fill="url(#fvg)"/>
-    <path d="M16 21 h28 a5 5 0 0 1 5 5 v10 a5 5 0 0 1 -5 5 h-14 l-8 7 v-7 h-6 a5 5 0 0 1 -5 -5 v-10 a5 5 0 0 1 5 -5z" fill="#fff"/>
-    <circle cx="23" cy="31" r="2.4" fill="#0E8C8A"/><circle cx="30" cy="31" r="2.4" fill="#0E8C8A"/><circle cx="37" cy="31" r="2.4" fill="#0E8C8A"/>
-  </g>
-  <!-- calendar -->
-  <g transform="translate(362,40)">
-    <rect x="0" y="6" width="56" height="50" rx="9" fill="#fff" stroke="#0E8C8A" stroke-width="2.5"/>
-    <path d="M0 15 a9 9 0 0 1 9 -9 h38 a9 9 0 0 1 9 9 v7 h-56z" fill="#0E8C8A"/>
-    <rect x="13" y="0" width="5" height="12" rx="2.5" fill="#0B2E33"/><rect x="38" y="0" width="5" height="12" rx="2.5" fill="#0B2E33"/>
-    <g fill="#DCE6E6"><rect x="9" y="29" width="8" height="7" rx="2"/><rect x="24" y="29" width="8" height="7" rx="2"/><rect x="9" y="41" width="8" height="7" rx="2"/><rect x="24" y="41" width="8" height="7" rx="2"/></g>
-    <circle cx="42" cy="40" r="9" fill="#E0701F"/><path d="M37.5 40 l3 3 l5.5 -6" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-  </g>
-  <!-- meeting -->
-  <g transform="translate(470,22)">
-    <circle cx="44" cy="44" r="44" fill="#E3F4F3"/>
-    <circle cx="30" cy="34" r="10" fill="#0B2E33"/><path d="M14 72 a16 16 0 0 1 32 0z" fill="#0B2E33"/>
-    <circle cx="58" cy="34" r="10" fill="#0E8C8A"/><path d="M42 72 a16 16 0 0 1 32 0z" fill="#0E8C8A"/>
-    <circle cx="44" cy="12" r="8" fill="#E0701F"/><path d="M44 7.5 l1.4 2.9 3.2.4 -2.3 2.2 .6 3.1 -2.9-1.5 -2.9 1.5 .6-3.1 -2.3-2.2 3.2-.4z" fill="#fff"/>
-  </g>
-  <g font-family="Noto Sans JP, sans-serif" font-size="16" font-weight="700" fill="#0B2E33" text-anchor="middle">
-    <text x="50" y="124">広告</text><text x="162" y="142">診断</text><text x="280" y="112">LINE</text><text x="390" y="118">予約</text><text x="514" y="128">面談・成約</text>
-  </g>
-</svg>
-    <div class="mock" aria-label="診断結果のイメージ">
-      <div class="mt">UNLOCK集客診断　結果イメージ<span class="tag s">見本・数字はサンプル</span></div>
-      <div class="score"><b class="num">48</b><span>/ 100点</span><em>LEVEL 2</em></div>
-      <div class="bars">
-        <div class="bar"><span>認知</span><div class="tr"><i style="width:55%"></i></div><span class="v">55</span></div>
-        <div class="bar"><span>サイト・LP</span><div class="tr"><i style="width:45%"></i></div><span class="v">45</span></div>
-        <div class="bar low"><span>問い合わせ導線</span><div class="tr"><i style="width:35%"></i></div><span class="v">35</span></div>
-        <div class="bar"><span>追客・LINE</span><div class="tr"><i style="width:40%"></i></div><span class="v">40</span></div>
-        <div class="bar"><span>成約</span><div class="tr"><i style="width:65%"></i></div><span class="v">65</span></div>
+      <div class="cdz" aria-label="集客ダッシュボードの見本">
+        <div class="cdz-top"><i></i><i></i><i></i><span class="cdz-ttl">集客ダッシュボード｜今月</span><span class="cdz-live"><b></b>毎朝7:00更新</span></div>
+        <div class="cdz-body">
+          <div class="cdz-k4">
+            <div><p>問い合わせ</p><b>64<small>件</small></b><em class="up">▲ 12件</em></div>
+            <div class="hl"><p>CPA</p><b>1.9<small>万円</small></b><em class="up">▼ 18%</em></div>
+            <div><p>面談</p><b>22<small>件</small></b><em class="up">▲ 5件</em></div>
+            <div><p>成約</p><b>5<small>件</small></b><em class="up">▲ 2件</em></div>
+          </div>
+          <div class="cdz-row">
+            <div class="cdz-pn">
+              <p class="cdz-h">広告から成約まで</p>
+              <div class="cdz-fn">
+                <div><span>診断回答</span><i style="width:100%"></i><b>210</b></div>
+                <div><span>LINE登録</span><i style="width:61%"></i><b>128</b></div>
+                <div><span>予約</span><i style="width:30%"></i><b>64</b></div>
+                <div><span>面談</span><i style="width:16%"></i><b>22</b></div>
+                <div class="end"><span>成約</span><i style="width:7%"></i><b>5</b></div>
+              </div>
+            </div>
+            <div class="cdz-pn">
+              <p class="cdz-h">CPAの推移<small>（万円）</small></p>
+              <svg viewBox="0 0 200 110" preserveAspectRatio="none"><defs><linearGradient id="cdza" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0E8C8A" stop-opacity=".25"/><stop offset="1" stop-color="#0E8C8A" stop-opacity="0"/></linearGradient></defs><line x1="0" y1="70" x2="200" y2="70" stroke="#E0701F" stroke-width="1.2" stroke-dasharray="4 4"/><path d="M4 18 L42 26 L80 40 L118 52 L156 66 L196 78 L196 108 L4 108Z" fill="url(#cdza)"/><path d="M4 18 L42 26 L80 40 L118 52 L156 66 L196 78" fill="none" stroke="#0E8C8A" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="196" cy="78" r="4.5" fill="#fff" stroke="#0E8C8A" stroke-width="2.6"/></svg>
+              <p class="cdz-ax"><span>7月 3.4</span><span>目標 2.0</span><span>12月 1.9</span></p>
+            </div>
+          </div>
+          <div class="cdz-ai"><span>AIの提案</span><p>予約で止まる人が多い。<b>LINEの3通目</b>を予約の案内に変えましょう。</p></div>
+        </div>
       </div>
-      <div class="gap">一番の取りこぼし：<b>問い合わせ導線</b><br>ここを整えた場合に増える成約件数の目安<span class="yen">年+5〜10件</span></div>
-      <div class="cap">※架空の会社・数字による見本です。</div>
-    </div>
+      <p class="cdz-cap">※画面は見本です。数字はすべて架空のサンプルです。</p>
     </div>
   </div>
 </div>

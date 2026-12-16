@@ -451,3 +451,4 @@
 
 /* 12/16 FVのサービス名札 */
 .svl{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin:0 0 18px;font-weight:700;font-size:17px;line-height:1.4}.svl span{padding:5px 14px;border-radius:6px;font-weight:900;font-size:18px;letter-spacing:.05em}@media(max-width:640px){.svl{font-size:13px;gap:8px;margin-bottom:14px}.svl span{font-size:14px;padding:4px 10px}}.svl{color:#16233A}.svl span{background:#2563A8;color:#fff}
+.kflow.kflow-b{margin:22px auto 0}
