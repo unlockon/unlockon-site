@@ -1286,3 +1286,9 @@ h3 em.rd{color:inherit;font-style:normal}
 .hdr .brand b{background:none!important;padding:0!important;color:#14203a!important;font-size:20px!important;font-weight:900!important;letter-spacing:.02em!important;border-radius:0!important}
 .hdr .brand b i.svc{font-style:normal;color:#D7263D}
 .hdr .brand b i.svc{all:unset;color:#D7263D}
+/* 12/16 字体の見え方を4本で統一（文字詰めなし・アンチエイリアス）とヘッダーの形 */
+html body{font-feature-settings:normal!important;-webkit-font-smoothing:antialiased!important;-moz-osx-font-smoothing:grayscale!important}
+html body *{font-feature-settings:normal!important}
+.hdr .in{min-height:72px}
+.hdr nav a{font-size:14px!important;font-weight:500!important;color:#1E2A3B!important}
+.hdr nav a.btn{color:#fff!important;font-weight:700!important;border-radius:999px!important;padding:10px 22px!important}
