@@ -983,3 +983,9 @@ h2{margin-bottom:32px}
 .sr em{font-weight:700}
 .week .chips{margin-top:6px}.week .chips i{font-size:11px;padding:1px 10px}
 .week .chips i{white-space:nowrap;padding:1px 8px;font-size:10.5px}.week .chips{gap:4px;flex-wrap:nowrap}
+/* FVのアプリ画面に色（12/16） */
+.fv .phone.app .ai li:nth-child(1) em{background:#E6F5EC;color:#1F8A4C}
+.fv .phone.app .ai li:nth-child(2) em{background:#E8F0FE;color:#2F6BD8}
+.fv .phone.app .ai li:nth-child(3) em{background:#FDEBED;color:var(--r)}
+.fv .phone.app .ai .hd .wa{background:#E8F0FE;color:#2F6BD8}
+.fv .phone.app .ai .hd .ok{background:#E6F5EC;color:#1F8A4C}
