@@ -511,3 +511,6 @@ html{scroll-padding-top:80px}
 .fv.white.v1{background:linear-gradient(135deg,#FFFFFF 0%,#EAF2FC 50%,#BFD6F2 100%)!important}
 .fv.white.v1{background:radial-gradient(640px 640px at 88% -10%,rgba(37,99,168,.16) 0%,rgba(37,99,168,0) 70%),linear-gradient(180deg,#E4EEFA 0%,#FFFFFF 100%)!important}
 @media (max-width:600px){.svnm .bylogo{width:60px!important;height:9px!important}}
+/* SP最適化 12/16 */
+h1,h2,h3,.pmsg{text-wrap:balance}
+@media(max-width:760px){.mos{grid-template-columns:repeat(2,minmax(0,1fr))!important}.sbar a{background:#2563A8!important;color:#fff!important}}
