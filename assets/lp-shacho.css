@@ -1359,3 +1359,19 @@ h2.nw2 span{white-space:nowrap}
 .apcol .ph-body{height:470px!important}
 .apcol .ph-body{height:440px!important}#app .phone .ai{margin-bottom:11px!important;padding-top:12px!important;padding-bottom:12px!important}#app .phone .tiles{margin-bottom:12px!important}#app .phone .ai .hd{margin-bottom:6px!important}
 .apcol .ph-body{height:385px!important}#app .phone .ai{margin-bottom:9px!important;padding-top:11px!important;padding-bottom:11px!important}#app .phone .tiles{margin-bottom:10px!important}#app .phone .me{margin-bottom:10px!important}
+/* ===== 12/16 スマホ最適化 ===== */
+h1,h2,h3{text-wrap:balance}
+@media(max-width:760px){
+ .hdr .brand .byl img{display:inline-block!important;height:10px!important}
+ .hdr .brand .byl{margin-left:6px;font-size:10px}
+ .sec h2{font-size:min(24px,6.1vw)!important;line-height:1.45!important}
+ .fnote{font-size:13px!important;line-height:1.7}
+ /* アプリ4画面・活用シーンは横スワイプ */
+ #app .apps,#fit .cases{display:flex!important;flex-wrap:nowrap!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px!important;margin-left:-18px!important;margin-right:-18px!important;padding:4px 18px 14px!important;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+ #app .apps::-webkit-scrollbar,#fit .cases::-webkit-scrollbar{display:none}
+ #app .apps>.apcol{flex:0 0 78%!important;scroll-snap-align:center;max-width:none!important}
+ #fit .cases>.cs{flex:0 0 80%!important;scroll-snap-align:center}
+ .swipe-hint{display:block!important;text-align:center;font-size:12px;color:#6B7080;margin:-4px 0 18px}
+}
+.swipe-hint{display:none}
+html,body{overflow-x:clip}
