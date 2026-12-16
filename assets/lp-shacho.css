@@ -975,3 +975,4 @@ h2{margin-bottom:32px}
 .kick:before,.kick::before{display:none!important;content:none!important}
 .week .mini{height:auto!important;min-height:300px!important;justify-content:flex-start!important}
 .week .mini{padding-top:0!important}
+@media (max-width:1100px){#funcs .ga{grid-template-columns:1fr!important;max-width:620px;margin-left:auto;margin-right:auto}}
