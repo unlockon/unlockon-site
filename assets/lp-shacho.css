@@ -1454,3 +1454,9 @@ p,li,dd,summary,.faq dt{text-wrap:pretty}
 @media(max-width:760px){#funcs .tdx .tdapp .tc.gy{display:none}}
 @media(max-width:760px){#week .week.w4>li>p br{display:inline!important}#week .week.w4>li>b{display:block!important;width:100%;text-align:center!important;align-self:stretch}#week .week.w4>li>p{align-self:stretch}}
 .tdapp .src{background:none!important;box-shadow:none!important;border:0!important;padding:0!important}
+.week.w4 .mini .mtab2{position:absolute;left:0;right:0;bottom:0;border-radius:0 0 18px 18px;padding:6px 4px 8px;display:flex!important;justify-content:space-around;background:#fff;border-top:1px solid #e3e7ef}
+.week.w4 .mini .mtab2 span{padding:3px 8px;font-size:10px;color:#8a93a6;white-space:nowrap}
+.week.w4 .mini .mtab2 svg{width:18px;height:18px}
+.week.w4 .mini .mtab2 span.on{color:#0f8a5f;background:#e7f4ee}
+.week.w4 .mini{position:relative}
+@media(min-width:761px){.week.w4 .mini{padding-bottom:58px!important}}
