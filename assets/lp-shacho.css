@@ -1309,3 +1309,5 @@ html body *{font-feature-settings:normal!important}
 .phone .tiles{display:grid!important;grid-template-columns:repeat(3,1fr)!important;gap:6px!important;padding:0!important;margin:4px 0 10px!important}
 .phone .tiles span{display:flex!important;flex-direction:column;justify-content:center;align-items:center;width:auto!important;height:auto!important;min-height:0!important;aspect-ratio:auto!important;padding:8px 4px!important;font-size:11px!important;font-weight:700!important;text-align:center;border-radius:12px!important}
 .phone .tiles span b{display:block;font-size:22px!important;line-height:1.15}
+@media(min-width:961px){#funcs .g li{padding-right:100px!important}#funcs .g li>b{font-size:16px!important;white-space:nowrap}#funcs .g li small{white-space:nowrap;font-size:12.5px!important}#funcs .g li .cut{right:12px!important}}
+@media(min-width:961px){#funcs .g li{padding-right:94px!important}#funcs .g li .cut{right:10px!important;font-size:11px!important;padding:3px 7px!important;letter-spacing:0!important}}
