@@ -1180,3 +1180,4 @@ ol.flow li>p{grid-column:1/-1;margin:0!important;font-size:15px!important;line-h
 .onep b{line-height:1.3}
 .onep b em{color:var(--k)!important;font-size:1.15em;line-height:1}
 @media(max-width:760px){.onep{margin:24px auto 52px!important}}
+#app{padding-bottom:16px!important}#app .note{margin-bottom:0}
