@@ -510,3 +510,4 @@ html{scroll-padding-top:80px}
 .hdr{background:rgba(255,255,255,.96)}
 .fv.white.v1{background:linear-gradient(135deg,#FFFFFF 0%,#EAF2FC 50%,#BFD6F2 100%)!important}
 .fv.white.v1{background:radial-gradient(640px 640px at 88% -10%,rgba(37,99,168,.16) 0%,rgba(37,99,168,0) 70%),linear-gradient(180deg,#E4EEFA 0%,#FFFFFF 100%)!important}
+@media (max-width:600px){.svnm .bylogo{width:60px!important;height:9px!important}}
