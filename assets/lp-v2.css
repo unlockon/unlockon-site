@@ -514,3 +514,14 @@ html{scroll-padding-top:80px}
 /* SP最適化 12/16 */
 h1,h2,h3,.pmsg{text-wrap:balance}
 @media(max-width:760px){.mos{grid-template-columns:repeat(2,minmax(0,1fr))!important}.sbar a{background:#2563A8!important;color:#fff!important}}
+/* 25種類：左を細く、右の一覧を大きく（12/16） */
+@media(min-width:1081px){
+#services .in.g{grid-template-columns:400px minmax(0,1fr)!important;gap:48px!important;align-items:center}
+#services h2.h1{font-size:40px!important;line-height:1.45}
+#services h2.h1 .num{font-size:1.9em}
+#services .mos{gap:10px!important}
+#services .mos .t{padding:12px 12px 14px!important;min-height:92px}
+#services .mos .t i{font-size:12px!important}
+#services .mos .t .tnm{font-size:15px!important;line-height:1.4}
+#services .mos .t .pl{font-size:11px!important}
+}
