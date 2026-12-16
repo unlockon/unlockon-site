@@ -1246,3 +1246,7 @@ h3 em.rd{color:inherit;font-style:normal}
 #funcs .g li b,#funcs .g li small{grid-column:2!important}
 /* 12/16 時間削減の札は全部赤（植田さん） */
 #funcs .g .cut,.g em.cut{background:#FDE8EB!important;color:#D7263D!important}
+/* 12/16 グループ見出しを色で塗りつぶし（植田さん） */
+#funcs .g .gh{background:var(--gc)!important;color:#fff!important;border-bottom:0!important}
+#funcs .g .gh b,#funcs .g .gh *{color:#fff!important}
+#funcs .g{overflow:hidden}
