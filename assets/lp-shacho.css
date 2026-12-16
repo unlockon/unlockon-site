@@ -1221,3 +1221,9 @@ ol.flow li>p{grid-column:1/-1;margin:0!important;font-size:15px!important;line-h
 /* 12/16 FVの札：PCも札が上・説明が下の2段（シリーズ共通） */
 .fv .label{flex-direction:column!important;align-items:flex-start!important;gap:10px!important;font-size:22px;font-weight:700}
 @media(max-width:760px){.fv .label{font-size:17px!important}}
+/* 12/16 シリーズ共通：FVの開始位置（上端そろえ）と左右（中身1120px・内側34px） */
+@media(min-width:761px){
+.fv .in{max-width:1188px!important;padding-left:34px!important;padding-right:34px!important;box-sizing:border-box;grid-template-columns:minmax(0,1fr) 340px!important;justify-content:stretch!important;align-items:start!important}
+.fv .in>.fvr{align-self:start!important}
+}
+@media(min-width:761px){.fv{padding-top:72px!important}}
