@@ -716,8 +716,6 @@ mark.tbc{background:#FFE14D;color:#16181D;padding:0 3px;border-radius:3px}
 
 /* 12/16 FV左の共通型 */
 .hook{display:inline-flex;align-items:baseline;flex-wrap:wrap;gap:10px;margin:22px 0 0;padding:12px 24px;background:#fff;border-radius:999px;box-shadow:0 6px 20px rgba(30,40,80,.08);font-weight:700;font-size:16px;color:#3B4252}.hook b{font-size:34px;font-weight:900;line-height:1.1;letter-spacing:.01em}.hook small{font-size:12px;color:#7A8291;font-weight:500}@media(max-width:640px){.hook{padding:10px 16px;font-size:13px;gap:6px}.hook b{font-size:24px}}
-/* 12/16 英字の見出しラベルは使わない（植田さん） */
-.hd .en{display:none}
 /* 12/16 札の大きさを社長AI LPに合わせる */
 .svl{font-size:22px!important;gap:10px 16px!important;margin-bottom:14px!important;flex-wrap:wrap!important;white-space:normal!important}.svl span{font-size:24px!important;padding:6px 18px!important;border-radius:6px!important;letter-spacing:.05em!important;white-space:nowrap}
 @media(max-width:640px){.svl{font-size:15px!important;gap:8px 10px!important}.svl span{font-size:17px!important;padding:5px 12px!important}}
