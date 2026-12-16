@@ -1214,3 +1214,7 @@ ol.flow li>p{grid-column:1/-1;margin:0!important;font-size:15px!important;line-h
 @media(max-width:640px){.fvflow .fi{width:60px}.fvflow .ic{width:46px;height:46px}.fvflow svg{width:26px;height:26px}.fvflow .fi p{font-size:10.5px}.fvflow br.fb{display:inline}.fvflow .dl{margin-top:23px;border-top-width:2px}}
 @media(min-width:641px){.fvflow{max-width:360px;margin-top:18px}.fvflow .fi{width:64px}.fvflow .ic{width:52px;height:52px}.fvflow svg{width:30px;height:30px}.fvflow .fi p{font-size:12px}.fvflow br.fb{display:inline}.fvflow .dl{margin-top:26px;min-width:4px}}
 @media(max-width:760px){.fv .in{gap:28px!important}.fv .fvr .phone{max-width:300px}.fv .btns{margin-bottom:0!important}}
+/* 12/16 流れの図：薄いピンクの丸＋赤アイコン、最後だけ赤塗り（シリーズ共通） */
+.fvflow .ic{background:#FDEBEF!important;border:1.5px solid #F6C9D2;box-shadow:none!important}
+.fvflow .ic:not(.os) svg{stroke:#D7263D}
+.fvflow .ic.os{background:#D7263D!important;border-color:#D7263D;box-shadow:0 4px 10px rgba(215,38,61,.25)!important}
