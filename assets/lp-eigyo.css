@@ -684,3 +684,12 @@ mark.tbc{background:#FFE14D;color:#16181D;padding:0 3px;border-radius:3px}
 .fv .tl2 a{color:#5A3FD6}
 .dz{box-shadow:0 18px 50px rgba(90,63,214,.18)}
 .fv .btns{display:flex;flex-wrap:wrap;gap:12px}.btn-sod{background:#fff;color:#3B2A99;border:2px solid #5A3FD6}.btn-sod:hover{background:#F3F0FC}
+.fvwin .fvflow{margin:20px auto 0;justify-content:center}
+.fvwin .fvflow .fi p{color:#241653}
+/* 12/16 シリーズ共通のFV文字 */
+.fv h1{font-size:44px;line-height:1.35}.fv .lead{font-size:17px}
+@media (max-width:640px){.fv h1{font-size:30px}}
+.fv .btns{margin-top:28px}
+.fvwin .fvflow .dl{min-width:18px;margin-top:34px}
+.fvwin .fvflow{max-width:none;width:100%}
+.fvwin .sample{text-align:center}
