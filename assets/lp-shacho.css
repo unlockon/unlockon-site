@@ -1292,3 +1292,16 @@ html body *{font-feature-settings:normal!important}
 .hdr .in{min-height:72px}
 .hdr nav a{font-size:14px!important;font-weight:500!important;color:#1E2A3B!important}
 .hdr nav a.btn{color:#fff!important;font-weight:700!important;border-radius:999px!important;padding:10px 22px!important}
+/* 12/16 4画面の幅をそろえる */
+@media (min-width:961px){.week.w4{grid-template-columns:repeat(4,minmax(0,1fr))!important}}
+.week.w4>li{min-width:0}.week.w4 .mini{width:100%;box-sizing:border-box;overflow:hidden}
+@media (min-width:961px){.week.w4 .mini .ai{max-width:100%}.week.w4 .mini .ai li{gap:6px}.week.w4 .mini em{font-size:10.5px!important;padding:2px 7px!important}.week.w4 .mini .conn li b{font-size:13px}.week.w4 .mini .ai ul li b{font-size:13px}}
+@media (min-width:961px){.cases .cs .co,.cases .cs .co small,.cases .cs .sit{white-space:nowrap}.cases .cs{display:flex;flex-direction:column}.cases .cs .res{margin-bottom:28px}}
+/* 今日のタイル：アプリと同じ色（返事＝赤・予定＝緑・言ったこと＝紺） */
+.phone .tiles span{color:#fff!important;border-radius:14px!important;line-height:1.3}
+.phone .tiles span b{color:#fff!important}
+.phone .tiles span:nth-child(1){background:#D7263D!important}
+.phone .tiles span:nth-child(2){background:#0f8a5f!important}
+.phone .tiles span:nth-child(3){background:#24324f!important}
+.phone .ai .hd i,.phone .ai .nx,.phone .chips i,.phone .ai .hd{white-space:nowrap}
+.phone .ai .nx{font-size:11.5px!important}
