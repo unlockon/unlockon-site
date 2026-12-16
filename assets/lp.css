@@ -481,5 +481,6 @@
 /* 12/16 PCも札の説明を下に（植田さん「長い」） */
 @media(min-width:761px){.svl{flex-direction:column!important;align-items:flex-start!important;gap:10px!important;white-space:nowrap}}
 /* 12/16 左右の余白を社長AI LPに合わせる（1120px・内側34px） */
-@media(min-width:1081px){.fv .g2{max-width:1120px!important;padding-left:34px!important;padding-right:34px!important;box-sizing:border-box!important;margin-left:auto!important;margin-right:auto!important;grid-template-columns:minmax(0,1fr) 560px!important;gap:48px!important}.hdr .in{max-width:1120px!important;padding-left:24px!important;padding-right:24px!important;box-sizing:border-box!important;margin-left:auto!important;margin-right:auto!important}}
+@media(min-width:1081px){.fv .g2{max-width:1120px!important;padding-left:34px!important;padding-right:34px!important;box-sizing:border-box!important;margin-left:auto!important;margin-right:auto!important;grid-template-columns:minmax(0,1fr) 560px!important;gap:24px!important}.hdr .in{max-width:1120px!important;padding-left:24px!important;padding-right:24px!important;box-sizing:border-box!important;margin-left:auto!important;margin-right:auto!important}}
 @media(min-width:1081px){.fv .g2{align-items:start!important}}
+@media(min-width:1081px){.fv .fvcta{flex-wrap:nowrap!important;gap:10px!important}.fv .fvcta a{white-space:nowrap;padding-left:20px!important;padding-right:20px!important}}
