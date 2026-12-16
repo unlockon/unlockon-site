@@ -1096,3 +1096,13 @@ ol.flow li>span{font-size:22px!important;margin:0!important;line-height:1}
 ol.flow li>b{font-size:17px!important;margin:0!important}
 ol.flow li>p{grid-column:1/-1;margin:0!important;font-size:15px!important;line-height:1.6}
 @media(min-width:900px){ol.flow{grid-template-columns:repeat(4,minmax(0,1fr))!important}}
+/* その先に：社長・社員・会社で色を分ける */
+.chg .cg:nth-child(1){--k:#D7263D;--kt:#FBECEE}
+.chg .cg:nth-child(2){--k:#2F6BD8;--kt:#EAF1FC}
+.chg .cg:nth-child(3){--k:#0f8a5f;--kt:#E7F4EE}
+.chg .cg .ci{background:var(--kt)!important}
+.chg .cg .ci svg{stroke:var(--k)!important}
+.chg .cg .who{background:var(--kt)!important;color:var(--k)!important}
+.chg .cg li:before,.chg .cg li::marker{color:var(--k)!important;border-color:var(--k)!important}
+.chg .cg{border-top-color:var(--k)!important;box-shadow:0 10px 30px rgba(18,24,38,.06)!important}
+.chg .cg li:before{background-color:var(--k)!important}
