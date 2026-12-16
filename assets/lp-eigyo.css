@@ -812,3 +812,4 @@ h1,h2,h3,.pmsg{text-wrap:balance}
 @media(max-width:760px){.cmp tbody th{padding:10px 4px!important}}
 .r3 span{font-weight:700!important;color:#23262e!important}
 .fv .lead{font-weight:700!important;color:#2E2650!important}
+.fv h1 em{color:#16181D!important;-webkit-text-fill-color:#16181D!important;background:linear-gradient(transparent 58%,#FFD24A 58%)!important;padding:0 2px}
