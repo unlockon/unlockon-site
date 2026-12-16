@@ -472,6 +472,15 @@ header nav a{color:#2b4a4e} header nav a:hover{color:#0E9C99}
 @media (min-width:1081px){header.top .in{max-width:1260px}.hero .in{max-width:1260px;gap:32px}.hero .svl{flex-wrap:nowrap!important;white-space:nowrap}}
 /* 12/16 スマホの札は社長AIと同じ2段 */
 @media(max-width:760px){.svl{flex-direction:column!important;align-items:flex-start!important;gap:8px!important;font-size:17px!important;white-space:nowrap}.svl span{font-size:17px!important;padding:5px 12px!important}}
+/* 12/16 流れ図を他LPと同じ丸の形に */
+.sflow{display:flex;align-items:flex-start;max-width:560px;margin:22px auto 0}
+.sflow .fi{flex:none;width:88px;text-align:center}
+.sflow .ic{width:68px;height:68px;margin:0 auto;border-radius:50%;background:#6CC0BE;display:flex;align-items:center;justify-content:center}
+.sflow .ic.on{background:#0E8C8C}
+.sflow .ic svg{width:40px;height:40px}
+.sflow .fi p{margin:8px 0 0;font-size:13px;font-weight:700;color:#0F3B3A;white-space:nowrap}
+.sflow .dl{flex:1;min-width:6px;margin-top:34px;border-top:2.5px dashed rgba(14,140,138,.45)}
+@media(max-width:760px){.sflow .fi{width:58px}.sflow .ic{width:46px;height:46px}.sflow .ic svg{width:28px;height:28px}.sflow .fi p{font-size:10px}.sflow .dl{margin-top:23px}}
 </style>
 <script src="../assets/analytics.js?v=20261205a" defer></script>
 <script type="application/ld+json">
@@ -608,8 +617,8 @@ header nav a{color:#2b4a4e} header nav a:hover{color:#0E9C99}
       <p class="for2">個人向け・高単価商材の会社さまへ</p>
       <h1><span class="nw">欲しい顧客を、</span><br><span class="nw"><em>適正なCPAで</em>獲得する。</span></h1>
       
-      <p class="sub"><span class="nw"><b>診断</b>で集めて、<b>LINE</b>で面談へ。</span><span class="nw">成約まで追って改善します。</span></p>
-      <p class="hook">広告から成約まで<b style="color:#0E8C8A">1社で運用</b></p>
+      <p class="sub"><span class="nw"><b>診断</b>で集めて、<b>LINE</b>で面談へ。</span><span class="nw">企画・制作・広告運用まで担います。</span></p>
+      <!-- hook 12/16 植田さん「FVで言うことでもない」→削除 -->
       
                   <div class="cta-row">
         <a class="btn o" href="https://docs.google.com/forms/d/e/1FAIpQLScr0qs4FmNU3PDeHApabsbFEbv1v2HXzuLQebowi0GBQObMBw/viewform" target="_blank" rel="noopener">無料のUNLOCK集客診断を受ける<span class="ar"></span></a>
@@ -650,54 +659,7 @@ header nav a{color:#2b4a4e} header nav a:hover{color:#0E9C99}
         </div>
       </div>
       <p class="cdz-cap">※画面は見本です。数字はすべて架空のサンプルです。</p>
-<svg class="fv-illu fv-illu-b" viewBox="0 0 560 150" role="img" aria-label="広告から診断・LINE・予約・面談までつながるイメージ">
-  <defs><linearGradient id="fvg2" x1="0" x2="1"><stop offset="0" stop-color="#0E9C99"/><stop offset="1" stop-color="#22B8CF"/></linearGradient></defs>
-  <path d="M52 70 C 80 30, 110 30, 132 60 C 170 110, 220 20, 270 62 S 360 112, 390 66 S 470 18, 502 70" fill="none" stroke="#9CCFCB" stroke-width="2.5" stroke-dasharray="6 7" stroke-linecap="round"/>
-  <!-- ad / megaphone -->
-  <g transform="translate(16,34)">
-    <circle cx="34" cy="34" r="34" fill="#0B2E33"/>
-    <path d="M18 29 h8 l18 -11 v32 l-18 -11 h-8 a3 3 0 0 1 -3 -3 v-4 a3 3 0 0 1 3 -3z" fill="#fff"/>
-    <path d="M24 40 l3 11 h6 l-3 -11z" fill="#fff"/>
-    <path d="M50 26 q6 8 0 16" stroke="#E0701F" stroke-width="3" fill="none" stroke-linecap="round"/>
-    <path d="M55 21 q11 13 0 26" stroke="#E0701F" stroke-width="3" fill="none" stroke-linecap="round"/>
-  </g>
-  <!-- phone / diagnosis -->
-  <g transform="translate(130,14)">
-    <rect x="0" y="0" width="64" height="104" rx="12" fill="#0B2E33"/>
-    <rect x="5" y="9" width="54" height="86" rx="6" fill="#fff"/>
-    <rect x="22" y="3.5" width="20" height="3" rx="1.5" fill="#2A5157"/>
-    <rect x="11" y="16" width="30" height="5" rx="2.5" fill="#0E8C8A"/>
-    <g fill="none" stroke="#0E8C8A" stroke-width="2"><rect x="11" y="29" width="8" height="8" rx="2"/><rect x="11" y="43" width="8" height="8" rx="2"/><rect x="11" y="57" width="8" height="8" rx="2"/></g>
-    <path d="M12.5 33 l2.2 2.2 l4-4.6" stroke="#E0701F" stroke-width="2.2" fill="none" stroke-linecap="round"/>
-    <path d="M12.5 47 l2.2 2.2 l4-4.6" stroke="#E0701F" stroke-width="2.2" fill="none" stroke-linecap="round"/>
-    <g fill="#DCE6E6"><rect x="23" y="30" width="28" height="5" rx="2.5"/><rect x="23" y="44" width="24" height="5" rx="2.5"/><rect x="23" y="58" width="26" height="5" rx="2.5"/></g>
-    <rect x="11" y="74" width="42" height="12" rx="6" fill="#E0701F"/>
-  </g>
-  <!-- chat -->
-  <g transform="translate(250,30)">
-    <circle cx="30" cy="30" r="30" fill="url(#fvg2)"/>
-    <path d="M16 21 h28 a5 5 0 0 1 5 5 v10 a5 5 0 0 1 -5 5 h-14 l-8 7 v-7 h-6 a5 5 0 0 1 -5 -5 v-10 a5 5 0 0 1 5 -5z" fill="#fff"/>
-    <circle cx="23" cy="31" r="2.4" fill="#0E8C8A"/><circle cx="30" cy="31" r="2.4" fill="#0E8C8A"/><circle cx="37" cy="31" r="2.4" fill="#0E8C8A"/>
-  </g>
-  <!-- calendar -->
-  <g transform="translate(362,40)">
-    <rect x="0" y="6" width="56" height="50" rx="9" fill="#fff" stroke="#0E8C8A" stroke-width="2.5"/>
-    <path d="M0 15 a9 9 0 0 1 9 -9 h38 a9 9 0 0 1 9 9 v7 h-56z" fill="#0E8C8A"/>
-    <rect x="13" y="0" width="5" height="12" rx="2.5" fill="#0B2E33"/><rect x="38" y="0" width="5" height="12" rx="2.5" fill="#0B2E33"/>
-    <g fill="#DCE6E6"><rect x="9" y="29" width="8" height="7" rx="2"/><rect x="24" y="29" width="8" height="7" rx="2"/><rect x="9" y="41" width="8" height="7" rx="2"/><rect x="24" y="41" width="8" height="7" rx="2"/></g>
-    <circle cx="42" cy="40" r="9" fill="#E0701F"/><path d="M37.5 40 l3 3 l5.5 -6" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-  </g>
-  <!-- meeting -->
-  <g transform="translate(470,22)">
-    <circle cx="44" cy="44" r="44" fill="#E3F4F3"/>
-    <circle cx="30" cy="34" r="10" fill="#0B2E33"/><path d="M14 72 a16 16 0 0 1 32 0z" fill="#0B2E33"/>
-    <circle cx="58" cy="34" r="10" fill="#0E8C8A"/><path d="M42 72 a16 16 0 0 1 32 0z" fill="#0E8C8A"/>
-    <circle cx="44" cy="12" r="8" fill="#E0701F"/><path d="M44 7.5 l1.4 2.9 3.2.4 -2.3 2.2 .6 3.1 -2.9-1.5 -2.9 1.5 .6-3.1 -2.3-2.2 3.2-.4z" fill="#fff"/>
-  </g>
-  <g font-family="Noto Sans JP, sans-serif" font-size="16" font-weight="700" fill="#0B2E33" text-anchor="middle">
-    <text x="50" y="124">広告</text><text x="162" y="142">診断</text><text x="280" y="112">LINE</text><text x="390" y="118">予約</text><text x="514" y="128">面談・成約</text>
-  </g>
-</svg>
+<div class="sflow" aria-label="広告から診断・LINE・予約・面談までつながる流れ"><div class="fi"><div class="ic"><svg viewBox="0 0 64 64"><path d="M14 26h8l18-10v32L22 38h-8z" fill="#fff"/><rect x="20" y="38" width="7" height="12" rx="2" fill="#fff"/><path d="M46 24c3 2 4 5 4 8s-1 6-4 8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></svg></div><p>広告</p></div><span class="dl"></span><div class="fi"><div class="ic"><svg viewBox="0 0 64 64"><rect x="16" y="10" width="32" height="44" rx="5" fill="#fff"/><rect x="22" y="20" width="6" height="6" rx="1.5" fill="#0E8C8C"/><rect x="31" y="22" width="12" height="3" rx="1.5" fill="#9FD3D1"/><rect x="22" y="31" width="6" height="6" rx="1.5" fill="#0E8C8C"/><rect x="31" y="33" width="12" height="3" rx="1.5" fill="#9FD3D1"/><rect x="22" y="42" width="6" height="6" rx="1.5" fill="#0E8C8C"/><rect x="31" y="44" width="12" height="3" rx="1.5" fill="#9FD3D1"/></svg></div><p>診断</p></div><span class="dl"></span><div class="fi"><div class="ic"><svg viewBox="0 0 64 64"><path d="M12 28c0-9 9-15 20-15s20 6 20 15-9 15-20 15c-2 0-4 0-6-1l-9 5 2-8c-4-3-7-7-7-11z" fill="#fff"/><circle cx="24" cy="28" r="2.6" fill="#0E8C8C"/><circle cx="32" cy="28" r="2.6" fill="#0E8C8C"/><circle cx="40" cy="28" r="2.6" fill="#0E8C8C"/></svg></div><p>LINE</p></div><span class="dl"></span><div class="fi"><div class="ic"><svg viewBox="0 0 64 64"><rect x="12" y="14" width="40" height="38" rx="5" fill="#fff"/><rect x="12" y="14" width="40" height="10" rx="5" fill="#CDEBEA"/><rect x="20" y="9" width="4" height="10" rx="2" fill="#fff"/><rect x="40" y="9" width="4" height="10" rx="2" fill="#fff"/><path d="M23 38l6 6 12-12" stroke="#0E8C8C" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div><p>予約</p></div><span class="dl"></span><div class="fi"><div class="ic on"><svg viewBox="0 0 64 64"><circle cx="22" cy="24" r="7" fill="#fff"/><circle cx="42" cy="24" r="7" fill="#fff"/><path d="M8 50c1-9 7-14 14-14s13 5 14 14z" fill="#fff"/><path d="M28 50c1-9 7-14 14-14s13 5 14 14z" fill="#fff"/></svg></div><p>面談</p></div></div>
     </div>
   </div>
 </div>
