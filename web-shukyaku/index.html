@@ -521,6 +521,33 @@ h2 .nw,h3 .nw{white-space:nowrap}
 .hero .sub{font-weight:700!important;color:#0B2E33!important}
 .pgrp .new .probs b{color:#0E8C8A!important}.pgrp .run .probs b{color:#0B5D6B!important}.probs b{font-size:17.5px!important}
 .inds b{color:#0E8C8A!important}.inds div.p b{color:#0B5D6B!important}
+/* 費用対効果：3つの試算を横並びのカードに（12/16） */
+.roi3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+.rc{background:#fff;border:1px solid #D7E8E6;border-radius:16px;padding:20px 20px 18px;display:flex;flex-direction:column}
+.rh .rt{display:inline-block;font-size:12px;font-weight:700;color:#0E8C8A;background:#E3F4F3;border-radius:999px;padding:2px 10px}
+.rh b{display:block;margin-top:8px;font-size:17px;font-weight:900;color:#0B2E33;line-height:1.45;min-height:2.9em}
+.rf{list-style:none;margin:12px 0 0;padding:0}
+.rf li{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:7px 0;border-bottom:1px dashed #D7E8E6;font-size:13.5px;color:#3F5559}
+.rf li em{font-style:normal;font-weight:900;color:#0B2E33;font-size:15px;white-space:nowrap}
+.rf li.mid span,.rf li.mid em{color:#0E8C8A;font-weight:900}
+.rab{width:100%;border-collapse:collapse;margin-top:12px;font-size:13.5px}
+.rab th{font-size:12px;color:#5B6B6E;font-weight:700;padding:4px 6px;text-align:right}
+.rab td{padding:7px 6px;border-bottom:1px dashed #D7E8E6;text-align:right;color:#3F5559}
+.rab td:first-child{text-align:left}
+.rab .w{color:#0E8C8A;font-weight:900;background:#F1F9F8}
+.rab td.g{color:#3F5559}
+.rk{margin-top:auto;padding-top:14px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.rk{border-top:0}
+.rk span{font-size:13px;font-weight:700;color:#0B2E33}
+.rk strong{font-size:28px;font-weight:900;color:#0E8C8A;line-height:1.1;white-space:nowrap;font-family:Montserrat,"Noto Sans JP",sans-serif}
+.rk strong small{font-size:14px;margin-left:2px}
+.rk strong s{font-size:14px;color:#9AA7AA;margin-right:6px;font-weight:700}
+.rc .rk{background:#E3F4F3;border-radius:10px;padding:10px 12px;margin-top:14px}
+.rc .rf+.rk,.rc .rab+.rk{margin-top:auto}
+.rc .rab,.rc .rf{margin-bottom:14px}
+.rm{margin:10px 0 0;font-size:13.5px;font-weight:700;color:#0B2E33;line-height:1.6}
+@media(max-width:960px){.roi3{grid-template-columns:1fr}.rh b{min-height:0}}
+.rh b{min-height:0!important}.roi3 .rc{gap:0}
 </style>
 <script src="../assets/analytics.js?v=20261205a" defer></script>
 <script type="application/ld+json">
@@ -798,58 +825,45 @@ h2 .nw,h3 .nw{white-space:nowrap}
     <h2 class="ttl"><span class="nw">成果は「リードの安さ」</span><span class="nw">ではなく、</span><br><span class="nw"><em>成約1件あたりの広告費</em></span><span class="nw">で見ます</span></h2>
     <p class="lead">リード1件の単価（リードCPA）は途中の数字です。高単価の商材では、成約率まで掛け合わせた「成約CPA」、継続収益がある商材では「LTV（顧客生涯価値）」と比べて判断します。最初の企画で、商材ごとにどの数字を目標にするかを決めます。</p>
 
-    <div class="roi-types">
-      <div><div class="lb">途中の指標</div><b>リードCPA</b><span class="f">広告費 ÷ リード数</span><p>入口や広告ごとの比較に使います。ただし、安くても見込み度の低い人ばかりでは意味がないため、<b>狙った顧客の割合</b>とセットで見ます。</p></div>
-      <div class="m"><div class="lb">売り切り型の商材（不動産・住宅・自由診療など）</div><b>成約CPA</b><span class="f">広告費 ÷ 成約数</span><p>＝リードCPA ÷ リードからの成約率。粗利の何%までを広告費にかけられるかから、<b>許容できる成約CPA</b>を逆算して目標にします。</p></div>
-      <div class="m"><div class="lb">継続収益型の商材（保険・資産運用・会員制など）</div><b>LTV ÷ 獲得コスト</b><span class="f">LTV ÷ 成約CPA</span><p>初年度の売上だけで見ると割高に見える獲得でも、継続手数料や預かり資産を含めると採算が合う場合があります。</p></div>
-    </div>
-
-    <!-- 試算例1 -->
-    <div class="ex">
-      <div class="ex-h"><h3>試算例①　許容できる成約CPAから、目標を逆算する</h3><span class="tag s">試算例（架空の数字）</span></div>
-      <div class="ex-b">
-        <div class="calc">
-          <div><div class="k">成約1件の粗利</div><div class="v">300<small>万円</small></div><div class="d">商材の前提</div></div>
-          <div><div class="k">広告費にかけられる割合</div><div class="v">30<small>%</small></div><div class="d">粗利のうち</div></div>
-          <div class="hl"><div class="k">許容できる成約CPA</div><div class="v">90<small>万円</small></div><div class="d">300万 × 30%</div></div>
-          <div class="hl"><div class="k">目標のリードCPA</div><div class="v">9,000<small>円</small></div><div class="d">90万 × 成約率1%</div></div>
-        </div>
-        <div class="ex-msg">リードから面談が10%、面談から成約が10%（リードからの成約率1%）の場合、<b>リードCPAが9,000円以内なら採算に合う</b>計算です。成約率が上がれば、許容できるリードCPAも上がります。</div>
+    <div class="roi3">
+      <div class="rc">
+        <div class="rh"><span class="rt">売り切り型（不動産・住宅など）</span><b>許容できる成約CPAから逆算</b></div>
+        <ol class="rf">
+          <li><span>成約1件の粗利</span><em>300万円</em></li>
+          <li><span>× 広告費にかけられる割合</span><em>30%</em></li>
+          <li class="mid"><span>＝ 許容できる成約CPA</span><em>90万円</em></li>
+          <li><span>× リードからの成約率</span><em>1%</em></li>
+        </ol>
+        <div class="rk"><span>目標のリードCPA</span><strong>9,000<small>円以内</small></strong></div>
+        <p class="rm">成約率が上がれば、上限も上がります。</p>
       </div>
-    </div>
-
-    <!-- 試算例2 -->
-    <div class="ex">
-      <div class="ex-h"><h3><span class="nw">試算例②　リードCPAが安い入口が、</span><span class="nw">成約CPAでも安いとは限らない</span></h3><span class="tag s">試算例（架空の数字）</span></div>
-      <div class="ex-b">
-        <table class="cmp">
-          <thead><tr><th>同じ広告費 月200万円</th><th>入口A</th><th>入口B</th></tr></thead>
+      <div class="rc">
+        <div class="rh"><span class="rt">同じ広告費 月200万円</span><b>安いリードが、安い成約とは限らない</b></div>
+        <table class="rab">
+          <thead><tr><th></th><th>入口A</th><th class="w">入口B</th></tr></thead>
           <tbody>
-            <tr><td>リード数</td><td>400件</td><td>100件</td></tr>
-            <tr><td>リードCPA</td><td class="win">5,000円</td><td>20,000円</td></tr>
-            <tr><td>狙った顧客の割合</td><td>15%</td><td class="win">50%</td></tr>
-            <tr><td>面談数（面談率）</td><td>8件（2%）</td><td class="win">15件（15%）</td></tr>
-            <tr><td>成約数（面談からの成約率）</td><td>1件（12.5%）</td><td class="win">2件（13%）</td></tr>
-            <tr class="key"><td>成約CPA</td><td>200万円</td><td class="win">100万円</td></tr>
+            <tr><td>リードCPA</td><td class="g">5,000円</td><td class="w">20,000円</td></tr>
+            <tr><td>狙った顧客</td><td>15%</td><td class="w">50%</td></tr>
+            <tr><td>面談</td><td>8件</td><td class="w">15件</td></tr>
+            <tr><td>成約</td><td>1件</td><td class="w">2件</td></tr>
           </tbody>
         </table>
-        <div class="ex-msg">リードCPAだけを見るとAが有利ですが、<b>成約CPAで比べると評価が逆転</b>します。当社は入口・媒体ごとに、狙った顧客の割合・面談率・成約率まで並べて予算配分を決めます。</div>
+        <div class="rk"><span>成約CPA</span><strong><s>200万円</s>→100万円</strong></div>
+        <p class="rm">成約CPAで比べると、評価が逆転します。</p>
+      </div>
+      <div class="rc">
+        <div class="rh"><span class="rt">継続収益型（保険・資産運用など）</span><b>獲得コストは、LTVと比べる</b></div>
+        <ol class="rf">
+          <li><span>獲得コスト（成約CPA）</span><em>30万円</em></li>
+          <li><span>初年度の収入</span><em>20万円</em></li>
+          <li><span>2年目以降（年10万円×5年）</span><em>50万円</em></li>
+          <li class="mid"><span>＝ LTV</span><em>70万円</em></li>
+        </ol>
+        <div class="rk"><span>LTV ÷ 獲得コスト</span><strong>約2.3<small>倍</small></strong></div>
+        <p class="rm">初年度は赤字でも、LTVなら採算が合います。</p>
       </div>
     </div>
-
-    <!-- 試算例3 -->
-    <div class="ex">
-      <div class="ex-h"><h3>試算例③　継続収益型の商材は、LTVと比べる</h3><span class="tag s">試算例（架空の数字）</span></div>
-      <div class="ex-b ex-grid">
-        <div class="ltv">
-          <div><span>成約CPA（獲得コスト）</span><b>30万円</b></div>
-          <div><span>初年度の手数料収入</span><b>20万円</b></div>
-          <div><span>2年目以降の継続収入（年10万円×5年）</span><b>50万円</b></div>
-          <div class="t"><span>LTV ÷ 獲得コスト</span><b>約2.3倍</b></div>
-        </div>
-        <div class="ex-msg" style="margin-top:0">初年度だけで見ると<b>獲得コスト30万円に対して収入20万円</b>で赤字に見えます。継続収入を含めたLTVは70万円で、獲得コストの約2.3倍です。<br><br>どの期間のLTVで判断するか、資金繰り上いつ回収したいかを最初に決め、<b>許容できる獲得コストの上限</b>を設定します。</div>
-      </div>
-    </div>
+    <p class="note" style="margin-top:14px">当社は入口・媒体ごとに、狙った顧客の割合・面談率・成約率まで並べて予算配分を決め、継続収益型はいつ回収したいかから獲得コストの上限を決めます。</p>
     <p class="note" style="margin-top:16px">※上記はすべて考え方を説明するための架空の試算例です。成果を約束するものではありません。実際の目標値は、御社の粗利・成約率・継続率をお伺いして設定します。</p>
   </div>
 </section>
