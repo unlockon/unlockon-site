@@ -1280,3 +1280,5 @@ h3 em.rd{color:inherit;font-style:normal}
 .week.w4 .mini .mtab span{font-size:11px;font-weight:700;color:#8a93a6;padding:4px 10px;border-radius:8px}
 .week.w4 .mini .mtab span.on{color:#0f8a5f;background:#e7f4ee}}
 @media(max-width:760px){.week.w4 .mini .mtab{display:none}}
+/* 12/16 数字の帯を他LPと同じ字体・大きさに（Noto Sans JP 34px/900、サービス色） */
+.fvcut b{font-family:"Noto Sans JP",sans-serif!important;font-size:34px!important;font-weight:900!important;color:#D7263D!important;letter-spacing:0!important}
