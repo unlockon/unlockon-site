@@ -1239,3 +1239,8 @@ h3 em.rd{color:inherit;font-style:normal}
 #app h3{color:#D7263D!important}
 /* 12/16 「知らせる」グループを紺からオレンジ系に（植田さん） */
 .g.c3{--gc:#E07A2E!important;--gt:#FDF0E5!important}
+/* 12/16 機能一覧のON/OFFスイッチを外す（植田さん） */
+.g .tg{display:none!important}
+#funcs .g li{grid-template-columns:auto minmax(0,1fr)!important}
+#funcs .g li .i{grid-column:1!important;grid-row:1/3!important}
+#funcs .g li b,#funcs .g li small{grid-column:2!important}
