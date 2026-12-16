@@ -1218,3 +1218,6 @@ ol.flow li>p{grid-column:1/-1;margin:0!important;font-size:15px!important;line-h
 .fvflow .ic{background:#FDEBEF!important;border:1.5px solid #F6C9D2;box-shadow:none!important}
 .fvflow .ic:not(.os) svg{stroke:#D7263D}
 .fvflow .ic.os{background:#D7263D!important;border-color:#D7263D;box-shadow:0 4px 10px rgba(215,38,61,.25)!important}
+/* 12/16 FVの札：PCも札が上・説明が下の2段（シリーズ共通） */
+.fv .label{flex-direction:column!important;align-items:flex-start!important;gap:10px!important;font-size:22px;font-weight:700}
+@media(max-width:760px){.fv .label{font-size:17px!important}}
