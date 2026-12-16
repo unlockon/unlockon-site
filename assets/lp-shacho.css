@@ -1185,3 +1185,7 @@ ol.flow li>p{grid-column:1/-1;margin:0!important;font-size:15px!important;line-h
 /* 12/16 FV背景：社長AIは赤〜ピンク混じりのグラデーション（シリーズ色分け） */
 .fv{background:linear-gradient(135deg,#FFFFFF 0%,#FFEEF2 40%,#F7C3CE 100%)!important}
 .fv .fvcut{background:rgba(255,255,255,.8)!important}
+/* 12/16 シリーズ共通の型：ヘッダー白・FV見出し44px/行間1.35（SP 30px） */
+.hdr{background:rgba(255,255,255,.96)!important}
+.fv h1{font-size:44px!important;line-height:1.35!important}
+@media(max-width:640px){.fv h1{font-size:30px!important}}
