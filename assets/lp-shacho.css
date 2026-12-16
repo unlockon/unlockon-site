@@ -1189,3 +1189,6 @@ ol.flow li>p{grid-column:1/-1;margin:0!important;font-size:15px!important;line-h
 .hdr{background:rgba(255,255,255,.96)!important}
 .fv h1{font-size:44px!important;line-height:1.35!important}
 @media(max-width:640px){.fv h1{font-size:30px!important}}
+/* 12/16 FVのスマホ画面は見出しの横・縦中央に（ファーストビューで下メニューまで見える） */
+.fv .in>.phone{align-self:center!important;margin-top:0!important}
+@media (max-width:760px){.fv .in>.phone{align-self:auto!important}}
