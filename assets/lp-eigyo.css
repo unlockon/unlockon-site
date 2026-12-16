@@ -796,3 +796,8 @@ h1,h2,h3,.pmsg{text-wrap:balance}
 .r3 div:nth-child(2){border-top-color:#3A7BD5!important}.r3 div:nth-child(2) small{background:#3A7BD5}
 .r3 div:nth-child(3){border-top-color:#E8A317!important}.r3 div:nth-child(3) small{background:#E8A317;color:#16181D!important}
 @media(max-width:760px){.r3 b{font-size:19px!important}}
+/* 比較表：AUTONを左（項目の隣）に、項目列は黄色→グレー（12/16） */
+.cmp thead th:first-child{background:#f1f1f4!important}
+.cmp tbody th{background:#fff!important}
+.cmp tbody th,.cmp thead th:first-child{border-right:1px solid var(--line)!important}
+.cmp tbody tr:last-child td.u{border-bottom:none}
