@@ -688,6 +688,22 @@ section:has(.pgrp),#target,#report,section:has(.prof),#faq{background:#E4F3F2!im
 .inds div.p{background:#fff!important;border:2px solid #0E8C8A!important}
 .inds div{text-align:center;display:flex;flex-direction:column;justify-content:center}
 .pgrp h3 span,.pgrp .run h3 span{background:#FDEEE3!important;color:#E0701F!important;border:2px solid #E0701F;border-radius:6px!important}
+/* 対象：条件5つを横並び、業種を下に全幅（12/16） */
+.tgrid{grid-template-columns:1fr!important;gap:36px!important}
+.conds{grid-template-columns:repeat(5,1fr)!important;gap:12px!important}
+.conds>div{flex-direction:column;align-items:center!important;text-align:center;gap:8px!important;padding:20px 14px!important;border-radius:14px!important}
+.conds i{width:32px!important;height:32px!important;font-size:15px!important;background:#E0701F!important}
+.conds b{font-size:16px!important;line-height:1.45}
+.conds span{font-size:13.5px!important;color:#3F5559!important;font-weight:700;display:block;margin-top:4px}
+.conds .note{grid-column:1/-1;text-align:center;margin:4px 0 0}
+.inds{grid-template-columns:repeat(6,1fr)!important}
+.inds-h{text-align:center}
+@media(max-width:960px){.conds{grid-template-columns:1fr 1fr!important}.inds{grid-template-columns:repeat(3,1fr)!important}}
+@media(max-width:760px){.conds{grid-template-columns:1fr!important}.conds>div{flex-direction:row;text-align:left;align-items:center!important}.inds{grid-template-columns:1fr 1fr!important}}
+.conds b,.conds span{white-space:nowrap}.conds b{font-size:15.5px!important}
+.inds{grid-template-columns:repeat(4,1fr)!important}.inds b{white-space:nowrap}
+.inds b br{display:none}
+@media(max-width:760px){.conds b br,.conds span br{display:none}.conds b,.conds span{white-space:normal}.inds{grid-template-columns:1fr 1fr!important}.inds b{white-space:normal}.inds b br{display:inline}}
 </style>
 <script src="../assets/analytics.js?v=20261205a" defer></script>
 <script type="application/ld+json">
@@ -930,15 +946,15 @@ section:has(.pgrp),#target,#report,section:has(.prof),#faq{background:#E4F3F2!im
     <h2 class="ttl"><span class="nw">個人向け・高単価で、</span><span class="nw"><em>面談を経て成約する商材</em></span><span class="nw">のための支援です</span></h2>
     <div class="tgrid">
       <div class="conds">
-        <div><i>1</i><div><b>個人のお客さま向けの商材</b><span>法人向けの商材は対象外です。</span></div></div>
-        <div><i>2</i><div><b>客単価が高く、検討期間がある</b><span>目安は客単価 数十万円以上。すぐには買われない商材ほど、入口の設計が効きます。</span></div></div>
-        <div><i>3</i><div><b>面談・カウンセリングを経て成約する</b><span>問い合わせから面談、成約までの数字を一緒に追います。</span></div></div>
-        <div><i>4</i><div><b>年収・年齢などで見込み度が変わる</b><span>「どんな人を集めたいか」を数字で定義できる商材に向いています。</span></div></div>
-        <div><i>5</i><div><b>広告の経験は問いません</b><span>これから始める会社さまは、媒体選び・予算の決め方・LPやLINEの用意から一緒に進めます。</span></div></div>
+        <div><i>1</i><div><b>個人のお客さま<br>向けの商材</b><span>法人向けは対象外</span></div></div>
+        <div><i>2</i><div><b>客単価が高く、<br>検討期間がある</b><span>目安は客単価<br>数十万円以上</span></div></div>
+        <div><i>3</i><div><b>面談・カウンセリング<br>を経て成約する</b><span>面談・成約までの<br>数字を一緒に追う</span></div></div>
+        <div><i>4</i><div><b>年収・年齢などで<br>見込み度が変わる</b><span>集めたい人を<br>数字で定義できる</span></div></div>
+        <div><i>5</i><div><b>広告の経験は<br>問いません</b><span>媒体選び・予算・<br>LP・LINEから一緒に</span></div></div>
         <p class="note">広告費の目安は月100万円以上（始めるときの予算設計からご相談いただけます）。経営者さまと直接お話しできることを前提にしています。</p>
       </div>
       <div>
-        <div class="inds-h">対象業種の例<span class="note">（小さい文字＝診断で見極める主な属性）</span></div>
+        <div class="inds-h">対象業種の例<span class="note">（太枠＝特に相性のよい業種／小さい文字＝診断で見極める主な属性）</span></div>
         <div class="inds">
           <div class="p"><b>投資用不動産</b><span>年収・勤務先規模</span></div>
           <div class="p"><b>資産運用・<br>IFA・FP相談</b><span>年収・金融資産</span></div>
