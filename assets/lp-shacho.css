@@ -1399,3 +1399,11 @@ html,body{overflow-x:clip}
 }
 @media(max-width:760px){.sec h2 .nw{white-space:nowrap}.sec h2{font-size:min(24px,5.6vw)!important}}
 @media(max-width:760px){#diff .ctbl-wrap{margin:0!important;padding:0 0 8px!important}#diff .ctbl tr>*:first-child{box-shadow:2px 0 6px rgba(18,24,38,.08)}}
+.incg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:18px;text-align:left}
+.incg>div{background:#F4F6FA;border-radius:12px;padding:14px 16px}
+.incg b{display:block;font-size:14px;font-weight:900;color:#D7263D;margin:0 0 6px}
+.incg ul.inc{margin:0!important;padding:0!important;border:0!important}
+.incg ul.inc li{font-size:14px}
+@media(max-width:860px){.incg{grid-template-columns:1fr;gap:10px}}
+.pbox .incg ul.inc li{font-size:14px!important;line-height:1.6!important;padding:3px 0 3px 20px!important;font-weight:500}.pbox .incg ul.inc li:before{font-size:13px!important}
+.pbox .inch{margin:18px 0 0;font-size:16px;font-weight:900;color:#14203a;text-align:center}.pbox .incg{margin-top:10px}
