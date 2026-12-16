@@ -504,3 +504,8 @@ html body *{font-feature-settings:normal!important}
 .fv,.fv *,body{--serif:"Noto Sans JP",system-ui,sans-serif}
 :root{--serif:"Noto Sans JP",system-ui,sans-serif!important}
 @media(min-width:761px){main h2,section h2{font-size:36px!important;font-weight:900!important}}
+/* 12/16 FVボタン統一：診断＝サービス色塗り、相談＝白地＋サービス色枠、16px/800 */
+.fv .fvcta a{font-size:16px!important;line-height:1.4!important;font-weight:800!important;padding:16px 22px!important;border:2px solid #2563A8!important;border-radius:999px!important}
+.fv .fvcta .fb1{background:#2563A8!important;color:#fff!important;box-shadow:0 8px 20px rgba(37,99,168,.28)!important}
+.fv .fvcta .fb2{background:#fff!important;color:#2563A8!important;box-shadow:none!important}
+.hdr a.tb{background:#2563A8!important;color:#fff!important;box-shadow:none!important}

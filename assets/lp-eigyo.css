@@ -754,3 +754,10 @@ html body *{font-feature-settings:normal!important}
 .hdr nav a{font-size:14px!important;font-weight:500!important;color:#1E2A3B!important}
 .hdr nav a.tb{color:#16181D!important;font-weight:700!important;border-radius:999px!important;padding:10px 22px!important}
 @media(min-width:761px){main h2,section h2{font-size:36px!important;font-weight:900!important}}
+/* 12/16 FVボタン統一 */
+.fv .btn.btn-y,.fv .btn.btn-sod{font-size:16px!important;line-height:1.4!important;font-weight:800!important;padding:16px 22px!important;border:2px solid #5A3FD6!important;border-radius:999px!important}
+.fv .btn.btn-y{background:#5A3FD6!important;color:#fff!important;box-shadow:0 8px 20px rgba(90,63,214,.28)!important}
+.fv .btn.btn-sod{background:#fff!important;color:#5A3FD6!important}
+.fv .note{font-size:13px!important;color:#5B6472!important}
+.hdr a.tb{background:#5A3FD6!important;color:#fff!important;box-shadow:none!important}
+html body .hdr a.tb,html body .hdr nav a.tb{color:#fff!important}
