@@ -747,3 +747,10 @@ mark.tbc{background:#FFE14D;color:#16181D;padding:0 3px;border-radius:3px}
 .hdr .brand b{background:none!important;padding:0!important;color:#14203a!important;font-size:20px!important;font-weight:900!important;letter-spacing:.02em!important;border-radius:0!important}
 .hdr .brand b i.svc{font-style:normal;color:#5A3FD6}
 .hdr .brand b i.svc{all:unset;color:#5A3FD6}
+/* 12/16 字体の見え方を4本で統一とヘッダーの形 */
+html body{font-feature-settings:normal!important;-webkit-font-smoothing:antialiased!important;-moz-osx-font-smoothing:grayscale!important}
+html body *{font-feature-settings:normal!important}
+.hdr .in{min-height:72px}
+.hdr nav a{font-size:14px!important;font-weight:500!important;color:#1E2A3B!important}
+.hdr nav a.tb{color:#16181D!important;font-weight:700!important;border-radius:999px!important;padding:10px 22px!important}
+@media(min-width:761px){main h2,section h2{font-size:36px!important;font-weight:900!important}}

@@ -494,3 +494,13 @@
 .bb-n b{font-size:96px!important;font-weight:800!important;line-height:1!important}
 .bb-n span{font-size:44px!important;font-weight:900!important;color:#2563A8!important}
 .hdr .hm b i.svc{all:unset;color:#2563A8}
+/* 12/16 字体の見え方を4本で統一とヘッダーの形 */
+html body{font-feature-settings:normal!important;-webkit-font-smoothing:antialiased!important;-moz-osx-font-smoothing:grayscale!important}
+html body *{font-feature-settings:normal!important}
+.hdr .in{min-height:72px}
+.hdr nav a{font-size:14px!important;font-weight:500!important;color:#1E2A3B!important}
+.hdr nav a.tb{color:#fff!important;font-weight:700!important;border-radius:999px!important;padding:10px 22px!important}
+/* 12/16 字体統一：明朝（Noto Serif JP）もゴシックに */
+.fv,.fv *,body{--serif:"Noto Sans JP",system-ui,sans-serif}
+:root{--serif:"Noto Sans JP",system-ui,sans-serif!important}
+@media(min-width:761px){main h2,section h2{font-size:36px!important;font-weight:900!important}}
