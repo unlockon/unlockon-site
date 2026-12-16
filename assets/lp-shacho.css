@@ -1340,3 +1340,4 @@ h2.nw2 span{white-space:nowrap}
 .hdr .brand .byl{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:400;color:#1E3560;margin-left:10px}.hdr .brand .byl img{height:12px!important;width:auto!important;margin:0!important}
 .week.w4>li>.d{order:0!important}.week.w4>li>b{order:1!important;margin-top:0}.week.w4>li>p{order:2!important;min-height:0!important;margin-bottom:14px!important}.week.w4>li>.mini{order:3!important;margin-top:0!important}
 .week .mini .mhd b{font-size:14px!important}.week .mini .mhd .tm{display:inline-flex;align-items:center;gap:6px;font-size:10.5px!important;color:rgba(255,255,255,.7)!important;white-space:nowrap}.week .mini .mhd .gear{display:flex}.week .mini .mhd .gear svg{width:15px;height:15px;fill:none;stroke:#fff;stroke-width:2}
+.cases .cs .top{background:#FDEBEF!important;color:#14203a!important}.cases .cs .top .co{color:#14203a!important}.cases .cs .top .co small{color:#5B6472!important}
