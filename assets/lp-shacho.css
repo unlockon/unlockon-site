@@ -981,3 +981,5 @@ h2{margin-bottom:32px}
 .sr.s-mail{color:#3F4C7A}.sr.s-mail svg{stroke:#3F4C7A}
 .sr.s-tel{color:#0E8C8C}.sr.s-tel svg{stroke:#0E8C8C}
 .sr em{font-weight:700}
+.week .chips{margin-top:6px}.week .chips i{font-size:11px;padding:1px 10px}
+.week .chips i{white-space:nowrap;padding:1px 8px;font-size:10.5px}.week .chips{gap:4px;flex-wrap:nowrap}
