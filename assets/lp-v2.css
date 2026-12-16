@@ -536,3 +536,7 @@ h1,h2,h3,.pmsg{text-wrap:balance}
 @media (max-width:600px){.v1 .g2>div:last-child{flex-direction:column!important}}
 /* 毎月の流れは水色（12/16 植田さん：オレンジと併用） */
 #flow{--orange:#3A9BE0}#flow .st.o .d{box-shadow:0 4px 12px rgba(58,155,224,.3)}
+/* 色の役割（12/16）：紺＝見出し・土台／水色＝AUTONがやること・仕組み／オレンジ＝ここぞの強調 */
+.nay .pa{color:#3A9BE0!important}
+.kflow .dl{border-top-color:rgba(58,155,224,.7)!important}
+#what{--orange:#3A9BE0}
