@@ -1151,3 +1151,4 @@ ol.flow li>p{grid-column:1/-1;margin:0!important;font-size:15px!important;line-h
 @media(max-width:760px){.one-ar{transform:none!important}}
 #what .def{text-align:center!important;margin-left:auto!important;margin-right:auto!important;font-size:19px;line-height:1.9}
 @media(max-width:760px){#what .def{font-size:16px}}
+@media(min-width:761px){.one{grid-template-columns:minmax(0,1fr) 70px minmax(0,1fr)!important}.one-b,.one-a{width:100%;max-width:none!important;box-sizing:border-box}}
