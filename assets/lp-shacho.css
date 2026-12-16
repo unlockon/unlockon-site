@@ -1192,3 +1192,25 @@ ol.flow li>p{grid-column:1/-1;margin:0!important;font-size:15px!important;line-h
 /* 12/16 FVのスマホ画面は見出しの横・縦中央に（ファーストビューで下メニューまで見える） */
 .fv .in>.phone{align-self:center!important;margin-top:0!important}
 @media (max-width:760px){.fv .in>.phone{align-self:auto!important}}
+/* 12/16 FV：スマホ画面の下に流れの図（シリーズ共通の型）・FVを詰める */
+.fv{padding:40px 0 48px!important}
+.fv .in>.fvr{align-self:center;display:flex;flex-direction:column;align-items:center}
+.fv .fvr .phone{margin:0!important;width:100%}
+.fvflow{display:flex;align-items:flex-start;margin:22px auto 0;width:100%;max-width:520px}
+.fvflow .fi{flex:none;width:84px;text-align:center}
+.fvflow .ic{width:60px;height:60px;margin:0 auto;border-radius:50%;background:#24324f;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 10px rgba(36,50,79,.18)}
+.fvflow .ic.os{background:#D7263D;box-shadow:0 4px 10px rgba(215,38,61,.25)}
+.fvflow svg{width:34px;height:34px}
+.fvflow .fi p{margin:8px 0 0;font-size:12.5px;font-weight:800;color:#121826;line-height:1.35;white-space:nowrap}
+.fvflow .fi:last-child p{color:#D7263D}
+.fvflow br.fb{display:none}
+.fvflow .dl{flex:1;min-width:6px;margin-top:30px;border-top:2.5px dashed rgba(215,38,61,.45)}
+.fv .label{margin-bottom:14px!important}
+.fv h1{margin:0 0 14px!important}
+.fv .lead{margin:0 0 18px!important}
+.fv .fvcut{margin:0 0 18px!important}
+.fv .price{margin-bottom:18px!important}
+@media(max-width:760px){.fv .in>.fvr{align-self:auto}}
+@media(max-width:640px){.fvflow .fi{width:60px}.fvflow .ic{width:46px;height:46px}.fvflow svg{width:26px;height:26px}.fvflow .fi p{font-size:10.5px}.fvflow br.fb{display:inline}.fvflow .dl{margin-top:23px;border-top-width:2px}}
+@media(min-width:641px){.fvflow{max-width:360px;margin-top:18px}.fvflow .fi{width:64px}.fvflow .ic{width:52px;height:52px}.fvflow svg{width:30px;height:30px}.fvflow .fi p{font-size:12px}.fvflow br.fb{display:inline}.fvflow .dl{margin-top:26px;min-width:4px}}
+@media(max-width:760px){.fv .in{gap:28px!important}.fv .fvr .phone{max-width:300px}.fv .btns{margin-bottom:0!important}}
