@@ -1086,3 +1086,4 @@ h2{margin-bottom:32px}
 @media(max-width:760px){#diff td,#diff th{font-size:13px!important}#fit p.say{font-size:15.5px!important}#fit small{font-size:13px!important}}
 .apcol h3{font-size:21px!important;white-space:nowrap}
 @media(max-width:760px){.apcol h3{font-size:21px!important}}
+.apcol h3{font-size:23px!important}@media(max-width:760px){.apcol h3{font-size:22px!important}}
