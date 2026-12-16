@@ -1423,3 +1423,4 @@ html,body{overflow-x:clip}
 p,li,dd,summary,.faq dt{text-wrap:pretty}
 .faq summary,.faq dt,.faq h3{text-wrap:balance}
 .faq summary,.faq dt,.faq h3{text-wrap:wrap}.nw{white-space:nowrap}
+@media(max-width:760px){.sec h2.h1l{white-space:nowrap;font-size:min(24px,4.6vw)!important}}
