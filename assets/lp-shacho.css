@@ -1398,3 +1398,4 @@ html,body{overflow-x:clip}
 #week .week.w4 .mini ul li b{font-size:13px!important}
 }
 @media(max-width:760px){.sec h2 .nw{white-space:nowrap}.sec h2{font-size:min(24px,5.6vw)!important}}
+@media(max-width:760px){#diff .ctbl-wrap{margin:0!important;padding:0 0 8px!important}#diff .ctbl tr>*:first-child{box-shadow:2px 0 6px rgba(18,24,38,.08)}}
