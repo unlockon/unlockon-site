@@ -1282,6 +1282,7 @@ h3 em.rd{color:inherit;font-style:normal}
 @media(max-width:760px){.week.w4 .mini .mtab{display:none}}
 /* 12/16 数字の帯を他LPと同じ字体・大きさに（Noto Sans JP 34px/900、サービス色） */
 .fvcut b{font-family:"Noto Sans JP",sans-serif!important;font-size:34px!important;font-weight:900!important;color:#D7263D!important;letter-spacing:0!important}
-/* 12/16 料金の数字を経営管理の「5営業日」と同じ形に */
-.price .pm strong{font-size:72px!important;font-weight:900!important;line-height:1!important}
-.price .pm .man{font-size:30px!important;font-weight:900!important;color:#12182A!important}
+/* 12/16 ヘッダー：AUTONは紺・サービス名だけ色（植田さん決定） */
+.hdr .brand b{background:none!important;padding:0!important;color:#14203a!important;font-size:20px!important;font-weight:900!important;letter-spacing:.02em!important;border-radius:0!important}
+.hdr .brand b i.svc{font-style:normal;color:#D7263D}
+.hdr .brand b i.svc{all:unset;color:#D7263D}
