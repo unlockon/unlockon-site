@@ -947,3 +947,6 @@ h2{margin-bottom:32px}
 .dash.v2 .db-kpi .k-am:before{background:#3F4C7A}
 .dash.v2 .db-col em.am,.db-col em.am{background:#EEF0F7;color:#3F4C7A}
 .mk.t{color:#8A93A8}
+.apcol .ph-body{height:400px;min-height:0;overflow:hidden}
+.apcol .phone{display:flex;flex-direction:column}
+.tiles span{font-size:10px;white-space:nowrap}
