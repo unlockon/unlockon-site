@@ -1460,3 +1460,6 @@ p,li,dd,summary,.faq dt{text-wrap:pretty}
 .week.w4 .mini .mtab2 span.on{color:#0f8a5f;background:#e7f4ee}
 .week.w4 .mini{position:relative}
 @media(min-width:761px){.week.w4 .mini{padding-bottom:58px!important}}
+.chg .cg li{display:flex!important;align-items:center;gap:10px;padding:5px 0!important}
+.chg .cg li:before{position:static!important;flex:none;top:auto!important}
+@media(max-width:760px){#change .chg .cg ul li{gap:8px;padding:3px 0!important}#change .chg .cg li:before{width:18px!important;height:18px!important}}
