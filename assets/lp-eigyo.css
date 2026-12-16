@@ -550,8 +550,8 @@ a{color:inherit}
 mark.tbc{background:#FFE14D;color:#16181D;padding:0 3px;border-radius:3px}
 .fin .tl2{margin:18px 0 0}.fv .note{font-size:13px;color:#c3c0d2}
 /* 11/30 配色：深紫×黄（墨の面を深紫に） */
-:root{--dp:#241653;--dph:#1E1446}
-.hdr{background:rgba(30,20,70,.96)}
+:root{--dp:#43358A;--dph:#3A2E7A}
+.hdr{background:rgba(67,53,138,.96)}
 .brand span{color:#b9b0e0}
 .fv{background:var(--dp)}
 .fv:before{background:radial-gradient(circle,rgba(140,110,255,.55) 0%,rgba(140,110,255,0) 68%)}
@@ -563,7 +563,7 @@ mark.tbc{background:#FFE14D;color:#16181D;padding:0 3px;border-radius:3px}
 .fvwin .win{border-color:#3a2d74}
 .sec.dk,.osr,.ft{background:var(--dp)}
 .ft{color:#bdb5dc}
-.sbar{background:rgba(30,20,70,.96)}
+.sbar{background:rgba(67,53,138,.96)}
 /* FV illustration flow (11/30) */
 .fvflow{display:flex;align-items:flex-start;margin:26px 0 28px;max-width:600px}
 .fvflow .fi{flex:none;width:84px;text-align:center}
