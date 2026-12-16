@@ -609,6 +609,44 @@ footer a{color:#fff}
 .rep-get2 b{display:block;margin-top:8px;font-size:18px;font-weight:900;color:#0E8C8A}
 .rep-get2 p{margin:6px 0 0;font-size:14.5px;font-weight:700;color:#0B2E33;line-height:1.6}
 @media(max-width:760px){.rep-get2{grid-template-columns:1fr;gap:8px}.rep-get2>div{display:grid;grid-template-columns:30px 1fr;column-gap:12px;text-align:left;align-items:center;padding:12px 14px}.rep-get2 b{margin:0;font-size:16px}.rep-get2 p{grid-column:2;margin:2px 0 0;font-size:13.5px}.rep-get2 p br{display:none}}
+/* 4つの領域・進め方を作り直し（12/16） */
+.svc2{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:36px}
+.svc2>div{position:relative;background:#fff;border-radius:16px;overflow:visible;box-shadow:0 6px 20px rgba(11,46,51,.07)}
+.svc2>div:not(:last-child):after{content:"";position:absolute;right:-17px;top:38px;border:7px solid transparent;border-left:9px solid #0E8C8A;z-index:2}
+.svc2 .sh{display:flex;align-items:center;gap:10px;padding:16px 18px;border-radius:16px 16px 0 0;color:#fff;background:#0E8C8A}
+.svc2>div:nth-child(1) .sh{background:#0B5D6B}.svc2>div:nth-child(2) .sh{background:#0E7C7A}.svc2>div:nth-child(3) .sh{background:#0E8C8A}.svc2>div:nth-child(4) .sh{background:#17A5A1}
+.svc2 svg{flex:none;width:30px;height:30px;padding:5px;border-radius:50%;background:rgba(255,255,255,.18);fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.svc2 .sh span{font-family:Montserrat,sans-serif;font-weight:800;font-size:12px;opacity:.8}
+.svc2 .sh b{font-size:17px;font-weight:900;white-space:nowrap}
+.svc2 ul{list-style:none;margin:0;padding:14px 18px 18px;display:grid;gap:8px}
+.svc2 li{position:relative;padding-left:22px;font-size:14.5px;font-weight:700;color:#0B2E33;line-height:1.45}
+.svc2 li:before{content:"";position:absolute;left:0;top:.25em;width:14px;height:14px;border-radius:4px;background:#E3F4F3}
+.svc2 li:after{content:"";position:absolute;left:4px;top:.45em;width:6px;height:3px;border-left:2px solid #0E8C8A;border-bottom:2px solid #0E8C8A;transform:rotate(-45deg)}
+.tl{margin-top:40px}
+.tl-ph{display:grid;grid-template-columns:4fr 2fr;gap:10px;margin-bottom:14px}
+.tl-ph span{display:block;text-align:center;font-size:13px;font-weight:900;padding:6px;border-radius:999px}
+.tl-ph .p1{background:#fff;color:#0B5D6B;border:1.5px solid #0B5D6B}
+.tl-ph .p2{background:#0E8C8A;color:#fff}
+.tl ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,1fr);gap:10px;position:relative}
+.tl ol:before{content:"";position:absolute;left:8%;right:8%;top:19px;height:3px;background:linear-gradient(90deg,#0B5D6B 0 66%,#0E8C8A 66%)}
+.tl li{position:relative;text-align:center}
+.tl li i{position:relative;display:grid;place-items:center;width:40px;height:40px;margin:0 auto;border-radius:50%;background:#fff;border:3px solid #0B5D6B;color:#0B5D6B;font-style:normal;font-weight:900;font-family:Montserrat,sans-serif;font-size:16px}
+.tl li.run i{background:#0E8C8A;border-color:#0E8C8A;color:#fff}
+.tl li b{display:block;margin-top:10px;font-size:15px;font-weight:900;color:#0B2E33;line-height:1.4}
+.tl li span{display:block;margin-top:4px;font-size:13px;font-weight:700;color:#3F5559}
+@media(max-width:960px){.svc2{grid-template-columns:1fr 1fr}.svc2>div:after{display:none}}
+@media(max-width:760px){.svc2{grid-template-columns:1fr;gap:10px}.svc2 ul{grid-template-columns:1fr 1fr;gap:6px 10px}.svc2 li{font-size:13px}
+.tl-ph{display:none}.tl ol{grid-template-columns:1fr;gap:0}.tl ol:before{left:19px;right:auto;top:10px;bottom:10px;width:3px;height:auto;background:linear-gradient(180deg,#0B5D6B 0 66%,#0E8C8A 66%)}
+.tl li{display:grid;grid-template-columns:40px 1fr;column-gap:12px;text-align:left;padding:6px 0}.tl li i{grid-row:span 2;margin:0}.tl li b{margin:0;font-size:15px}.tl li span{margin:0}}
+.svc2{grid-template-columns:repeat(4,minmax(0,1fr))}.svc2 .sh b{font-size:16px}
+/* オレンジを要所に（12/16 植田さん） */
+.rk strong{color:#E0701F!important}
+.isopt .tg{background:#E0701F!important;color:#fff!important}
+.tl li:nth-child(5) i{background:#E0701F!important;border-color:#E0701F!important}
+.tl li:nth-child(5) b{color:#E0701F}
+.rep-get2 i{background:#E0701F}
+.deliv2 b small{background:#FDEEE3!important;color:#C4561A!important}
+.probs b em,.ttl em.o{color:#E0701F}
 </style>
 <script src="../assets/analytics.js?v=20261205a" defer></script>
 <script type="application/ld+json">
@@ -996,11 +1034,11 @@ footer a{color:#fff}
     <div class="eyebrow">SERVICE</div>
     <h2 class="ttl"><span class="nw">企画から分析まで、</span><span class="nw">4つの領域を</span><span class="nw">一貫して設計します</span></h2>
     <p class="lead">当社は社外のマーケティング責任者として、戦略・企画・数字の管理を担います。広告運用・制作・LINE運用は専門の運用パートナーと連携します（既存の広告会社のままでも導入できます）。</p>
-    <div class="svc">
-      <div><div class="n">01</div><b>戦略・企画</b><ul><li>狙う顧客の定義</li><li>良質リードの基準づくり</li><li>入口（診断等）の企画</li><li>目標CPA・KPIの設計</li></ul></div>
-      <div><div class="n">02</div><b>広告・クリエイティブ</b><ul><li>Meta・Google広告</li><li>診断LP・診断の実装</li><li>バナー・動画</li><li>制作・運用会社への指示</li></ul></div>
-      <div><div class="n">03</div><b>LINE</b><ul><li>診断結果の受け渡し</li><li>ステップ配信の設計</li><li>予約までの導線</li><li>掘り起こし配信</li></ul></div>
-      <div><div class="n">04</div><b>分析・改善</b><ul><li>月次KPIレポート</li><li>定例ミーティング</li><li>面談・成約の結果を反映</li><li>入口・媒体の予算配分</li></ul></div>
+    <div class="svc2">
+      <div><div class="sh"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg><span>01</span><b>戦略・企画</b></div><ul><li>狙う顧客の定義</li><li>良質リードの基準づくり</li><li>入口（診断等）の企画</li><li>目標CPA・KPIの設計</li></ul></div>
+      <div><div class="sh"><svg viewBox="0 0 24 24"><path d="M3 10v4h3l6 4V6L6 10H3z"/><path d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></svg><span>02</span><b>広告・クリエイティブ</b></div><ul><li>Meta・Google広告</li><li>診断LP・診断の実装</li><li>バナー・動画</li><li>制作・運用会社への指示</li></ul></div>
+      <div><div class="sh"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h8M8 13h5"/></svg><span>03</span><b>LINE</b></div><ul><li>診断結果の受け渡し</li><li>ステップ配信の設計</li><li>予約までの導線</li><li>掘り起こし配信</li></ul></div>
+      <div><div class="sh"><svg viewBox="0 0 24 24"><path d="M4 20V4M4 20h16"/><path d="M8 16v-4M12 16V8M16 16v-6"/></svg><span>04</span><b>分析・改善</b></div><ul><li>月次KPIレポート</li><li>定例ミーティング</li><li>面談・成約の結果を反映</li><li>入口・媒体の予算配分</li></ul></div>
     </div>
     <div class="isopt">
       <div><span class="tg">オプション</span><h3>インサイドセールスの<br>立ち上げも支援します</h3><p>集まった問い合わせを面談につなげる仕組みを、御社の社員さまが回せる状態にします。</p></div>
@@ -1012,13 +1050,16 @@ footer a{color:#fff}
       </ol>
       <p class="nt">※架電・面談の代行はしません。内容と期間は、御社の体制に合わせてご提案します。</p>
     </div>
-    <div class="flow6">
-      <div><i>STEP 1</i><b>現状ヒアリング</b><span>広告・営業の数字を拝見</span></div>
-      <div><i>STEP 2</i><b>課題分析・戦略設計</b><span>狙う顧客と目標CPAを決定</span></div>
-      <div><i>STEP 3</i><b>集客企画・広告企画</b><span>入口と導線を設計</span></div>
-      <div><i>STEP 4</i><b>LP・広告・LINE構築</b><span>制作をディレクション</span></div>
-      <div><i>STEP 5</i><b>配信開始</b><span>契約の約3〜3.5か月後</span></div>
-      <div><i>STEP 6</i><b>分析・改善</b><span>月次で数字を見て改善</span></div>
+    <div class="tl">
+      <div class="tl-ph"><span class="p1">準備　契約から約3〜3.5か月</span><span class="p2">運用</span></div>
+      <ol>
+        <li><i>1</i><b>現状ヒアリング</b><span>広告・営業の数字を拝見</span></li>
+        <li><i>2</i><b>課題分析・戦略設計</b><span>狙う顧客と目標CPAを決定</span></li>
+        <li><i>3</i><b>集客企画・広告企画</b><span>入口と導線を設計</span></li>
+        <li><i>4</i><b>LP・広告・LINE構築</b><span>制作をディレクション</span></li>
+        <li class="run"><i>5</i><b>配信開始</b><span>契約の約3〜3.5か月後</span></li>
+        <li class="run"><i>6</i><b>分析・改善</b><span>月次で数字を見て改善</span></li>
+      </ol>
     </div>
     <div class="deliv2">
       <div><b>初期企画でお渡しするもの<small>ご契約から3〜4週間</small></b><ul><li>集客設計書（15〜20ページ）</li><li>狙う顧客・入口の企画・導線図</li><li>KPI表と目標CPA</li><li>制作・運用会社への指示書</li><li>60分の説明会</li></ul></div>
