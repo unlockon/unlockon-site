@@ -1002,3 +1002,5 @@ h2{margin-bottom:32px}
 .fv .in>.phone{align-self:end}
 @media (max-width:760px){.fv .in>.phone{align-self:auto}}
 .apcol h3{white-space:nowrap;font-size:clamp(15px,1.6vw,18px)}
+/* #what 中央寄せ */
+#what .in{text-align:center}
