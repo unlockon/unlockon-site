@@ -1234,3 +1234,6 @@ header nav a{font-size:14px!important;font-weight:500!important}
 @media(min-width:1081px){.fv .in{max-width:1120px!important;padding-left:34px!important;padding-right:34px!important;box-sizing:border-box!important;margin-left:auto!important;margin-right:auto!important}}
 /* 12/16 悩みの見出しの強調を黄色のマーカーに（植田さん） */
 em.ym{color:inherit!important;font-style:normal;background:linear-gradient(transparent 55%,#FFD25E 55%);padding:0 2px}
+/* 12/16 4画面の見出しの要点を赤に（植田さん「色付けたがいい」） */
+h3 em.rd{color:inherit;font-style:normal}
+#app h3{color:#D7263D!important}
