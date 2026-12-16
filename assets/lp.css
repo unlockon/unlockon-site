@@ -478,3 +478,5 @@
 .kflow .ic:not(.on){background:#fff;border:2px solid rgba(37,99,168,.45);box-shadow:0 2px 8px rgba(30,53,96,.10)}
 
 
+/* 12/16 PCも札の説明を下に（植田さん「長い」） */
+@media(min-width:761px){.svl{flex-direction:column!important;align-items:flex-start!important;gap:10px!important;white-space:nowrap}}

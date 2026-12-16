@@ -729,3 +729,5 @@ mark.tbc{background:#FFE14D;color:#16181D;padding:0 3px;border-radius:3px}
 /* 12/16 右側を経営管理と同じ560pxに */
 @media(min-width:1081px){.fv .in{grid-template-columns:minmax(0,1fr) minmax(0,560px)!important}}
 @media(min-width:1081px){.dz-body{padding:12px;gap:8px}.dz-ring{width:92px;height:92px}}
+/* 12/16 PCも札の説明を下に（植田さん「長い」） */
+@media(min-width:761px){.svl{flex-direction:column!important;align-items:flex-start!important;gap:10px!important;white-space:nowrap}}
