@@ -976,3 +976,8 @@ h2{margin-bottom:32px}
 .week .mini{height:auto!important;min-height:300px!important;justify-content:flex-start!important}
 .week .mini{padding-top:0!important}
 @media (max-width:1100px){#funcs .ga{grid-template-columns:1fr!important;max-width:620px;margin-left:auto;margin-right:auto}}
+.sr.s-mtg{color:#2F6BD8}.sr.s-mtg svg{stroke:#2F6BD8}
+.sr.s-line{color:#06A94D}.sr.s-line svg{stroke:#06A94D}
+.sr.s-mail{color:#3F4C7A}.sr.s-mail svg{stroke:#3F4C7A}
+.sr.s-tel{color:#0E8C8C}.sr.s-tel svg{stroke:#0E8C8C}
+.sr em{font-weight:700}
