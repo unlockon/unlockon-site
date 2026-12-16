@@ -1005,3 +1005,27 @@ h2{margin-bottom:32px}
 /* #what 中央寄せ */
 #what .in{text-align:center}
 #what .kick{justify-content:center}
+/* 悩み：一番の山場 */
+#pain .kick{justify-content:center;text-align:center}
+#pain h2{text-align:center;font-size:clamp(26px,3.4vw,44px)}
+.pains.chk.p8{grid-template-columns:repeat(4,1fr);gap:14px;margin-top:8px}
+.pains.chk.p8 li{white-space:normal;font-size:18px;line-height:1.5;padding:22px 20px;border:1px solid #E4E1DA;border-left:5px solid var(--r);box-shadow:0 2px 10px rgba(20,24,35,.05);align-items:flex-start}
+.pains.chk.p8 li:before{margin-top:2px}
+.painmsg.pm2{background:#1B1F2A;color:#fff;border-radius:12px;padding:26px 20px;margin-top:28px;text-align:center;font-size:clamp(18px,2vw,24px);font-weight:900}
+.painmsg.pm2 em{font-style:normal;color:#FFD25E}
+@media(max-width:1100px){.pains.chk.p8{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){.pains.chk.p8{grid-template-columns:1fr;gap:10px}.pains.chk.p8 li{font-size:17px;padding:16px 16px}}
+.pains.chk.p8{grid-template-columns:repeat(2,minmax(0,1fr));max-width:900px;margin-left:auto;margin-right:auto}
+.pains.chk.p8 li{white-space:nowrap;font-size:20px;align-items:center;padding:20px 24px}
+.pains.chk.p8 li:before{margin-top:0}
+.painmsg.pm2{max-width:900px;margin-left:auto;margin-right:auto}
+@media(max-width:760px){.pains.chk.p8{grid-template-columns:1fr}.pains.chk.p8 li{font-size:16px;padding:15px 14px;white-space:normal}.painmsg.pm2{font-size:16px;padding:20px 12px}}
+/* 放射図：アイコン・枠・文字を太く、オレンジ系をやめる */
+.orbit .tl:nth-child(2){--c:#0E8C8C}.orbit .tl:nth-child(8){--c:#D7263D}
+.tl.ob svg{stroke-width:3.4;border:3px solid color-mix(in srgb,var(--c) 55%,#fff)}
+.tl.ob span{font-size:17px;font-weight:900;color:#121826}
+.hub.ohub{background-image:linear-gradient(#fff,#fff),conic-gradient(from 210deg,#D7263D,#FFD25E,#D7263D)}
+@media(max-width:760px){.tl.ob span{font-size:13px}.tl.ob svg{stroke-width:3.2;border-width:2.5px}}
+.orbit .tl.ob svg{stroke-width:3.6!important;padding:12px}
+.hub.ohub{background-image:linear-gradient(#fff,#fff),linear-gradient(#D7263D,#D7263D)}
+@media(max-width:760px){.orbit .tl.ob svg{padding:9px;stroke-width:3.4!important}}
