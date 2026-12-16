@@ -1149,3 +1149,5 @@ ol.flow li>p{grid-column:1/-1;margin:0!important;font-size:15px!important;line-h
 .one-ar{font-size:0}
 #what .def .ya{color:#FFD25E;font-weight:900;font-size:1.12em}
 @media(max-width:760px){.one-ar{transform:none!important}}
+#what .def{text-align:center!important;margin-left:auto!important;margin-right:auto!important;font-size:19px;line-height:1.9}
+@media(max-width:760px){#what .def{font-size:16px}}
