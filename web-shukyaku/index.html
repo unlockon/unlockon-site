@@ -586,6 +586,29 @@ footer{background:#0B6E6C!important;color:#D5EEEC!important}
 footer a{color:#fff}
 .prof .nm{background:#fff!important;border:2px solid #0E8C8A!important;color:#0B2E33!important;box-shadow:none!important}
 .prof .nm .r{color:#0E8C8A!important}.prof .nm b{color:#0B2E33!important}.prof .nm p{color:#3F5559!important}
+/* サービス内容を見やすく（12/16） */
+#service .svc>div{border-top:4px solid #0E8C8A}
+#service .svc b{color:#0E8C8A!important;font-size:19px!important}
+#service .svc li{color:#0B2E33!important;font-weight:700;font-size:14.5px!important}
+.isopt ol li{font-size:14px!important;color:#3F5559!important;font-weight:700}
+.isopt ol li b{color:#0E8C8A!important;font-size:16px!important;display:block;margin-bottom:2px}
+.isopt>div>p{font-size:15px!important;color:#0B2E33!important;font-weight:700}
+.flow6 b{color:#0B2E33!important;font-size:16px!important}
+.flow6 span{font-size:13.5px!important;color:#3F5559!important;font-weight:700}
+.deliv2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:32px}
+.deliv2>div{background:#fff;border:1px solid #CFE6E4;border-radius:16px;padding:22px 24px}
+.deliv2 b{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:17px;font-weight:900;color:#0E8C8A;padding-bottom:12px;border-bottom:1px solid #E3EFEE}
+.deliv2 b small{font-size:12px;font-weight:700;color:#0E8C8A;background:#E3F4F3;border-radius:999px;padding:2px 10px;white-space:nowrap}
+.deliv2 ul{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px}
+.deliv2 li{position:relative;padding-left:24px;font-size:15px;font-weight:700;color:#0B2E33;line-height:1.5}
+.deliv2 li:before{content:"";position:absolute;left:2px;top:.35em;width:14px;height:14px;border-radius:50%;background:#0E8C8A;box-shadow:inset 0 0 0 4px #E3F4F3}
+@media(max-width:760px){.deliv2{grid-template-columns:1fr}.deliv2 li{font-size:14px}}
+.rep-get2{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:26px 0 30px}
+.rep-get2>div{background:#fff;border:1px solid #CFE6E4;border-radius:14px;padding:18px 16px;text-align:center}
+.rep-get2 i{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#0E8C8A;color:#fff;font-style:normal;font-weight:900;font-family:Montserrat,sans-serif;font-size:14px}
+.rep-get2 b{display:block;margin-top:8px;font-size:18px;font-weight:900;color:#0E8C8A}
+.rep-get2 p{margin:6px 0 0;font-size:14.5px;font-weight:700;color:#0B2E33;line-height:1.6}
+@media(max-width:760px){.rep-get2{grid-template-columns:1fr;gap:8px}.rep-get2>div{display:grid;grid-template-columns:30px 1fr;column-gap:12px;text-align:left;align-items:center;padding:12px 14px}.rep-get2 b{margin:0;font-size:16px}.rep-get2 p{grid-column:2;margin:2px 0 0;font-size:13.5px}.rep-get2 p br{display:none}}
 </style>
 <script src="../assets/analytics.js?v=20261205a" defer></script>
 <script type="application/ld+json">
@@ -912,10 +935,10 @@ footer a{color:#fff}
     <div class="eyebrow">REPORT SAMPLE</div>
     <h2 class="ttl"><span class="nw">無料の集客診断で、</span><span class="nw">このようなレポートを</span><span class="nw">お届けします</span></h2>
     <p class="lead">30問の回答から、広告から成約までの5つの領域を点数化。一番の取りこぼしと、整えた場合の伸びしろの目安をレポートにまとめます。以下は架空の会社による見本です（全8ページから2ページを抜粋）。</p>
-    <div class="rep-get">
-      <div><b>5領域の点数とLEVEL</b><p>認知／サイト・LP／問い合わせ導線／追客・LINE／成約を各100点で採点し、今の段階を5段階で示します。</p></div>
-      <div><b>一番の取りこぼし1か所</b><p>広告費を増やす前に、どこを直すと効くのかを1か所に絞り、最初の3手をお示しします。</p></div>
-      <div><b>伸びしろの目安（成約件数・売上）</b><p>問い合わせ数・成約率・客単価をご入力いただくと、増える成約件数と売上換算を幅で算出します（任意）。</p></div>
+    <div class="rep-get2">
+      <div><i>1</i><b>5領域の点数とLEVEL</b><p>認知から成約までの5つを<br>100点満点で採点</p></div>
+      <div><i>2</i><b>一番の取りこぼし</b><p>直す場所を1か所に絞り、<br>最初の3手まで</p></div>
+      <div><i>3</i><b>伸びしろの目安</b><p>増える成約件数と売上を<br>幅で試算（任意）</p></div>
     </div>
     <div class="rep">
       <!-- page 2 -->
@@ -980,26 +1003,26 @@ footer a{color:#fff}
       <div><div class="n">04</div><b>分析・改善</b><ul><li>月次KPIレポート</li><li>定例ミーティング</li><li>面談・成約の結果を反映</li><li>入口・媒体の予算配分</li></ul></div>
     </div>
     <div class="isopt">
-      <div><span class="tg">オプション</span><h3>インサイドセールスの<br>立ち上げも支援します</h3><p>集まった問い合わせを、面談につなげる社内の仕組みづくりです。電話・LINEでの初回連絡から面談設定までを、御社の社員さまが回せる状態にします。</p></div>
+      <div><span class="tg">オプション</span><h3>インサイドセールスの<br>立ち上げも支援します</h3><p>集まった問い合わせを面談につなげる仕組みを、御社の社員さまが回せる状態にします。</p></div>
       <ol>
-        <li><b>体制とKPIの設計</b>人数・役割・追いかける数字（連絡率・面談率など）を決める</li>
-        <li><b>トークスクリプト</b>初回連絡・ヒアリング・面談設定までの話し方の型をつくる</li>
-        <li><b>社員さまの育成</b>ロールプレイと通話の振り返りで、独り立ちまで伴走する</li>
-        <li><b>数字の振り返り</b>広告側の数字と同じ表で、連絡〜面談の転換率を毎月確認する</li>
+        <li><b>体制とKPIの設計</b>人数・役割・連絡率・面談率を決める</li>
+        <li><b>トークスクリプト</b>初回連絡から面談設定までの型</li>
+        <li><b>社員さまの育成</b>ロープレと通話の振り返りで伴走</li>
+        <li><b>数字の振り返り</b>連絡〜面談の転換率を毎月確認</li>
       </ol>
-      <p class="nt">※架電・面談の代行はお受けしていません。御社の社員さまが自走できる状態をつくる支援です。内容と期間は、御社の体制に合わせてご提案します。</p>
+      <p class="nt">※架電・面談の代行はしません。内容と期間は、御社の体制に合わせてご提案します。</p>
     </div>
     <div class="flow6">
-      <div><i>STEP 1</i><b>現状ヒアリング</b><span>広告・営業の数字を拝見（広告未経験なら商材と営業の流れから）</span></div>
-      <div><i>STEP 2</i><b>課題分析・戦略設計</b><span>狙う顧客と目標CPAを決める</span></div>
+      <div><i>STEP 1</i><b>現状ヒアリング</b><span>広告・営業の数字を拝見</span></div>
+      <div><i>STEP 2</i><b>課題分析・戦略設計</b><span>狙う顧客と目標CPAを決定</span></div>
       <div><i>STEP 3</i><b>集客企画・広告企画</b><span>入口と導線を設計</span></div>
       <div><i>STEP 4</i><b>LP・広告・LINE構築</b><span>制作をディレクション</span></div>
-      <div><i>STEP 5</i><b>配信開始</b><span>契約から約3〜3.5か月が目安</span></div>
+      <div><i>STEP 5</i><b>配信開始</b><span>契約の約3〜3.5か月後</span></div>
       <div><i>STEP 6</i><b>分析・改善</b><span>月次で数字を見て改善</span></div>
     </div>
-    <div class="deliv">
-      <div><b>初期企画でお渡しするもの</b><p>集客設計書（15〜20ページ）：狙う顧客と良質リードの定義／入口の企画書／導線図／KPI表と目標CPA／制作・運用会社への指示書。ご契約から3〜4週間でお渡しし、60分の説明会を行います。</p></div>
-      <div><b>毎月お渡しするもの</b><p>月次KPIレポート（翌月第5営業日まで）と元データの共有。立ち上げ3か月は隔週60分、その後は月1回の定例で改善を決めます。2本目以降の入口の企画もご支援します。</p></div>
+    <div class="deliv2">
+      <div><b>初期企画でお渡しするもの<small>ご契約から3〜4週間</small></b><ul><li>集客設計書（15〜20ページ）</li><li>狙う顧客・入口の企画・導線図</li><li>KPI表と目標CPA</li><li>制作・運用会社への指示書</li><li>60分の説明会</li></ul></div>
+      <div><b>毎月お渡しするもの<small>運用中ずっと</small></b><ul><li>月次KPIレポート（翌月第5営業日まで）</li><li>元データの共有</li><li>定例（最初の3か月は隔週60分、以降は月1回）</li><li>2本目以降の入口の企画</li></ul></div>
     </div>
   </div>
 </section>
