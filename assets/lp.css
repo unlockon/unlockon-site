@@ -5,7 +5,7 @@
 .lp .lead{font-size:17px}
 .nw{display:inline-block}
 .hl{color:var(--orange)}
-.mk{background:linear-gradient(transparent 62%,rgba(46,139,214,.28) 62%)}
+.mk{background:linear-gradient(transparent 62%,rgba(232,121,47,.28) 62%)}
 
 /* header */
 .lp .hd-nav .btn-sm{padding:8px 20px}
@@ -204,7 +204,7 @@
 .mock-hd{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
 .mock-hd p{font-weight:700;color:var(--navy);font-size:15px}
 .mock-hd p small{display:block;font-weight:500;color:var(--sub);font-size:11.5px;letter-spacing:.04em}
-.mock-badge{font-size:12px;font-weight:700;color:var(--orange);background:#EAF4FC;border-radius:999px;padding:4px 12px;white-space:nowrap}
+.mock-badge{font-size:12px;font-weight:700;color:var(--orange);background:#FDF0E6;border-radius:999px;padding:4px 12px;white-space:nowrap}
 .mock-land{background:var(--navy);color:#fff;border-radius:10px;padding:12px 16px;margin-bottom:12px;font-size:13px;line-height:1.6}
 .mock-land b{font-family:var(--en);font-size:20px;color:var(--orange);margin:0 2px}
 .mock-kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:14px}
@@ -223,7 +223,7 @@
 .mock-memo{position:absolute;left:-8px;bottom:0;z-index:2;width:72%;background:#fff;border-radius:12px;border-left:5px solid var(--orange);box-shadow:0 18px 40px rgba(5,15,35,.35);padding:14px 16px;color:var(--ink)}
 .mock-memo p{font-size:11.5px;color:var(--orange);font-weight:700;margin-bottom:4px}
 .mock-memo b{display:block;font-size:13.5px;color:var(--navy);line-height:1.6}
-.mock-tag{position:absolute;right:-6px;top:-14px;z-index:3;background:var(--orange);color:#fff;border-radius:12px;padding:10px 14px;text-align:center;box-shadow:0 12px 28px rgba(46,139,214,.45);line-height:1.3}
+.mock-tag{position:absolute;right:-6px;top:-14px;z-index:3;background:var(--orange);color:#fff;border-radius:12px;padding:10px 14px;text-align:center;box-shadow:0 12px 28px rgba(232,121,47,.45);line-height:1.3}
 .mock-tag small{display:block;font-size:11px}
 .mock-tag b{font-family:var(--en);font-size:26px}
 .mock-tag b span{font-family:var(--sans);font-size:13px}
@@ -276,7 +276,7 @@
 .d2-kpi b{display:block;font-family:var(--en);font-weight:700;font-size:18px;color:var(--navy);line-height:1.35}
 .d2-kpi i{font-style:normal;font-size:11px;font-weight:700;color:#C0392B}
 .d2-kpi i.ok{color:#1F7A5C}
-.d2-next{background:#EAF4FC;border-radius:10px;padding:12px 14px;display:flex;gap:12px;align-items:center}
+.d2-next{background:#FDF3EB;border-radius:10px;padding:12px 14px;display:flex;gap:12px;align-items:center}
 .d2-next span{flex:none;font-size:11.5px;font-weight:700;color:#fff;background:var(--orange);border-radius:6px;padding:3px 8px}
 .d2-next p{font-size:13.5px;font-weight:700;color:var(--navy);line-height:1.5}
 @media (max-width:560px){
@@ -452,7 +452,7 @@
 /* 12/16 FVのサービス名札 */
 .svl{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin:0 0 18px;font-weight:700;font-size:17px;line-height:1.4}.svl span{padding:5px 14px;border-radius:6px;font-weight:900;font-size:18px;letter-spacing:.05em}@media(max-width:640px){.svl{font-size:13px;gap:8px;margin-bottom:14px}.svl span{font-size:14px;padding:4px 10px}}.svl{color:#16233A}.svl span{background:#2563A8;color:#fff}
 .kflow.kflow-b{margin:22px auto 0}
-.fvcta{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 14px}.fvcta a{display:inline-block;padding:14px 26px;border-radius:999px;font-weight:700;text-decoration:none;font-size:16px;white-space:nowrap}.fvcta .fb1{background:#2E8BD6;color:#fff;box-shadow:0 8px 20px rgba(46,139,214,.3)}.fvcta .fb2{background:#fff;color:#1E3560;border:2px solid #1E3560}@media(max-width:640px){.fvcta a{width:100%;text-align:center}}
+.fvcta{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 14px}.fvcta a{display:inline-block;padding:14px 26px;border-radius:999px;font-weight:700;text-decoration:none;font-size:16px;white-space:nowrap}.fvcta .fb1{background:#E8792F;color:#fff;box-shadow:0 8px 20px rgba(232,121,47,.3)}.fvcta .fb2{background:#fff;color:#1E3560;border:2px solid #1E3560}@media(max-width:640px){.fvcta a{width:100%;text-align:center}}
 /* 12/16 シリーズ共通のFV文字 */
 .fv.v1 h1.h1{font-size:44px;line-height:1.35}
 .hdr .hm b{font-size:17px}
