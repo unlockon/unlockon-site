@@ -1430,3 +1430,4 @@ p,li,dd,summary,.faq dt{text-wrap:pretty}
 #funcs .ga.set .g ul li:has(small .cut) .i{grid-row:1/3!important}
 #funcs .ga.set .g ul li:not(:has(small .cut)) b{grid-row:1;align-self:center;margin:0!important}
 }
+@media(max-width:760px){#funcs .ga.set .g ul li{row-gap:3px!important;column-gap:10px!important}#funcs .ga.set .g ul li small .cut{margin:0!important}}
