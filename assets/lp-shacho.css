@@ -1244,3 +1244,5 @@ h3 em.rd{color:inherit;font-style:normal}
 #funcs .g li{grid-template-columns:auto minmax(0,1fr)!important}
 #funcs .g li .i{grid-column:1!important;grid-row:1/3!important}
 #funcs .g li b,#funcs .g li small{grid-column:2!important}
+/* 12/16 時間削減の札は全部赤（植田さん） */
+#funcs .g .cut,.g em.cut{background:#FDE8EB!important;color:#D7263D!important}
