@@ -696,3 +696,20 @@ mark.tbc{background:#FFE14D;color:#16181D;padding:0 3px;border-radius:3px}
 .fv{background:linear-gradient(135deg,#FFFFFF 0%,#F1EEFD 50%,#D3C9F7 100%)}
 .fv:before{display:none}
 .fv{background:radial-gradient(640px 640px at 88% -10%,rgba(90,63,214,.16) 0%,rgba(90,63,214,0) 70%),linear-gradient(180deg,#EEEAFC 0%,#FFFFFF 100%)}
+.fvchk{list-style:none;margin:22px 0 0;padding:16px 20px;background:rgba(255,255,255,.75);border:1px solid #E2DCF8;border-radius:12px;max-width:460px}
+.fvchk li{position:relative;padding-left:30px;margin:6px 0;font-size:16px;font-weight:700;color:#241653}
+.fvchk li:before{content:"";position:absolute;left:0;top:4px;width:20px;height:20px;border-radius:50%;background:#5A3FD6 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-6.5' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/20px no-repeat}
+.fvchk b{color:#5A3FD6}
+.fvchk-a{margin:14px 0 0;font-size:18px;font-weight:900;color:#241653}.fvchk-a em{font-style:normal;color:#5A3FD6}
+@media(max-width:640px){.fvchk li{font-size:14px}.fvchk-a{font-size:16px}}
+/* 12/16 ダッシュボードを横長に（経営管理・集客と同じ比率） */
+@media (min-width:961px){
+.fv .in{grid-template-columns:minmax(0,1fr) minmax(0,580px)}
+.fvwin{max-width:580px}
+.dz-body{display:grid;grid-template-columns:1fr 1.15fr;gap:10px}
+.dz-hero{grid-column:1}.dz-chart{grid-column:2}
+.dz-k3,.dz-2{grid-column:1 / -1}
+.dz-ring{width:96px;height:96px}
+}
+@media (min-width:961px){.fv .btns{flex-direction:row!important;flex-wrap:nowrap;align-items:center}.fv .btns .btn{width:auto!important;padding:16px 24px}}
+@media (min-width:961px){.fv .btns .btn{white-space:nowrap;flex:none;font-size:15px;padding:15px 22px}}
