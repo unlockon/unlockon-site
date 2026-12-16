@@ -743,3 +743,7 @@ mark.tbc{background:#FFE14D;color:#16181D;padding:0 3px;border-radius:3px}
 /* 12/16 ヘッダーのサービス名を色の札に */
 .hdr .brand b{background:#5A3FD6;color:#fff!important;padding:4px 12px!important;border-radius:6px!important;letter-spacing:.04em;line-height:1.5!important;display:inline-block}
 .hdr .brand b{font-size:16px!important;font-weight:900!important}
+/* 12/16 ヘッダー：AUTONは紺・サービス名だけ色（植田さん決定） */
+.hdr .brand b{background:none!important;padding:0!important;color:#14203a!important;font-size:20px!important;font-weight:900!important;letter-spacing:.02em!important;border-radius:0!important}
+.hdr .brand b i.svc{font-style:normal;color:#5A3FD6}
+.hdr .brand b i.svc{all:unset;color:#5A3FD6}

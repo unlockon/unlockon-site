@@ -487,3 +487,10 @@
 /* 12/16 ヘッダーのサービス名を色の札に */
 .hdr .hm b{background:#2563A8;color:#fff!important;padding:4px 12px!important;border-radius:6px!important;letter-spacing:.04em;line-height:1.5!important;display:inline-block}
 .hdr .hm b{font-size:16px!important;font-weight:900!important}
+/* 12/16 ヘッダー：AUTONは紺・サービス名だけ色（植田さん決定） */
+.hdr .hm b{background:none!important;padding:0!important;color:#14203a!important;font-size:20px!important;font-weight:900!important;letter-spacing:.02em!important;border-radius:0!important}
+.hdr .hm b i.svc{font-style:normal;color:#2563A8}
+/* 12/16 「5営業日」を社長AIの「5万円」と同じ形に（植田さん） */
+.bb-n b{font-size:96px!important;font-weight:800!important;line-height:1!important}
+.bb-n span{font-size:44px!important;font-weight:900!important;color:#2563A8!important}
+.hdr .hm b i.svc{all:unset;color:#2563A8}
