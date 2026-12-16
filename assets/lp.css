@@ -461,3 +461,10 @@
 /* 12/16 FV左の共通型 */
 .hook{display:inline-flex;align-items:baseline;flex-wrap:wrap;gap:10px;margin:22px 0 0;padding:12px 24px;background:#fff;border-radius:999px;box-shadow:0 6px 20px rgba(30,40,80,.08);font-weight:700;font-size:16px;color:#3B4252}.hook b{font-size:34px;font-weight:900;line-height:1.1;letter-spacing:.01em}.hook small{font-size:12px;color:#7A8291;font-weight:500}@media(max-width:640px){.hook{padding:10px 16px;font-size:13px;gap:6px}.hook b{font-size:24px}}.fvlead{margin:16px 0 0;font-size:17px;font-weight:500;color:#3B4A66}
 .fvcta{margin-top:26px}
+.bigbox{margin:18px 0 0;max-width:520px;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 10px 30px rgba(30,53,96,.10)}
+.bb-h{margin:0;background:#16233A;color:#fff;text-align:center;font-weight:900;font-size:15px;padding:11px 0}.bb-h span{color:#8FB8EA}
+.bb-b{padding:12px 20px 14px;text-align:center}
+.bb-s{margin:0;font-size:14px;font-weight:700;color:#55606F}
+.bb-n{margin:2px 0 0;display:flex;align-items:baseline;justify-content:center;gap:6px;color:#16233A;font-weight:900}
+.bb-n b{font-family:Montserrat,sans-serif;font-size:72px;line-height:1;color:#2563A8}.bb-n span{font-size:30px}.bb-n small{font-size:18px}
+@media(max-width:640px){.bb-n b{font-size:56px}.bb-n span{font-size:24px}}
