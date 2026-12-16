@@ -1336,3 +1336,4 @@ h2.nw2 span{white-space:nowrap}
 .onep .ops{white-space:nowrap}
 .onep .ops em{color:var(--k)!important}
 .onep li:nth-child(3){--k:#E07A2E!important}
+.fv .fvcut b{color:#14203a!important;background:linear-gradient(transparent 55%,#FFD25E 55%)!important;padding:0 4px}
