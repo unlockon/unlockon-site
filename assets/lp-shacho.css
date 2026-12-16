@@ -1337,3 +1337,4 @@ h2.nw2 span{white-space:nowrap}
 .onep .ops em{color:var(--k)!important}
 .onep li:nth-child(3){--k:#E07A2E!important}
 .fv .fvcut b{color:#14203a!important;background:linear-gradient(transparent 55%,#FFD25E 55%)!important;padding:0 4px}
+.hdr .brand .byl{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:400;color:#1E3560;margin-left:10px}.hdr .brand .byl img{height:12px!important;width:auto!important;margin:0!important}
