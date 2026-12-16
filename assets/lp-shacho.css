@@ -989,3 +989,6 @@ h2{margin-bottom:32px}
 .fv .phone.app .ai li:nth-child(3) em{background:#FDEBED;color:var(--r)}
 .fv .phone.app .ai .hd .wa{background:#E8F0FE;color:#2F6BD8}
 .fv .phone.app .ai .hd .ok{background:#E6F5EC;color:#1F8A4C}
+.ap-hd .gear svg,.mhd svg,.apx .gi svg{stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ap-hd .gear svg{width:17px;height:17px}
+.apx .gi{display:inline-flex;vertical-align:-2px;margin-right:4px}.apx .gi svg{width:13px;height:13px;fill:none;stroke:#fff}
