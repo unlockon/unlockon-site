@@ -1274,3 +1274,9 @@ h3 em.rd{color:inherit;font-style:normal}
 /* 12/16 ヘッダーのサービス名を色の札に（植田さん） */
 .hdr .brand b{background:#D7263D;color:#fff!important;padding:4px 12px!important;border-radius:6px!important;letter-spacing:.04em;line-height:1.5!important;display:inline-block}
 .hdr .brand b{font-size:16px!important;font-weight:900!important}
+/* 12/16 4画面を縦長に、下にアプリのメニュー（植田さん「もっと長く」） */
+@media(min-width:761px){.week.w4 .mini{height:440px!important;position:relative;padding-bottom:58px!important}
+.week.w4 .mini .mtab{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-around;background:#fff;border-top:1px solid #e3e7ef;padding:10px 6px 12px;border-radius:0 0 18px 18px}
+.week.w4 .mini .mtab span{font-size:11px;font-weight:700;color:#8a93a6;padding:4px 10px;border-radius:8px}
+.week.w4 .mini .mtab span.on{color:#0f8a5f;background:#e7f4ee}}
+@media(max-width:760px){.week.w4 .mini .mtab{display:none}}
