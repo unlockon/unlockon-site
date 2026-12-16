@@ -535,3 +535,4 @@ h1,h2,h3,.pmsg{text-wrap:balance}
 .kj{padding-bottom:72px!important}@media(max-width:760px){.kj{padding-bottom:48px!important}}
 /* 経営管理：オレンジをやめ、青＋水色に（12/16） */
 :root{--orange:#2E8BD6}
+@media (max-width:600px){.v1 .g2>div:last-child{flex-direction:column!important}}
