@@ -1029,3 +1029,11 @@ h2{margin-bottom:32px}
 .orbit .tl.ob svg{stroke-width:3.6!important;padding:12px}
 .hub.ohub{background-image:linear-gradient(#fff,#fff),linear-gradient(#D7263D,#D7263D)}
 @media(max-width:760px){.orbit .tl.ob svg{padding:9px;stroke-width:3.4!important}}
+/* LP内のアプリ画面はアプリと同じ緑（#0f8a5f）に */
+.phone.app,.week .mini{--r:#0f8a5f;--rt:#e7f4ee}
+.phone.app .ap-tab span.on{color:#0f8a5f;background:#e7f4ee}
+.phone.app .me{background:#e7f4ee!important;color:#111!important}
+.phone.app .tiles .rd b,.phone.app .rec .st.late,.phone.app .rec li em.st.late,.fv .phone.app .ai li:nth-child(3) em{color:#D7263D}
+.phone.app .nx{border-left-color:#0f8a5f}
+.phone.app .me{box-shadow:0 2px 6px rgba(15,138,95,.18)!important}
+.phone.app i.ok,.week .mini i.ok{background:#e7f4ee!important;color:#0f8a5f!important}
