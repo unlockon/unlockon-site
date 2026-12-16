@@ -1329,3 +1329,4 @@ h2.nw2 span{white-space:nowrap}
 @media(min-width:761px) and (max-width:1080px){.fv .in{grid-template-columns:minmax(0,1fr) 300px!important;gap:24px!important}}
 @media(max-width:760px){.fv .fvcut{font-size:min(13px,3.3vw)!important;padding:10px 6px!important;gap:3px!important}.fv .fvcut b{font-size:min(24px,5.9vw)!important}}
 .phone .tiles span{padding:6px 2px!important;line-height:1.2!important;aspect-ratio:auto!important}.phone .tiles span b{font-size:20px!important;line-height:1.1!important}
+.week>li>b{color:#D7263D!important}
