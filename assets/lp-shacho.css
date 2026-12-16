@@ -1055,3 +1055,34 @@ h2{margin-bottom:32px}
 .kh~.ai .nw{white-space:nowrap}
 @media(max-width:860px){.apps{grid-template-columns:1fr;gap:48px}.apcol .phone{max-width:300px}}
 .apcol h3 span{font-size:16px!important;padding:5px 22px!important;background:#0f8a5f!important;border-radius:99px;letter-spacing:.04em}
+/* 文字を全体に大きく（12/16 植田さん「字が多いから大きく」） */
+.faq details p{font-size:16.5px!important;line-height:1.85}
+.faq summary{font-size:17px!important}
+.apcol>p{font-size:16px!important;line-height:1.75}
+.apx p{font-size:16px!important}
+.flow p,.safe,.flow p.safe{font-size:16px!important}
+.price li{font-size:16px!important}
+.price li span{font-size:14px!important}
+#funcs .g small{font-size:14px!important}
+#funcs .g li b{font-size:17px!important}
+.week p{font-size:16px!important}.week b{font-size:18px!important}
+.fit p.say{font-size:16px!important}.fit p.sit{font-size:15px!important}.fit small{font-size:14px!important}
+.diff td,.diff th{font-size:15.5px!important}
+.olead{font-size:16px!important}.olead small{font-size:14px!important}
+.how small{font-size:14px!important}
+.dlead,.fit p.tgt,.fnote{font-size:16px!important}
+.cutnote{font-size:11px!important}
+@media(max-width:760px){
+ .faq details p{font-size:16px!important}.faq summary{font-size:16px!important}
+ .week p,.flow p,.change li{font-size:15px!important}
+ .diff td,.diff th{font-size:13px!important}
+ .fit p.say{font-size:15.5px!important}.fit small{font-size:13px!important}
+ #funcs .g small{font-size:13.5px!important}
+}
+#price li{font-size:16px!important}#price li span{font-size:14px!important}
+#diff td,#diff th{font-size:15.5px!important}
+#fit p.say{font-size:16px!important}#fit p.sit{font-size:15px!important}#fit small{font-size:14px!important}#fit p.tgt{font-size:16px!important}
+#funcs .gh{font-size:14px!important}#funcs li{font-size:15px}
+@media(max-width:760px){#diff td,#diff th{font-size:13px!important}#fit p.say{font-size:15.5px!important}#fit small{font-size:13px!important}}
+.apcol h3{font-size:21px!important;white-space:nowrap}
+@media(max-width:760px){.apcol h3{font-size:21px!important}}
