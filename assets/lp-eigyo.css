@@ -693,3 +693,6 @@ mark.tbc{background:#FFE14D;color:#16181D;padding:0 3px;border-radius:3px}
 .fvwin .fvflow .dl{min-width:18px;margin-top:34px}
 .fvwin .fvflow{max-width:none;width:100%}
 .fvwin .sample{text-align:center}
+.fv{background:linear-gradient(135deg,#FFFFFF 0%,#F1EEFD 50%,#D3C9F7 100%)}
+.fv:before{display:none}
+.fv{background:radial-gradient(640px 640px at 88% -10%,rgba(90,63,214,.16) 0%,rgba(90,63,214,0) 70%),linear-gradient(180deg,#EEEAFC 0%,#FFFFFF 100%)}

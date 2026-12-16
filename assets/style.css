@@ -469,3 +469,10 @@ ul,ol{list-style:none}
 .hero-jp{font-family:"Noto Sans JP",system-ui,sans-serif!important;font-size:44px;line-height:1.35;font-weight:900;letter-spacing:.01em}
 .hero-body{font-size:17px}
 @media (max-width:640px){.hero-jp{font-size:30px}}
+/* 12/16 シリーズ共通グラデ：135度・白→淡→中（社長AI LPと同じ付け方） */
+.hero{background:linear-gradient(135deg,#FFFFFF 0%,#EEF3FA 50%,#C9D8EE 100%)!important}
+.hero::before,.hero::after{display:none!important}
+/* 12/16 シリーズ共通グラデ（決定）：上から淡いサービス色→白＋右上に光 */
+.hero{background:radial-gradient(640px 640px at 88% -10%,rgba(30,53,96,.16) 0%,rgba(30,53,96,0) 70%),linear-gradient(180deg,#E8EEF7 0%,#FFFFFF 100%)!important}
+/* 12/16 HPは背景色なし（白）。色は各サービスLPに任せる */
+.hero{background:#FFFFFF!important;border-bottom:1px solid #E5E9F0}
