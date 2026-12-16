@@ -720,6 +720,24 @@ section:has(.prof),#diag{background:#fff!important}
 .dg-cta{text-align:center;margin-top:36px}
 .dg-cta .btn{display:inline-block;background:#E0701F!important;background-image:none!important;color:#fff!important;font-size:17px;font-weight:900;padding:18px 40px;border-radius:999px;box-shadow:0 10px 24px rgba(224,112,31,.3);text-decoration:none}
 @media(max-width:760px){.dg-cta .btn{font-size:15px;padding:16px 24px}.diag .steps p br{display:none}}
+/* 考え方：スマホ最適化（12/16） */
+@media(max-width:760px){
+#approach .lead{font-size:14px}
+#approach .funnel{display:grid!important;grid-template-columns:1fr!important;gap:4px!important;margin-top:20px!important;counter-reset:fn}
+#approach .funnel>div{counter-increment:fn;display:flex!important;align-items:center;justify-content:space-between;gap:10px;padding:9px 14px!important;margin:0!important;min-height:0!important;height:auto!important;background:#fff!important;border:1px solid #CFE6E4;border-radius:10px;clip-path:none!important;font-size:14.5px!important;font-weight:900;color:#0B2E33!important;text-align:left!important}
+#approach .funnel>div:before{content:counter(fn);flex:none;width:22px;height:22px;border-radius:50%;background:#E4F3F2;color:#0E8C8A;font-size:12px;font-weight:900;display:grid;place-items:center;font-family:Montserrat,sans-serif}
+#approach .funnel>div small{margin:0 0 0 auto!important;font-size:12px!important;font-weight:700;color:#5B6B6E!important;display:inline!important}
+#approach .funnel>div.k{background:#0B2E33!important;color:#fff!important;border-color:#0B2E33}
+#approach .funnel>div.k small{color:#9FE0D9!important}
+#approach .funnel>div.k:before{background:#E0701F;color:#fff}
+#approach .funnel>div:after{display:none!important}
+#approach .pts{gap:8px!important;margin-top:20px!important}
+#approach .pts>div{display:grid;grid-template-columns:auto 1fr;column-gap:10px;align-items:center;padding:14px 16px!important}
+#approach .pts .n{font-size:18px!important;color:#E0701F!important;margin:0!important}
+#approach .pts b{margin:0!important;font-size:15.5px!important;white-space:normal}
+#approach .pts p{grid-column:1/-1;margin-top:6px!important;font-size:13px!important;line-height:1.6}
+#approach .note{font-size:11.5px}
+}
 </style>
 <script src="../assets/analytics.js?v=20261205a" defer></script>
 <script type="application/ld+json">
