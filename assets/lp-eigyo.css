@@ -765,3 +765,18 @@ html body .hdr a.tb,html body .hdr nav a.tb{color:#fff!important}
 /* SP最適化 12/16 */
 h1,h2,h3,.pmsg{text-wrap:balance}
 @media(max-width:860px){.sbar{background:rgba(255,255,255,.96)!important;box-shadow:0 -4px 16px rgba(0,0,0,.08)}.sbar a{background:#5A3FD6!important;color:#fff!important}}
+/* 紫を薄く（12/16 植田さん「色が濃ゆい」→「数字で回す」箱を参考に：薄紫地＋紫の枠＋白カード） */
+.reveal,.aft{background:var(--vs)!important;border:2px solid #5A3FD6;color:#16181D!important;box-shadow:none!important}
+.reveal .rq,.r3 small,.aft li small{color:#5A3FD6!important}
+.reveal .rs{color:#23262e!important}
+.reveal .ra em,.r3 b,.aft .bt span,.aft li b{color:#5A3FD6!important}
+.r3 div,.aft li{background:#fff!important;border:1px solid #D5CDF5!important;color:#16181D}
+.r3 span{color:#3b3f4a!important}
+.aft li:before{background:#5A3FD6!important;color:#fff!important}
+.st3 div.on{background:var(--vs)!important;color:var(--ink)!important;border:2px solid var(--v)!important}
+.st3 div.on small{color:var(--v)!important}.st3 div.on p{color:#3b3f4a!important}
+.st3 div.on .tm{background:var(--v)!important;color:#fff!important}
+.st3 p{text-wrap:pretty}
+.fin{background:linear-gradient(135deg,#7A69E3 0%,#6A55DC 100%)!important}
+.ft{background:#5544B8!important}
+.osr{background:linear-gradient(135deg,#7A69E3,#6A55DC)!important}
