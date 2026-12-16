@@ -665,3 +665,21 @@ mark.tbc{background:#FFE14D;color:#16181D;padding:0 3px;border-radius:3px}
 
 /* 12/16 FVのサービス名札 */
 .svl{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin:0 0 18px;font-weight:700;font-size:17px;line-height:1.4}.svl span{padding:5px 14px;border-radius:6px;font-weight:900;font-size:18px;letter-spacing:.05em}@media(max-width:640px){.svl{font-size:13px;gap:8px;margin-bottom:14px}.svl span{font-size:14px;padding:4px 10px}}.svl{color:#fff}.svl span{background:#FFD24A;color:#241653}
+/* 12/16 FVを薄い紫グラデ＋濃い文字に（集客運用LPと同じ考え方の紫版） */
+.hdr{background:rgba(255,255,255,.96);color:#241653;border-bottom:1px solid #ECE8F8}
+.hdr nav a{color:#3d3760}.hdr nav a:hover{color:#5A3FD6}
+.brand span{color:#8a84a3}
+.fv{background:linear-gradient(180deg,#F3F0FC 0%,#FFFFFF 100%);color:#241653}
+.fv:before{background:radial-gradient(circle,rgba(143,123,255,.28) 0%,rgba(143,123,255,0) 68%)}
+.fv .q{color:#241653}
+.fv h1{color:#1E1446}.fv h1 em{color:#5A3FD6}
+.fv .lead{color:#4a4566}
+.for{background:#fff;color:#3B2A99;border:1px solid #D9D2F5;box-shadow:0 2px 8px rgba(90,63,214,.08)}
+.svl{color:#241653}.svl span{background:#5A3FD6;color:#fff}
+.fvflow .ic{background:#5A3FD6;border-color:#5A3FD6}
+.fvflow .ic.os{background:var(--y);border-color:var(--y)}
+.fvflow .fi p{color:#241653}
+.fvflow .dl{border-top-color:rgba(90,63,214,.45)}
+.fv .note,.fvwin .sample,.fvwin .note{color:#6b6685}
+.fv .tl2 a{color:#5A3FD6}
+.dz{box-shadow:0 18px 50px rgba(90,63,214,.18)}
