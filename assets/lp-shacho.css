@@ -1004,3 +1004,4 @@ h2{margin-bottom:32px}
 .apcol h3{white-space:nowrap;font-size:clamp(15px,1.6vw,18px)}
 /* #what 中央寄せ */
 #what .in{text-align:center}
+#what .kick{justify-content:center}
