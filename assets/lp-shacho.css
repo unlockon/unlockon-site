@@ -1237,3 +1237,5 @@ em.ym{color:inherit!important;font-style:normal;background:linear-gradient(trans
 /* 12/16 4画面の見出しの要点を赤に（植田さん「色付けたがいい」） */
 h3 em.rd{color:inherit;font-style:normal}
 #app h3{color:#D7263D!important}
+/* 12/16 「知らせる」グループを紺からオレンジ系に（植田さん） */
+.g.c3{--gc:#E07A2E!important;--gt:#FDF0E5!important}
