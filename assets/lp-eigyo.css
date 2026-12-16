@@ -781,3 +781,18 @@ h1,h2,h3,.pmsg{text-wrap:balance}
 .ft{background:#5544B8!important}
 .osr{background:linear-gradient(135deg,#7A69E3,#6A55DC)!important}
 .r3 b{font-weight:900!important}.r3 small{font-weight:900!important}
+/* 「AUTON営業管理とは？」文字を大きく・色を足す（12/16） */
+.reveal .rq{font-size:19px!important;font-weight:900!important}
+.reveal .ra{font-size:44px!important}
+.reveal .ra em{background:linear-gradient(transparent 64%,#FFD24A 64%)}
+.reveal .rs{font-size:18px!important}
+.r3 div{padding:20px 14px!important;border-top:5px solid #5A3FD6!important}
+.r3 small{display:inline-block!important;background:#5A3FD6;color:#fff!important;border-radius:999px;padding:3px 14px;font-size:14px!important}
+.r3 b{font-size:23px!important;color:#16181D!important;margin-top:10px!important}
+.r3 b em,.r3 b .k{color:#5A3FD6}
+.r3 span{font-size:16px!important;line-height:1.7!important}
+@media(max-width:760px){.reveal .rq{font-size:15px!important}.reveal .ra{font-size:24px!important}.reveal .rs{font-size:14.5px!important}.r3 b{font-size:19px!important}.r3 span{font-size:14.5px!important}.r3 small{font-size:12.5px!important}}
+.r3 b{white-space:nowrap;font-size:22px!important}
+.r3 div:nth-child(2){border-top-color:#3A7BD5!important}.r3 div:nth-child(2) small{background:#3A7BD5}
+.r3 div:nth-child(3){border-top-color:#E8A317!important}.r3 div:nth-child(3) small{background:#E8A317;color:#16181D!important}
+@media(max-width:760px){.r3 b{font-size:19px!important}}
