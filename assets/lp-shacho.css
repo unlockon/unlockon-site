@@ -1167,3 +1167,6 @@ ol.flow li>p{grid-column:1/-1;margin:0!important;font-size:15px!important;line-h
 .apcol{display:flex;flex-direction:column}
 .apcol h3{order:1}.apcol>p{order:2;margin-bottom:16px!important}.apcol .phone{order:3;margin:0 auto!important}
 .apcol>*:not(h3):not(p):not(.phone){order:4}
+@media(max-width:760px){.fv .label{flex-wrap:nowrap;font-size:15px!important;gap:10px}.fv .label span{white-space:nowrap;flex:none;font-size:17px!important;padding:5px 12px!important}}
+@media(max-width:380px){.fv .label{font-size:13.5px!important}.fv .label span{font-size:15px!important}}
+@media(max-width:760px){.fv .label{flex-direction:column;align-items:flex-start;gap:8px;font-size:17px!important;white-space:nowrap}}
