@@ -1259,3 +1259,15 @@ h3 em.rd{color:inherit;font-style:normal}
 #funcs .g ul li .cut{position:absolute;right:14px;top:50%;transform:translateY(-50%);margin:0!important;white-space:nowrap;font-size:11.5px!important;padding:3px 9px!important;border-radius:999px}
 #funcs .g ul li small{font-size:12.5px!important;line-height:1.5}
 }
+/* 12/16 4画面：文字を折らない・高さをそろえる（植田さん） */
+@media(min-width:761px){
+.week .mini i,.week .mini em,.week .mini li b,.week .mini dt,.week .mini dd,.week .mini .chips i{white-space:nowrap!important}
+.week .mini .hd{display:flex!important;align-items:flex-start;gap:8px;font-size:14px!important;line-height:1.45!important}
+.week .mini .hd i{flex:none}
+.week .mini li b{font-size:14px!important}
+.week .mini li b small{display:block;white-space:nowrap}
+.week .mini ul li{display:flex!important;align-items:center;gap:6px}
+.week .mini ul li em{margin-left:auto;flex:none}
+}
+@media(min-width:761px){.week.w4 .mini{height:350px!important;min-height:0!important;flex:none!important}}
+@media(min-width:761px){.week .mini .hd{font-size:13px!important;white-space:nowrap}.week .mini .hd:has(i.q){white-space:normal}.week .mini ul li{white-space:nowrap;font-size:12px}}
