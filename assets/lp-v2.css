@@ -542,3 +542,4 @@ h1,h2,h3,.pmsg{text-wrap:balance}
 #what{--orange:#3A9BE0}
 .fvlead{font-weight:700!important;color:#1E3560!important}
 .hook{align-items:center!important;justify-content:center;line-height:1.2}.hook b{line-height:1.1}
+.nay .pa{font-size:16px!important;font-weight:900!important}@media(max-width:760px){.nay .pa{font-size:14.5px!important}}
