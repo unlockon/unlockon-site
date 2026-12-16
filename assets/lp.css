@@ -484,3 +484,6 @@
 @media(min-width:1081px){.fv .g2{max-width:1120px!important;padding-left:34px!important;padding-right:34px!important;box-sizing:border-box!important;margin-left:auto!important;margin-right:auto!important;grid-template-columns:minmax(0,1fr) 560px!important;gap:24px!important}.hdr .in{max-width:1120px!important;padding-left:24px!important;padding-right:24px!important;box-sizing:border-box!important;margin-left:auto!important;margin-right:auto!important}}
 @media(min-width:1081px){.fv .g2{align-items:start!important}}
 @media(min-width:1081px){.fv .fvcta{flex-wrap:nowrap!important;gap:10px!important}.fv .fvcta a{white-space:nowrap;padding-left:20px!important;padding-right:20px!important}}
+/* 12/16 ヘッダーのサービス名を色の札に */
+.hdr .hm b{background:#2563A8;color:#fff!important;padding:4px 12px!important;border-radius:6px!important;letter-spacing:.04em;line-height:1.5!important;display:inline-block}
+.hdr .hm b{font-size:16px!important;font-weight:900!important}

@@ -740,3 +740,6 @@ mark.tbc{background:#FFE14D;color:#16181D;padding:0 3px;border-radius:3px}
 .fv h1 + p{font-size:17px!important;font-weight:500!important;line-height:1.85!important}
 .hdr nav a{font-size:14px!important;font-weight:500!important}
 @media(max-width:760px){.fv h1{font-size:30px}}
+/* 12/16 ヘッダーのサービス名を色の札に */
+.hdr .brand b{background:#5A3FD6;color:#fff!important;padding:4px 12px!important;border-radius:6px!important;letter-spacing:.04em;line-height:1.5!important;display:inline-block}
+.hdr .brand b{font-size:16px!important;font-weight:900!important}
