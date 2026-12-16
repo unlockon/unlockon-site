@@ -722,3 +722,5 @@ mark.tbc{background:#FFE14D;color:#16181D;padding:0 3px;border-radius:3px}
 .svl{line-height:1.8!important}.svl span{line-height:1.8!important}
 /* 12/16 札を1行に（社長AIと同じ大きさのまま） */
 @media(min-width:1081px){.fv .in,.hdr .in{max-width:1180px}.svl{flex-wrap:nowrap;white-space:nowrap}}
+/* 12/16 スマホの札は社長AIと同じ2段 */
+@media(max-width:760px){.svl{flex-direction:column!important;align-items:flex-start!important;gap:8px!important;font-size:17px!important;white-space:nowrap}.svl span{font-size:17px!important;padding:5px 12px!important}}
