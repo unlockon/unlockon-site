@@ -665,6 +665,25 @@ section:has(.pgrp),#target,#report,section:has(.prof),#faq{background:#E4F3F2!im
 #faq details{background:#fff}
 .rk strong,.eq2 b{font-weight:700!important;letter-spacing:0}.rk strong small{font-weight:700}
 .hero h1 em{color:#E0701F!important;background:none!important;-webkit-text-fill-color:#E0701F!important}
+/* 悩み：グループごとのパネル＋チェック行に（12/16） */
+.pgrp>div{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 6px 20px rgba(11,46,51,.07)}
+.pgrp h3{margin:0!important;padding:14px 20px;font-size:16px!important;font-weight:900;color:#fff!important;background:#0E8C8A}
+.pgrp .run h3{background:#0B2E33}
+.pgrp h3 span{background:#fff!important;background-image:none!important;color:#0E8C8A!important;font-weight:900}
+.pgrp .run h3 span{color:#0B2E33!important}
+.pgrp .probs{gap:0!important;padding:6px 20px 10px}
+.pgrp .probs>div{background:none!important;border:0!important;box-shadow:none!important;border-radius:0!important;padding:16px 0 16px 34px!important;border-bottom:1px dashed #D3E6E4!important}
+.pgrp .new .probs>div:last-child,.pgrp .run .probs>div:nth-last-child(-n+2){border-bottom:0!important}
+.pgrp .run .probs{column-gap:28px!important}
+.pgrp .probs>div::before{left:0!important;top:19px!important;width:20px!important;height:20px!important;border-radius:5px;background:#FDEEE3!important;border:2px solid #E0701F}
+.pgrp .probs>div::after{content:"";position:absolute;left:6px;top:24px;width:9px;height:5px;border-left:2.5px solid #E0701F;border-bottom:2.5px solid #E0701F;transform:rotate(-45deg)}
+.pgrp .probs b{color:#0B2E33!important;font-size:16.5px!important;line-height:1.5}
+.pgrp .probs p{font-size:13.5px!important;color:#3F5559!important;margin-top:4px!important}
+@media(max-width:760px){.pgrp .run .probs>div:nth-last-child(2){border-bottom:1px dashed #D3E6E4!important}.pgrp .probs b br{display:none}}
+.pgrp h3{flex-direction:column;align-items:flex-start!important;gap:6px!important;white-space:nowrap}
+.pgrp h3 span{white-space:nowrap}
+.pgrp>div{display:flex;flex-direction:column}.pgrp>div>h3{min-height:84px;justify-content:center}
+.pts b{white-space:nowrap;font-size:17px!important}@media(max-width:760px){.pts b{white-space:normal}}
 </style>
 <script src="../assets/analytics.js?v=20261205a" defer></script>
 <script type="application/ld+json">
@@ -892,9 +911,9 @@ section:has(.pgrp),#target,#report,section:has(.prof),#faq{background:#E4F3F2!im
     </div>
     <div class="fscope"><span>当社が設計・改善する範囲</span><span>御社の営業（立ち上げ支援はオプション）</span></div>
     <div class="pts">
-      <div><div class="n">01</div><b>売り込まずに<br>反応が取れる</b><p>相談・資料請求より心理的なハードルが低く、検討初期の層にも届く入口をつくります。</p></div>
-      <div><div class="n">02</div><b>獲得した時点で<br>見込み度が分かる</b><p>年収帯・年齢・検討時期などを設問に組み込み、欲しい顧客かどうかを申込み時点で判別します。</p></div>
-      <div><div class="n">03</div><b>テーマで<br>集まる層を選べる</b><p>診断のテーマそのものがターゲティングになります。結果はLINEで届け、そのまま追客につなげます。</p></div>
+      <div><div class="n">01</div><b>売り込まずに反応が取れる</b><p>相談・資料請求より心理的なハードルが低く、検討初期の層にも届く入口をつくります。</p></div>
+      <div><div class="n">02</div><b>獲得した時点で見込み度が分かる</b><p>年収帯・年齢・検討時期などを設問に組み込み、欲しい顧客かどうかを申込み時点で判別します。</p></div>
+      <div><div class="n">03</div><b>テーマで集まる層を選べる</b><p>診断のテーマそのものがターゲティングになります。結果はLINEで届け、そのまま追客につなげます。</p></div>
     </div>
     <p class="note" style="margin-top:20px">※入口は診断に限りません。シミュレーション・無料相談・資料請求・セミナーなど、商材に合う入口を「何を広告するか」から設計します。</p>
   </div>
