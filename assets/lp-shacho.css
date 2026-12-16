@@ -1332,3 +1332,5 @@ h2.nw2 span{white-space:nowrap}
 .week>li>b{color:#D7263D!important}
 .fv .fvcut small.est{align-self:baseline!important;margin-left:0!important;font-size:12px!important}.fv .fvcut{justify-content:center!important}@media(max-width:760px){.fv .fvcut small.est{font-size:9px!important}}
 @media(max-width:760px){.fv .fvcut{font-size:min(13px,3.1vw)!important;padding:10px 14px!important}.fv .fvcut b{font-size:min(24px,5.4vw)!important}.fv .fvcut small.est{font-size:min(10px,2.3vw)!important}}
+.onep .ops{font-size:17px!important;line-height:1.6}
+.onep .ops{white-space:nowrap}
