@@ -1311,3 +1311,20 @@ html body *{font-feature-settings:normal!important}
 .phone .tiles span b{display:block;font-size:22px!important;line-height:1.15}
 @media(min-width:961px){#funcs .g li{padding-right:100px!important}#funcs .g li>b{font-size:16px!important;white-space:nowrap}#funcs .g li small{white-space:nowrap;font-size:12.5px!important}#funcs .g li .cut{right:12px!important}}
 @media(min-width:961px){#funcs .g li{padding-right:94px!important}#funcs .g li .cut{right:10px!important;font-size:11px!important;padding:3px 7px!important;letter-spacing:0!important}}
+.fv h1{white-space:nowrap}@media(max-width:760px){.fv h1{font-size:min(30px,6.6vw)!important}}
+/* 12/16 FV削減の帯：1行で見せる */
+.fv .fvcut{display:flex!important;flex-wrap:nowrap!important;justify-content:center!important;align-items:baseline!important;gap:8px!important;white-space:nowrap}
+.fv .fvcut>*{white-space:nowrap}
+.fv .fvcut small.est{flex-basis:auto!important;margin:0 0 0 2px!important;align-self:flex-start;font-size:11px!important}
+@media(max-width:1080px){.fv .fvcut{font-size:15px!important;padding:10px 14px!important;gap:6px!important}.fv .fvcut b{font-size:28px!important}}
+@media(max-width:760px){.fv .fvcut{font-size:min(14px,3.6vw)!important;padding:10px 8px!important;gap:4px!important}.fv .fvcut b{font-size:min(26px,6.4vw)!important}.fv .fvcut small.est{font-size:9px!important}}
+@media(min-width:761px) and (max-width:1080px){.fv h1{font-size:min(44px,3.7vw)!important}}
+/* 12/16 改行崩れ対策 */
+.onep .ops{font-size:19px!important;font-weight:900!important;color:var(--ink2)}
+.onep .ops em{font-style:normal;color:#D7263D}
+h2.nw2 span{white-space:nowrap}
+@media(min-width:761px) and (max-width:1080px){h2.nw2{font-size:min(44px,4.6vw)!important}}
+@media(max-width:760px){h2.nw2{font-size:min(26px,5.9vw)!important}.onep .ops{font-size:17px!important}}
+@media(max-width:760px){.fv .in{grid-template-columns:minmax(0,1fr)!important;padding-left:18px!important;padding-right:18px!important}.fv .copy{min-width:0}}
+@media(min-width:761px) and (max-width:1080px){.fv .in{grid-template-columns:minmax(0,1fr) 300px!important;gap:24px!important}}
+@media(max-width:760px){.fv .fvcut{font-size:min(13px,3.3vw)!important;padding:10px 6px!important;gap:3px!important}.fv .fvcut b{font-size:min(24px,5.9vw)!important}}
