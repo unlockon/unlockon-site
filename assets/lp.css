@@ -471,3 +471,4 @@
 /* 12/16 札の大きさを社長AI LPに合わせる */
 .svl{font-size:22px!important;gap:10px 16px!important;margin-bottom:14px!important;flex-wrap:wrap!important;white-space:normal!important}.svl span{font-size:24px!important;padding:6px 18px!important;border-radius:6px!important;letter-spacing:.05em!important;white-space:nowrap}
 @media(max-width:640px){.svl{font-size:15px!important;gap:8px 10px!important}.svl span{font-size:17px!important;padding:5px 12px!important}}
+.svl{line-height:1.8!important}.svl span{line-height:1.8!important}
