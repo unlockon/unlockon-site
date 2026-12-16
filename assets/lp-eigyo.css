@@ -726,3 +726,6 @@ mark.tbc{background:#FFE14D;color:#16181D;padding:0 3px;border-radius:3px}
 @media(max-width:760px){.svl{flex-direction:column!important;align-items:flex-start!important;gap:8px!important;font-size:17px!important;white-space:nowrap}.svl span{font-size:17px!important;padding:5px 12px!important}}
 /* 12/16 流れ図の丸を薄めに（植田さん「濃すぎ」） */
 .fvflow .ic:not(.os){background:#9D8CEB!important;border-color:#9D8CEB!important}
+/* 12/16 右側を経営管理と同じ560pxに */
+@media(min-width:1081px){.fv .in{grid-template-columns:minmax(0,1fr) minmax(0,560px)!important}}
+@media(min-width:1081px){.dz-body{padding:12px;gap:8px}.dz-ring{width:92px;height:92px}}

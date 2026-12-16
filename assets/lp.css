@@ -476,5 +476,5 @@
 @media(max-width:760px){.svl{flex-direction:column!important;align-items:flex-start!important;gap:8px!important;font-size:17px!important;white-space:nowrap}.svl span{font-size:17px!important;padding:5px 12px!important}}
 /* 12/16 流れ図の丸を背景（薄い青）と分ける */
 .kflow .ic:not(.on){background:#fff;border:2px solid rgba(37,99,168,.45);box-shadow:0 2px 8px rgba(30,53,96,.10)}
-/* 12/16 ダッシュボードを営業管理・集客運用と同じ580pxに */
-@media(min-width:1081px){.fv .g2{grid-template-columns:max-content minmax(0,580px)!important;gap:48px!important}}
+
+
