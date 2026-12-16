@@ -1271,3 +1271,6 @@ h3 em.rd{color:inherit;font-style:normal}
 }
 @media(min-width:761px){.week.w4 .mini{height:350px!important;min-height:0!important;flex:none!important}}
 @media(min-width:761px){.week .mini .hd{font-size:13px!important;white-space:nowrap}.week .mini .hd:has(i.q){white-space:normal}.week .mini ul li{white-space:nowrap;font-size:12px}}
+/* 12/16 ヘッダーのサービス名を色の札に（植田さん） */
+.hdr .brand b{background:#D7263D;color:#fff!important;padding:4px 12px!important;border-radius:6px!important;letter-spacing:.04em;line-height:1.5!important;display:inline-block}
+.hdr .brand b{font-size:16px!important;font-weight:900!important}
