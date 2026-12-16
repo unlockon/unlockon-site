@@ -1407,3 +1407,16 @@ html,body{overflow-x:clip}
 @media(max-width:860px){.incg{grid-template-columns:1fr;gap:10px}}
 .pbox .incg ul.inc li{font-size:14px!important;line-height:1.6!important;padding:3px 0 3px 20px!important;font-weight:500}.pbox .incg ul.inc li:before{font-size:13px!important}
 .pbox .inch{margin:18px 0 0;font-size:16px;font-weight:900;color:#14203a;text-align:center}.pbox .incg{margin-top:10px}
+@media(min-width:861px){
+.incg{grid-template-columns:1fr!important;gap:10px!important;max-width:880px;margin-left:auto!important;margin-right:auto!important}
+.incg>div{display:grid;grid-template-columns:150px 1fr;align-items:center;padding:14px 22px!important}
+.incg b{margin:0!important;font-size:15px!important}
+.pbox .incg ul.inc{display:flex;flex-wrap:wrap;gap:4px 22px}
+.pbox .incg ul.inc li{font-size:15px!important;white-space:nowrap}
+}
+.pbox .incg ul.inc li{white-space:nowrap}
+@media(max-width:860px){.pbox .incg ul.inc li{font-size:min(14px,3.7vw)!important}}
+@media(min-width:861px){.incg{width:100%;box-sizing:border-box}.incg>div{grid-template-columns:130px minmax(0,1fr)}.pbox .incg ul.inc{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 18px}}
+@media(min-width:861px){.pbox .incg ul.inc{display:block!important}}
+@media(max-width:760px){#week .week.w4 .mini ul li b,#week .week.w4 .mini li b{font-size:14px!important;white-space:nowrap!important}#week .week.w4 .mini ul li em,#week .week.w4 .mini li em{font-size:10.5px!important;padding:2px 7px!important;white-space:nowrap}}
+@media(max-width:380px){#week .week.w4 .mini ul li b,#week .week.w4 .mini li b{font-size:13px!important}}
