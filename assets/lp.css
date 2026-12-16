@@ -509,3 +509,4 @@ html body *{font-feature-settings:normal!important}
 .fv .fvcta .fb1{background:#2563A8!important;color:#fff!important;box-shadow:0 8px 20px rgba(37,99,168,.28)!important}
 .fv .fvcta .fb2{background:#fff!important;color:#2563A8!important;box-shadow:none!important}
 .hdr a.tb{background:#2563A8!important;color:#fff!important;box-shadow:none!important}
+@media(min-width:1081px){.fv .g2>div:last-child{align-self:center}}
