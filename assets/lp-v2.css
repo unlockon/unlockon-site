@@ -540,3 +540,5 @@ h1,h2,h3,.pmsg{text-wrap:balance}
 .nay .pa{color:#3A9BE0!important}
 .kflow .dl{border-top-color:rgba(58,155,224,.7)!important}
 #what{--orange:#3A9BE0}
+.fvlead{font-weight:700!important;color:#1E3560!important}
+.hook{align-items:center!important;justify-content:center;line-height:1.2}.hook b{line-height:1.1}

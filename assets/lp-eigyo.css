@@ -811,3 +811,4 @@ h1,h2,h3,.pmsg{text-wrap:balance}
 .cmp tbody th{text-align:center!important;padding-left:10px!important;padding-right:10px!important}
 @media(max-width:760px){.cmp tbody th{padding:10px 4px!important}}
 .r3 span{font-weight:700!important;color:#23262e!important}
+.fv .lead{font-weight:700!important;color:#2E2650!important}
