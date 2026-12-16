@@ -457,3 +457,7 @@
 .fv.v1 h1.h1{font-size:44px;line-height:1.35}
 .hdr .hm b{font-size:17px}
 @media (max-width:640px){.fv.v1 h1.h1{font-size:30px}}
+
+/* 12/16 FV左の共通型 */
+.hook{display:inline-flex;align-items:baseline;flex-wrap:wrap;gap:10px;margin:22px 0 0;padding:12px 24px;background:#fff;border-radius:999px;box-shadow:0 6px 20px rgba(30,40,80,.08);font-weight:700;font-size:16px;color:#3B4252}.hook b{font-size:34px;font-weight:900;line-height:1.1;letter-spacing:.01em}.hook small{font-size:12px;color:#7A8291;font-weight:500}@media(max-width:640px){.hook{padding:10px 16px;font-size:13px;gap:6px}.hook b{font-size:24px}}.fvlead{margin:16px 0 0;font-size:17px;font-weight:500;color:#3B4A66}
+.fvcta{margin-top:26px}
