@@ -1305,3 +1305,7 @@ html body *{font-feature-settings:normal!important}
 .phone .tiles span:nth-child(3){background:#24324f!important}
 .phone .ai .hd i,.phone .ai .nx,.phone .chips i,.phone .ai .hd{white-space:nowrap}
 .phone .ai .nx{font-size:11.5px!important}
+/* 今日のタイル：アプリと同じ形（横3等分・角丸14px） */
+.phone .tiles{display:grid!important;grid-template-columns:repeat(3,1fr)!important;gap:6px!important;padding:0!important;margin:4px 0 10px!important}
+.phone .tiles span{display:flex!important;flex-direction:column;justify-content:center;align-items:center;width:auto!important;height:auto!important;min-height:0!important;aspect-ratio:auto!important;padding:8px 4px!important;font-size:11px!important;font-weight:700!important;text-align:center;border-radius:12px!important}
+.phone .tiles span b{display:block;font-size:22px!important;line-height:1.15}
