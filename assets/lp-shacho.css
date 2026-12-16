@@ -1227,3 +1227,8 @@ ol.flow li>p{grid-column:1/-1;margin:0!important;font-size:15px!important;line-h
 .fv .in>.fvr{align-self:start!important}
 }
 @media(min-width:761px){.fv{padding-top:72px!important}}
+/* 12/16 字体・太さを経営管理LPにそろえる（説明文・メニュー） */
+.fv h1 + p{font-size:17px!important;font-weight:500!important;line-height:1.85!important}
+header nav a{font-size:14px!important;font-weight:500!important}
+/* 12/16 左右の余白を他LPと同じに（1120px・内側34px） */
+@media(min-width:1081px){.fv .in{max-width:1120px!important;padding-left:34px!important;padding-right:34px!important;box-sizing:border-box!important;margin-left:auto!important;margin-right:auto!important}}
