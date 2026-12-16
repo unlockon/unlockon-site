@@ -1054,3 +1054,4 @@ h2{margin-bottom:32px}
 .kh~.ai .chips i{white-space:nowrap;padding:5px 12px!important;font-size:11px!important;border-radius:8px!important;flex:none}
 .kh~.ai .nw{white-space:nowrap}
 @media(max-width:860px){.apps{grid-template-columns:1fr;gap:48px}.apcol .phone{max-width:300px}}
+.apcol h3 span{font-size:16px!important;padding:5px 22px!important;background:#0f8a5f!important;border-radius:99px;letter-spacing:.04em}
