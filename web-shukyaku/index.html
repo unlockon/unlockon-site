@@ -75,7 +75,7 @@ header .btn{padding:9px 18px;font-size:13.5px}
 .hero{background:var(--navy);color:#fff;padding:72px 0 88px;position:relative;overflow:hidden}
 .hero::before{content:"";position:absolute;right:-220px;top:-260px;width:720px;height:720px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.07),rgba(255,255,255,0) 62%)}
 .hero::after{content:"";position:absolute;left:-200px;bottom:-320px;width:640px;height:640px;border-radius:50%;background:radial-gradient(circle,rgba(34,184,207,.18),rgba(232,121,47,0) 62%)}
-.hero .in{position:relative;z-index:1;display:grid;grid-template-columns:1.12fr .88fr;gap:56px;align-items:center}
+.hero .in{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,580px);gap:56px;align-items:center}
 .hero .eyebrow{color:#7FE6DA}
 .hero h1{font-size:clamp(30px,4.6vw,50px);line-height:1.38;font-weight:900;margin-top:22px;letter-spacing:.01em}
 .hero h1 em{font-style:normal;color:#4FE3D2}
@@ -428,6 +428,40 @@ header nav a{color:#2b4a4e} header nav a:hover{color:#0E9C99}
 .hero{background:radial-gradient(640px 640px at 88% -10%,rgba(14,140,138,.16) 0%,rgba(14,140,138,0) 70%),linear-gradient(180deg,#E3F4F3 0%,#FFFFFF 100%)!important}
 .hook{display:inline-flex;align-items:baseline;flex-wrap:wrap;gap:10px;margin:22px 0 0;padding:12px 24px;background:#fff;border-radius:999px;box-shadow:0 6px 20px rgba(30,40,80,.08);font-weight:700;font-size:16px;color:#3B4252}.hook b{font-size:34px;font-weight:900;line-height:1.1;letter-spacing:.01em}.hook small{font-size:12px;color:#7A8291;font-weight:500}@media(max-width:640px){.hook{padding:10px 16px;font-size:13px;gap:6px}.hook b{font-size:24px}}
 .hero .cta-row{margin-top:26px}
+.cdz2{max-width:580px;margin-left:auto}
+.c2-body{padding:14px;display:grid;grid-template-columns:1fr 1.15fr;gap:10px}
+.c2-hero{display:flex;align-items:center;gap:14px}
+.c2-ring{position:relative;width:96px;height:96px;flex:none}.c2-ring svg{width:100%;height:100%}
+.c2-ring div{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1}
+.c2-ring b{font-family:Montserrat,sans-serif;font-size:24px;font-weight:800;color:#0B2E33}.c2-ring b small{font-size:12px}.c2-ring span{font-size:10px;color:#55666A;margin-top:4px}
+.c2-lb{margin:0;font-size:11px;font-weight:700;color:#55666A}
+.c2-big{margin:2px 0 0;font-family:Montserrat,sans-serif;font-size:30px;font-weight:800;color:#0B2E33;line-height:1.1}.c2-big small{font-family:"Noto Sans JP",sans-serif;font-size:13px;margin-left:2px}
+.c2-sub{margin:2px 0 0;font-size:11px;color:#55666A}
+.c2-gap{display:inline-block;margin:6px 0 0;font-size:11px;font-weight:700;color:#7A5A00;background:#FFF4D6;padding:3px 8px;border-radius:6px}.c2-gap b{font-size:13px}
+.c2-chart{position:relative;border:1px solid #E3ECEC;border-radius:10px;padding:8px 10px;background:#FAFCFC}
+.c2-ch{display:flex;justify-content:space-between;font-size:11px;font-weight:700;color:#0B2E33}
+.c2-lg{font-weight:500;color:#55666A;display:flex;align-items:center;gap:4px}.c2-lg i{display:inline-block;width:12px;height:2px;margin-left:6px}.c2-lg .a{background:#0E8C8A}.c2-lg .t{background:#E0701F}
+.c2-chart svg{display:block;width:100%;height:96px;margin-top:4px}
+.c2-now{position:absolute;right:12%;top:62px;font-size:10px;font-weight:700;background:#0B2E33;color:#fff;border-radius:4px;padding:1px 5px}
+.c2-k3{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.c2-k3 div{border:1px solid #E3ECEC;border-radius:10px;padding:9px 12px;line-height:1.25}
+.c2-k3 p{margin:0;font-size:11px;font-weight:700;color:#55666A}
+.c2-k3 b{display:block;margin-top:4px;font-family:Montserrat,sans-serif;font-size:20px;font-weight:800;color:#0B2E33}.c2-k3 b small{font-family:"Noto Sans JP",sans-serif;font-size:11px;margin-left:2px}
+.c2-k3 em{display:block;margin-top:4px;font-style:normal;font-size:10.5px;font-weight:700;color:#0E8C8A}
+.c2-2{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.c2-pn{border:1px solid #E3ECEC;border-radius:10px;padding:10px 12px;background:#FAFCFC}
+.c2-h{margin:0 0 6px;font-size:11.5px;font-weight:700;color:#0B2E33;display:flex;justify-content:space-between}.c2-h span{color:#0E8C8A;font-size:10.5px}
+.c2-br{display:grid;grid-template-columns:48px 1fr 36px;align-items:center;gap:6px;font-size:11px;margin:7px 0}
+.c2-br span{color:#55666A}.c2-br i{display:block;height:7px;border-radius:4px;background:#E3ECEC;overflow:hidden}.c2-br u{display:block;height:100%;border-radius:4px;background:linear-gradient(90deg,#0E9C99,#22B8CF);max-width:100%}
+.c2-br b{text-align:right;font-family:Montserrat,sans-serif;font-size:11px;color:#0B2E33}
+.c2-br.bad u{background:#E0505A}.c2-br.bad b{color:#D7263D}
+.c2-td{display:flex;align-items:center;gap:7px;font-size:11px;font-weight:700;color:#0B2E33;padding:5px 0;border-bottom:1px solid #EEF3F3}
+.c2-td i{width:11px;height:11px;border:1.5px solid #9DB3B5;border-radius:3px;flex:none}
+.c2-td span{flex:1}.c2-td em{font-style:normal;font-size:10px;padding:1px 6px;border-radius:4px;background:#EEF3F3;color:#55666A}
+.c2-td em.r{background:#FDEBED;color:#D7263D}.c2-td em.y{background:#FFF4D6;color:#7A5A00}
+.c2-td.dn{border:0;color:#9DB3B5;text-decoration:line-through}.c2-td.dn i{background:#0E8C8A;border-color:#0E8C8A}
+@media (max-width:640px){.c2-body{grid-template-columns:1fr}.c2-2{grid-template-columns:1fr}}
+@media (min-width:961px){header.top .in{max-width:1220px}.hero .in{max-width:1220px;gap:40px}.hero h1{font-size:42px!important}.svl{flex-wrap:nowrap;white-space:nowrap}.hero .cta-row{flex-wrap:nowrap}.hero .cta-row .btn{white-space:nowrap;padding:15px 22px;font-size:15px}}
 /* 12/16 FVのサービス名札 */
 .svl{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin:0 0 18px;font-weight:700;font-size:17px;line-height:1.4}.svl span{padding:5px 14px;border-radius:6px;font-weight:900;font-size:18px;letter-spacing:.05em}@media(max-width:640px){.svl{font-size:13px;gap:8px;margin-bottom:14px}.svl span{font-size:14px;padding:4px 10px}}.svl{color:#0B2E33}.svl span{background:#0E8C8A;color:#fff}
 </style>
@@ -564,7 +598,7 @@ header nav a{color:#2b4a4e} header nav a:hover{color:#0E9C99}
     <div>
       <p class="svl"><span>AUTON集客運用</span>WEB集客の企画・広告・LINE運用</p>
       <p class="for2">個人向け・高単価商材の会社さまへ</p>
-      <h1>欲しい顧客を、<br><em>適正なCPAで</em>獲得する。</h1>
+      <h1><span class="nw">欲しい顧客を、</span><br><span class="nw"><em>適正なCPAで</em>獲得する。</span></h1>
       
       <p class="sub"><span class="nw"><b>診断</b>で集めて、<b>LINE</b>で面談へ。</span><span class="nw">成約まで追って改善します。</span></p>
       <p class="hook">広告から成約まで<b style="color:#0E8C8A">1社で運用</b></p>
@@ -576,33 +610,35 @@ header nav a{color:#2b4a4e} header nav a:hover{color:#0E9C99}
       <p class="cta-note">30問・約5分・無料。結果はレポートでお届けします。</p>
           </div>
     <div class="fv-vis">
-      <div class="cdz" aria-label="集客ダッシュボードの見本">
-        <div class="cdz-top"><i></i><i></i><i></i><span class="cdz-ttl">集客ダッシュボード｜今月</span><span class="cdz-live"><b></b>毎朝7:00更新</span></div>
-        <div class="cdz-body">
-          <div class="cdz-k4">
-            <div><p>問い合わせ</p><b>64<small>件</small></b><em class="up">▲ 12件</em></div>
-            <div class="hl"><p>CPA</p><b>1.9<small>万円</small></b><em class="up">▼ 18%</em></div>
-            <div><p>面談</p><b>22<small>件</small></b><em class="up">▲ 5件</em></div>
-            <div><p>成約</p><b>5<small>件</small></b><em class="up">▲ 2件</em></div>
+      <div class="cdz cdz2" aria-label="広告運用管理画面の見本">
+        <div class="cdz-top"><i></i><i></i><i></i><span class="cdz-ttl">集客OS｜広告運用管理</span><span class="cdz-live"><b></b>毎朝7:00更新</span></div>
+        <div class="c2-body">
+          <div class="c2-hero">
+            <div class="c2-ring"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="50" fill="none" stroke="#E3F4F3" stroke-width="12"/><circle cx="60" cy="60" r="50" fill="none" stroke="#0E8C8A" stroke-width="12" stroke-linecap="round" stroke-dasharray="261.8 314.2" transform="rotate(-90 60 60)"/></svg><div><b>83<small>%</small></b><span>目標比</span></div></div>
+            <div class="c2-main"><p class="c2-lb">今月の成約 見込み</p><p class="c2-big">5<small>件</small></p><p class="c2-sub">目標 6件</p><p class="c2-gap">あと<b>1件</b>｜面談あと4件</p></div>
           </div>
-          <div class="cdz-row">
-            <div class="cdz-pn">
-              <p class="cdz-h">広告から成約まで</p>
-              <div class="cdz-fn">
-                <div><span>診断回答</span><i style="width:100%"></i><b>210</b></div>
-                <div><span>LINE登録</span><i style="width:61%"></i><b>128</b></div>
-                <div><span>予約</span><i style="width:30%"></i><b>64</b></div>
-                <div><span>面談</span><i style="width:16%"></i><b>22</b></div>
-                <div class="end"><span>成約</span><i style="width:7%"></i><b>5</b></div>
-              </div>
+          <div class="c2-chart"><div class="c2-ch"><span>CPAの推移</span><span class="c2-lg"><i class="a"></i>CPA<i class="t"></i>目標</span></div>
+            <svg viewBox="0 0 400 110" preserveAspectRatio="none"><defs><linearGradient id="c2a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0E8C8A" stop-opacity=".25"/><stop offset="1" stop-color="#0E8C8A" stop-opacity="0"/></linearGradient></defs><line x1="0" y1="72" x2="400" y2="72" stroke="#E0701F" stroke-width="1.6" stroke-dasharray="5 5"/><path d="M0 14 L70 24 L140 38 L210 50 L280 62 L350 76 L350 110 L0 110Z" fill="url(#c2a)"/><path d="M0 14 L70 24 L140 38 L210 50 L280 62 L350 76" fill="none" stroke="#0E8C8A" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="350" cy="76" r="5" fill="#fff" stroke="#0E8C8A" stroke-width="3"/></svg>
+            <span class="c2-now">1.9万円</span></div>
+          <div class="c2-k3">
+            <div><p>問い合わせ</p><b>64<small>件</small></b><em>▲ 12件</em></div>
+            <div><p>CPA</p><b>1.9<small>万円</small></b><em>▼ 18%</em></div>
+            <div><p>面談</p><b>22<small>件</small></b><em>▲ 5件</em></div>
+          </div>
+          <div class="c2-2">
+            <div class="c2-pn"><p class="c2-h">媒体別（目標CPA比）</p>
+              <div class="c2-br"><span>Meta</span><i><u style="width:92%"></u></i><b>92%</b></div>
+              <div class="c2-br"><span>Google</span><i><u style="width:78%"></u></i><b>78%</b></div>
+              <div class="c2-br"><span>Yahoo!</span><i><u style="width:64%"></u></i><b>64%</b></div>
+              <div class="c2-br bad"><span>TikTok</span><i><u style="width:132%"></u></i><b>132%</b></div>
             </div>
-            <div class="cdz-pn">
-              <p class="cdz-h">CPAの推移<small>（万円）</small></p>
-              <svg viewBox="0 0 200 110" preserveAspectRatio="none"><defs><linearGradient id="cdza" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0E8C8A" stop-opacity=".25"/><stop offset="1" stop-color="#0E8C8A" stop-opacity="0"/></linearGradient></defs><line x1="0" y1="70" x2="200" y2="70" stroke="#E0701F" stroke-width="1.2" stroke-dasharray="4 4"/><path d="M4 18 L42 26 L80 40 L118 52 L156 66 L196 78 L196 108 L4 108Z" fill="url(#cdza)"/><path d="M4 18 L42 26 L80 40 L118 52 L156 66 L196 78" fill="none" stroke="#0E8C8A" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="196" cy="78" r="4.5" fill="#fff" stroke="#0E8C8A" stroke-width="2.6"/></svg>
-              <p class="cdz-ax"><span>7月 3.4</span><span>目標 2.0</span><span>12月 1.9</span></p>
+            <div class="c2-pn"><p class="c2-h">今日のToDo<span>AI作成</span></p>
+              <div class="c2-td"><i></i><span>LINE3通目を予約案内に</span><em class="r">最優先</em></div>
+              <div class="c2-td"><i></i><span>TikTokの配信を止める</span><em class="y">要判断</em></div>
+              <div class="c2-td"><i></i><span>診断LPの見出しを差し替え</span><em>2日</em></div>
+              <div class="c2-td dn"><i></i><span>新しい広告を入稿</span></div>
             </div>
           </div>
-          <div class="cdz-ai"><span>AIの提案</span><p>予約で止まる人が多い。<b>LINEの3通目</b>を予約の案内に変えましょう。</p></div>
         </div>
       </div>
       <p class="cdz-cap">※画面は見本です。数字はすべて架空のサンプルです。</p>
