@@ -550,8 +550,8 @@ a{color:inherit}
 mark.tbc{background:#FFE14D;color:#16181D;padding:0 3px;border-radius:3px}
 .fin .tl2{margin:18px 0 0}.fv .note{font-size:13px;color:#c3c0d2}
 /* 11/30 配色：深紫×黄（墨の面を深紫に） */
-:root{--dp:#241653;--dph:#1E1446}
-.hdr{background:rgba(30,20,70,.96)}
+:root{--dp:#43358A;--dph:#3A2E7A}
+.hdr{background:rgba(67,53,138,.96)}
 .brand span{color:#b9b0e0}
 .fv{background:var(--dp)}
 .fv:before{background:radial-gradient(circle,rgba(140,110,255,.55) 0%,rgba(140,110,255,0) 68%)}
@@ -563,7 +563,7 @@ mark.tbc{background:#FFE14D;color:#16181D;padding:0 3px;border-radius:3px}
 .fvwin .win{border-color:#3a2d74}
 .sec.dk,.osr,.ft{background:var(--dp)}
 .ft{color:#bdb5dc}
-.sbar{background:rgba(30,20,70,.96)}
+.sbar{background:rgba(67,53,138,.96)}
 /* FV illustration flow (11/30) */
 .fvflow{display:flex;align-items:flex-start;margin:26px 0 28px;max-width:600px}
 .fvflow .fi{flex:none;width:84px;text-align:center}
@@ -662,3 +662,154 @@ mark.tbc{background:#FFE14D;color:#16181D;padding:0 3px;border-radius:3px}
 .dz-td em.r{background:#FDE7EA;color:#c42f45}
 .dz-td em.y{background:#FFF6D6;color:#8a6a00}
 .dz-td.dn span{color:#a39fbf}
+
+/* 12/16 FVのサービス名札 */
+.svl{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin:0 0 18px;font-weight:700;font-size:17px;line-height:1.4}.svl span{padding:5px 14px;border-radius:6px;font-weight:900;font-size:18px;letter-spacing:.05em}@media(max-width:640px){.svl{font-size:13px;gap:8px;margin-bottom:14px}.svl span{font-size:14px;padding:4px 10px}}.svl{color:#fff}.svl span{background:#FFD24A;color:#241653}
+/* 12/16 FVを薄い紫グラデ＋濃い文字に（集客運用LPと同じ考え方の紫版） */
+.hdr{background:rgba(255,255,255,.96);color:#241653;border-bottom:1px solid #ECE8F8}
+.hdr nav a{color:#3d3760}.hdr nav a:hover{color:#5A3FD6}
+.brand span{color:#8a84a3}
+.fv{background:linear-gradient(180deg,#F3F0FC 0%,#FFFFFF 100%);color:#241653}
+.fv:before{background:radial-gradient(circle,rgba(143,123,255,.28) 0%,rgba(143,123,255,0) 68%)}
+.fv .q{color:#241653}
+.fv h1{color:#1E1446}.fv h1 em{color:#5A3FD6}
+.fv .lead{color:#4a4566}
+.for{background:#fff;color:#3B2A99;border:1px solid #D9D2F5;box-shadow:0 2px 8px rgba(90,63,214,.08)}
+.svl{color:#241653}.svl span{background:#5A3FD6;color:#fff}
+.fvflow .ic{background:#5A3FD6;border-color:#5A3FD6}
+.fvflow .ic.os{background:var(--y);border-color:var(--y)}
+.fvflow .fi p{color:#241653}
+.fvflow .dl{border-top-color:rgba(90,63,214,.45)}
+.fv .note,.fvwin .sample,.fvwin .note{color:#6b6685}
+.fv .tl2 a{color:#5A3FD6}
+.dz{box-shadow:0 18px 50px rgba(90,63,214,.18)}
+.fv .btns{display:flex;flex-wrap:wrap;gap:12px}.btn-sod{background:#fff;color:#3B2A99;border:2px solid #5A3FD6}.btn-sod:hover{background:#F3F0FC}
+.fvwin .fvflow{margin:20px auto 0;justify-content:center}
+.fvwin .fvflow .fi p{color:#241653}
+/* 12/16 シリーズ共通のFV文字 */
+.fv h1{font-size:44px;line-height:1.35}.fv .lead{font-size:17px}
+@media (max-width:640px){.fv h1{font-size:30px}}
+.fv .btns{margin-top:28px}
+.fvwin .fvflow .dl{min-width:18px;margin-top:34px}
+.fvwin .fvflow{max-width:none;width:100%}
+.fvwin .sample{text-align:center}
+.fv{background:linear-gradient(135deg,#FFFFFF 0%,#F1EEFD 50%,#D3C9F7 100%)}
+.fv:before{display:none}
+.fv{background:radial-gradient(640px 640px at 88% -10%,rgba(90,63,214,.16) 0%,rgba(90,63,214,0) 70%),linear-gradient(180deg,#EEEAFC 0%,#FFFFFF 100%)}
+.fvchk{list-style:none;margin:22px 0 0;padding:16px 20px;background:rgba(255,255,255,.75);border:1px solid #E2DCF8;border-radius:12px;max-width:460px}
+.fvchk li{position:relative;padding-left:30px;margin:6px 0;font-size:16px;font-weight:700;color:#241653}
+.fvchk li:before{content:"";position:absolute;left:0;top:4px;width:20px;height:20px;border-radius:50%;background:#5A3FD6 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-6.5' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/20px no-repeat}
+.fvchk b{color:#5A3FD6}
+.fvchk-a{margin:14px 0 0;font-size:18px;font-weight:900;color:#241653}.fvchk-a em{font-style:normal;color:#5A3FD6}
+@media(max-width:640px){.fvchk li{font-size:14px}.fvchk-a{font-size:16px}}
+/* 12/16 ダッシュボードを横長に（経営管理・集客と同じ比率） */
+@media (min-width:961px){
+.fv .in{grid-template-columns:minmax(0,1fr) minmax(0,580px)}
+.fvwin{max-width:580px}
+.dz-body{display:grid;grid-template-columns:1fr 1.15fr;gap:10px}
+.dz-hero{grid-column:1}.dz-chart{grid-column:2}
+.dz-k3,.dz-2{grid-column:1 / -1}
+.dz-ring{width:96px;height:96px}
+}
+@media (min-width:961px){.fv .btns{flex-direction:row!important;flex-wrap:nowrap;align-items:center}.fv .btns .btn{width:auto!important;padding:16px 24px}}
+@media (min-width:961px){.fv .btns .btn{white-space:nowrap;flex:none;font-size:15px;padding:15px 22px}}
+
+/* 12/16 FV左の共通型 */
+.hook{display:inline-flex;align-items:baseline;flex-wrap:wrap;gap:10px;margin:22px 0 0;padding:12px 24px;background:#fff;border-radius:999px;box-shadow:0 6px 20px rgba(30,40,80,.08);font-weight:700;font-size:16px;color:#3B4252}.hook b{font-size:34px;font-weight:900;line-height:1.1;letter-spacing:.01em}.hook small{font-size:12px;color:#7A8291;font-weight:500}@media(max-width:640px){.hook{padding:10px 16px;font-size:13px;gap:6px}.hook b{font-size:24px}}
+/* 12/16 札の大きさを社長AI LPに合わせる */
+.svl{font-size:22px!important;gap:10px 16px!important;margin-bottom:14px!important;flex-wrap:wrap!important;white-space:normal!important}.svl span{font-size:24px!important;padding:6px 18px!important;border-radius:6px!important;letter-spacing:.05em!important;white-space:nowrap}
+@media(max-width:640px){.svl{font-size:15px!important;gap:8px 10px!important}.svl span{font-size:17px!important;padding:5px 12px!important}}
+.svl{line-height:1.8!important}.svl span{line-height:1.8!important}
+/* 12/16 札を1行に（社長AIと同じ大きさのまま） */
+@media(min-width:1081px){.fv .in,.hdr .in{max-width:1180px}.svl{flex-wrap:nowrap;white-space:nowrap}}
+/* 12/16 スマホの札は社長AIと同じ2段 */
+@media(max-width:760px){.svl{flex-direction:column!important;align-items:flex-start!important;gap:8px!important;font-size:17px!important;white-space:nowrap}.svl span{font-size:17px!important;padding:5px 12px!important}}
+/* 12/16 流れ図の丸を薄めに（植田さん「濃すぎ」） */
+.fvflow .ic:not(.os){background:#9D8CEB!important;border-color:#9D8CEB!important}
+/* 12/16 右側を経営管理と同じ560pxに */
+@media(min-width:1081px){.fv .in{grid-template-columns:minmax(0,1fr) minmax(0,560px)!important}}
+@media(min-width:1081px){.dz-body{padding:12px;gap:8px}.dz-ring{width:92px;height:92px}}
+/* 12/16 PCも札の説明を下に（植田さん「長い」） */
+@media(min-width:761px){.svl{flex-direction:column!important;align-items:flex-start!important;gap:10px!important;white-space:nowrap}}
+/* 12/16 左右の余白を社長AI LPに合わせる（1120px・内側34px） */
+@media(min-width:1081px){.fv .in{max-width:1120px!important;padding-left:34px!important;padding-right:34px!important;box-sizing:border-box!important;margin-left:auto!important;margin-right:auto!important;grid-template-columns:minmax(0,1fr) 560px!important;gap:24px!important}.hdr .in{max-width:1120px!important;padding-left:24px!important;padding-right:24px!important;box-sizing:border-box!important;margin-left:auto!important;margin-right:auto!important}}
+@media(min-width:1081px){.fv .in{align-items:start!important}}
+@media(min-width:1081px){.fv .in{margin-top:20px!important}}
+/* 12/16 字体・太さを経営管理LPにそろえる */
+.fv h1{font-size:44px;font-weight:900;letter-spacing:.01em;line-height:1.35}
+.fv h1 + p{font-size:17px!important;font-weight:500!important;line-height:1.85!important}
+.hdr nav a{font-size:14px!important;font-weight:500!important}
+@media(max-width:760px){.fv h1{font-size:30px}}
+/* 12/16 ヘッダーのサービス名を色の札に */
+.hdr .brand b{background:#5A3FD6;color:#fff!important;padding:4px 12px!important;border-radius:6px!important;letter-spacing:.04em;line-height:1.5!important;display:inline-block}
+.hdr .brand b{font-size:16px!important;font-weight:900!important}
+/* 12/16 ヘッダー：AUTONは紺・サービス名だけ色（植田さん決定） */
+.hdr .brand b{background:none!important;padding:0!important;color:#14203a!important;font-size:20px!important;font-weight:900!important;letter-spacing:.02em!important;border-radius:0!important}
+.hdr .brand b i.svc{font-style:normal;color:#5A3FD6}
+.hdr .brand b i.svc{all:unset;color:#5A3FD6}
+/* 12/16 字体の見え方を4本で統一とヘッダーの形 */
+html body{font-feature-settings:normal!important;-webkit-font-smoothing:antialiased!important;-moz-osx-font-smoothing:grayscale!important}
+html body *{font-feature-settings:normal!important}
+.hdr .in{min-height:72px}
+.hdr nav a{font-size:14px!important;font-weight:500!important;color:#1E2A3B!important}
+.hdr nav a.tb{color:#16181D!important;font-weight:700!important;border-radius:999px!important;padding:10px 22px!important}
+@media(min-width:761px){main h2,section h2{font-size:36px!important;font-weight:900!important}}
+/* 12/16 FVボタン統一 */
+.fv .btn.btn-y,.fv .btn.btn-sod{font-size:16px!important;line-height:1.4!important;font-weight:800!important;padding:16px 22px!important;border:2px solid #5A3FD6!important;border-radius:999px!important}
+.fv .btn.btn-y{background:#5A3FD6!important;color:#fff!important;box-shadow:0 8px 20px rgba(90,63,214,.28)!important}
+.fv .btn.btn-sod{background:#fff!important;color:#5A3FD6!important}
+.fv .note{font-size:13px!important;color:#5B6472!important}
+.hdr a.tb{background:#5A3FD6!important;color:#fff!important;box-shadow:none!important}
+html body .hdr a.tb,html body .hdr nav a.tb{color:#fff!important}
+@media(max-width:860px){.hdr .brand{display:flex;flex-direction:column;align-items:flex-start;gap:0;line-height:1.3}.hdr .brand span{display:flex!important;font-size:9.5px;gap:4px}.hdr .brand .bylogo{width:60px!important;height:9px!important}}
+/* SP最適化 12/16 */
+h1,h2,h3,.pmsg{text-wrap:balance}
+@media(max-width:860px){.sbar{background:rgba(255,255,255,.96)!important;box-shadow:0 -4px 16px rgba(0,0,0,.08)}.sbar a{background:#5A3FD6!important;color:#fff!important}}
+/* 紫を薄く（12/16 植田さん「色が濃ゆい」→「数字で回す」箱を参考に：薄紫地＋紫の枠＋白カード） */
+.reveal,.aft{background:var(--vs)!important;border:2px solid #5A3FD6;color:#16181D!important;box-shadow:none!important}
+.reveal .rq,.r3 small,.aft li small{color:#5A3FD6!important}
+.reveal .rs{color:#23262e!important}
+.reveal .ra em,.r3 b,.aft .bt span,.aft li b{color:#5A3FD6!important}
+.r3 div,.aft li{background:#fff!important;border:1px solid #D5CDF5!important;color:#16181D}
+.r3 span{color:#3b3f4a!important}
+.aft li:before{background:#5A3FD6!important;color:#fff!important}
+.st3 div.on{background:var(--vs)!important;color:var(--ink)!important;border:2px solid var(--v)!important}
+.st3 div.on small{color:var(--v)!important}.st3 div.on p{color:#3b3f4a!important}
+.st3 div.on .tm{background:var(--v)!important;color:#fff!important}
+.st3 p{text-wrap:pretty}
+.fin{background:linear-gradient(135deg,#7A69E3 0%,#6A55DC 100%)!important}
+.ft{background:#5544B8!important}
+.osr{background:linear-gradient(135deg,#7A69E3,#6A55DC)!important}
+.r3 b{font-weight:900!important}.r3 small{font-weight:900!important}
+/* 「AUTON営業管理とは？」文字を大きく・色を足す（12/16） */
+.reveal .rq{font-size:19px!important;font-weight:900!important}
+.reveal .ra{font-size:44px!important}
+.reveal .ra em{background:linear-gradient(transparent 64%,#FFD24A 64%)}
+.reveal .rs{font-size:18px!important}
+.r3 div{padding:20px 14px!important;border-top:5px solid #5A3FD6!important}
+.r3 small{display:inline-block!important;background:#5A3FD6;color:#fff!important;border-radius:999px;padding:3px 14px;font-size:14px!important}
+.r3 b{font-size:23px!important;color:#16181D!important;margin-top:10px!important}
+.r3 b em,.r3 b .k{color:#5A3FD6}
+.r3 span{font-size:16px!important;line-height:1.7!important}
+@media(max-width:760px){.reveal .rq{font-size:15px!important}.reveal .ra{font-size:24px!important}.reveal .rs{font-size:14.5px!important}.r3 b{font-size:19px!important}.r3 span{font-size:14.5px!important}.r3 small{font-size:12.5px!important}}
+.r3 b{white-space:nowrap;font-size:22px!important}
+.r3 div:nth-child(2){border-top-color:#3A7BD5!important}.r3 div:nth-child(2) small{background:#3A7BD5}
+.r3 div:nth-child(3){border-top-color:#E8A317!important}.r3 div:nth-child(3) small{background:#E8A317;color:#16181D!important}
+@media(max-width:760px){.r3 b{font-size:19px!important}}
+/* 比較表：AUTONを左（項目の隣）に、項目列は黄色→グレー（12/16） */
+.cmp thead th:first-child{background:#f1f1f4!important}
+.cmp tbody th{background:#fff!important}
+.cmp tbody th,.cmp thead th:first-child{border-right:1px solid var(--line)!important}
+.cmp tbody tr:last-child td.u{border-bottom:none}
+/* 「今」の箱：課題なのでグレー→薄い赤（12/16） */
+.bef{background:#FDEDEF!important;border:2px solid #E0566B}
+.bef .bt{color:#16181D!important}.bef .bt span{color:#D7263D!important}
+.bef li{background:#fff!important;color:#23262e!important;border:1px solid #F6C9D0}
+.bef li small{color:#D7263D!important}
+.bef li:before{background:#E0566B!important;color:#fff!important}
+.hook{align-items:center!important;justify-content:center;line-height:1.2}.hook b{line-height:1.1}
+.cmp tbody th{text-align:center!important;padding-left:10px!important;padding-right:10px!important}
+@media(max-width:760px){.cmp tbody th{padding:10px 4px!important}}
+.r3 span{font-weight:700!important;color:#23262e!important}
+.fv .lead{font-weight:700!important;color:#2E2650!important}
+.fv h1 em{color:#16181D!important;-webkit-text-fill-color:#16181D!important;background:linear-gradient(transparent 58%,#FFD24A 58%)!important;padding:0 2px}
