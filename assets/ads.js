@@ -31,7 +31,7 @@
     var lead={};try{lead=JSON.parse(sessionStorage.getItem('uo_lead')||'{}');}catch(e){}
     if(lead.id&&!lead.sent){
       fb('Lead',{content_name:lead.want,fv:lead.fv},lead.id);
-      ga('generate_lead',{form_name:'社長室広告LP',want:lead.want,fv:lead.fv,role:lead.role||''});
+      ga('generate_lead',{form_name:'AUTON社長AI_広告LP',want:lead.want,fv:lead.fv,role:lead.role||''});
       if(on(GADS_ID)&&on(GADS_LABEL)&&window.gtag)gtag('event','conversion',{send_to:GADS_ID+'/'+GADS_LABEL,transaction_id:lead.id});
       lead.sent=1;try{sessionStorage.setItem('uo_lead',JSON.stringify(lead));}catch(e){}
     }
@@ -39,7 +39,7 @@
     return;
   }
 
-  fb('ViewContent',{content_name:'社長室LP',fv:window.UO_FV});
+  fb('ViewContent',{content_name:'AUTON社長AI_広告LP',fv:window.UO_FV});
   ga('lp_view',{fv:window.UO_FV,ad:src.utm_content||'',adset:src.utm_term||'',media:src.utm_source||''});
 
   // LP内の行動：50%スクロール・料金表の表示・動画再生（各1回）
@@ -54,10 +54,10 @@
   // フォームが見えたら「フォームを開いた」
   var f=document.getElementById('adform');if(!f)return;
   var seen=false;
-  if('IntersectionObserver' in window){new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting&&!seen){seen=true;fb('InitiateCheckout',{content_name:'社長室フォーム'});ga('form_view',{form_name:'社長室広告LP'});o.disconnect();}});},{threshold:.4}).observe(f);}
+  if('IntersectionObserver' in window){new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting&&!seen){seen=true;fb('InitiateCheckout',{content_name:'AUTON社長AI_フォーム'});ga('form_view',{form_name:'AUTON社長AI_広告LP'});o.disconnect();}});},{threshold:.4}).observe(f);}
 
   // 入力開始（最初の1回）
-  f.addEventListener('focusin',function(){one('fs',function(){ga('form_start',{form_name:'社長室広告LP',fv:window.UO_FV});});});
+  f.addEventListener('focusin',function(){one('fs',function(){ga('form_start',{form_name:'AUTON社長AI_広告LP',fv:window.UO_FV});});});
 
   f.addEventListener('submit',function(e){
     e.preventDefault();
