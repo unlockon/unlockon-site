@@ -448,3 +448,65 @@
 .mon .d2-l .d2-scale{margin-bottom:18px}
 @media (max-width:560px){.mon .d2-r .d2-kpi{grid-template-columns:1fr 1fr}.mon .d2-r .d2-kpi div:nth-child(3){border-left:0}.mon .d2-r .d2-kpi div:nth-child(n+3){border-top:1px solid var(--line)}}
 .mon .d2-body{gap:0}
+
+/* 12/16 FVのサービス名札 */
+.svl{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin:0 0 18px;font-weight:700;font-size:17px;line-height:1.4}.svl span{padding:5px 14px;border-radius:6px;font-weight:900;font-size:18px;letter-spacing:.05em}@media(max-width:640px){.svl{font-size:13px;gap:8px;margin-bottom:14px}.svl span{font-size:14px;padding:4px 10px}}.svl{color:#16233A}.svl span{background:#2563A8;color:#fff}
+.kflow.kflow-b{margin:22px auto 0}
+.fvcta{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 14px}.fvcta a{display:inline-block;padding:14px 26px;border-radius:999px;font-weight:700;text-decoration:none;font-size:16px;white-space:nowrap}.fvcta .fb1{background:#E8792F;color:#fff;box-shadow:0 8px 20px rgba(232,121,47,.3)}.fvcta .fb2{background:#fff;color:#1E3560;border:2px solid #1E3560}@media(max-width:640px){.fvcta a{width:100%;text-align:center}}
+/* 12/16 シリーズ共通のFV文字 */
+.fv.v1 h1.h1{font-size:44px;line-height:1.35}
+.hdr .hm b{font-size:17px}
+@media (max-width:640px){.fv.v1 h1.h1{font-size:30px}}
+
+/* 12/16 FV左の共通型 */
+.hook{display:inline-flex;align-items:baseline;flex-wrap:wrap;gap:10px;margin:22px 0 0;padding:12px 24px;background:#fff;border-radius:999px;box-shadow:0 6px 20px rgba(30,40,80,.08);font-weight:700;font-size:16px;color:#3B4252}.hook b{font-size:34px;font-weight:900;line-height:1.1;letter-spacing:.01em}.hook small{font-size:12px;color:#7A8291;font-weight:500}@media(max-width:640px){.hook{padding:10px 16px;font-size:13px;gap:6px}.hook b{font-size:24px}}.fvlead{margin:16px 0 0;font-size:17px;font-weight:500;color:#3B4A66}
+.fvcta{margin-top:26px}
+.bigbox{margin:18px 0 0;max-width:520px;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 10px 30px rgba(30,53,96,.10)}
+.bb-h{margin:0;background:#16233A;color:#fff;text-align:center;font-weight:900;font-size:15px;padding:11px 0}.bb-h span{color:#8FB8EA}
+.bb-b{padding:12px 20px 14px;text-align:center}
+.bb-s{margin:0;font-size:14px;font-weight:700;color:#55606F}
+.bb-n{margin:2px 0 0;display:flex;align-items:baseline;justify-content:center;gap:6px;color:#16233A;font-weight:900}
+.bb-n b{font-family:Montserrat,sans-serif;font-size:72px;line-height:1;color:#2563A8}.bb-n span{font-size:30px}.bb-n small{font-size:18px}
+@media(max-width:640px){.bb-n b{font-size:56px}.bb-n span{font-size:24px}}
+/* 12/16 札の大きさを社長AI LPに合わせる */
+.svl{font-size:22px!important;gap:10px 16px!important;margin-bottom:14px!important;flex-wrap:wrap!important;white-space:normal!important}.svl span{font-size:24px!important;padding:6px 18px!important;border-radius:6px!important;letter-spacing:.05em!important;white-space:nowrap}
+@media(max-width:640px){.svl{font-size:15px!important;gap:8px 10px!important}.svl span{font-size:17px!important;padding:5px 12px!important}}
+.svl{line-height:1.8!important}.svl span{line-height:1.8!important}
+/* 12/16 スマホの札は社長AIと同じ2段 */
+@media(max-width:760px){.svl{flex-direction:column!important;align-items:flex-start!important;gap:8px!important;font-size:17px!important;white-space:nowrap}.svl span{font-size:17px!important;padding:5px 12px!important}}
+/* 12/16 流れ図の丸を背景（薄い青）と分ける */
+.kflow .ic:not(.on){background:#fff;border:2px solid rgba(37,99,168,.45);box-shadow:0 2px 8px rgba(30,53,96,.10)}
+
+
+/* 12/16 PCも札の説明を下に（植田さん「長い」） */
+@media(min-width:761px){.svl{flex-direction:column!important;align-items:flex-start!important;gap:10px!important;white-space:nowrap}}
+/* 12/16 左右の余白を社長AI LPに合わせる（1120px・内側34px） */
+@media(min-width:1081px){.fv .g2{max-width:1120px!important;padding-left:34px!important;padding-right:34px!important;box-sizing:border-box!important;margin-left:auto!important;margin-right:auto!important;grid-template-columns:minmax(0,1fr) 560px!important;gap:24px!important}.hdr .in{max-width:1120px!important;padding-left:24px!important;padding-right:24px!important;box-sizing:border-box!important;margin-left:auto!important;margin-right:auto!important}}
+@media(min-width:1081px){.fv .g2{align-items:start!important}}
+@media(min-width:1081px){.fv .fvcta{flex-wrap:nowrap!important;gap:10px!important}.fv .fvcta a{white-space:nowrap;padding-left:20px!important;padding-right:20px!important}}
+/* 12/16 ヘッダーのサービス名を色の札に */
+.hdr .hm b{background:#2563A8;color:#fff!important;padding:4px 12px!important;border-radius:6px!important;letter-spacing:.04em;line-height:1.5!important;display:inline-block}
+.hdr .hm b{font-size:16px!important;font-weight:900!important}
+/* 12/16 ヘッダー：AUTONは紺・サービス名だけ色（植田さん決定） */
+.hdr .hm b{background:none!important;padding:0!important;color:#14203a!important;font-size:20px!important;font-weight:900!important;letter-spacing:.02em!important;border-radius:0!important}
+.hdr .hm b i.svc{font-style:normal;color:#2563A8}
+/* 12/16 「5営業日」を社長AIの「5万円」と同じ形に（植田さん） */
+.bb-n b{font-size:96px!important;font-weight:800!important;line-height:1!important}
+.bb-n span{font-size:44px!important;font-weight:900!important;color:#2563A8!important}
+.hdr .hm b i.svc{all:unset;color:#2563A8}
+/* 12/16 字体の見え方を4本で統一とヘッダーの形 */
+html body{font-feature-settings:normal!important;-webkit-font-smoothing:antialiased!important;-moz-osx-font-smoothing:grayscale!important}
+html body *{font-feature-settings:normal!important}
+.hdr .in{min-height:72px}
+.hdr nav a{font-size:14px!important;font-weight:500!important;color:#1E2A3B!important}
+.hdr nav a.tb{color:#fff!important;font-weight:700!important;border-radius:999px!important;padding:10px 22px!important}
+/* 12/16 字体統一：明朝（Noto Serif JP）もゴシックに */
+.fv,.fv *,body{--serif:"Noto Sans JP",system-ui,sans-serif}
+:root{--serif:"Noto Sans JP",system-ui,sans-serif!important}
+@media(min-width:761px){main h2,section h2{font-size:36px!important;font-weight:900!important}}
+/* 12/16 FVボタン統一：診断＝サービス色塗り、相談＝白地＋サービス色枠、16px/800 */
+.fv .fvcta a{font-size:16px!important;line-height:1.4!important;font-weight:800!important;padding:16px 22px!important;border:2px solid #2563A8!important;border-radius:999px!important}
+.fv .fvcta .fb1{background:#2563A8!important;color:#fff!important;box-shadow:0 8px 20px rgba(37,99,168,.28)!important}
+.fv .fvcta .fb2{background:#fff!important;color:#2563A8!important;box-shadow:none!important}
+.hdr a.tb{background:#2563A8!important;color:#fff!important;box-shadow:none!important}
+@media(min-width:1081px){.fv .g2>div:last-child{align-self:center}}
