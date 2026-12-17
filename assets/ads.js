@@ -31,7 +31,7 @@
     var lead={};try{lead=JSON.parse(sessionStorage.getItem('uo_lead')||'{}');}catch(e){}
     if(lead.id&&!lead.sent){
       fb('Lead',{content_name:lead.want,fv:lead.fv},lead.id);
-      ga('generate_lead',{form_name:'社長室広告LP',want:lead.want,fv:lead.fv});
+      ga('generate_lead',{form_name:'社長室広告LP',want:lead.want,fv:lead.fv,role:lead.role||''});
       if(on(GADS_ID)&&on(GADS_LABEL)&&window.gtag)gtag('event','conversion',{send_to:GADS_ID+'/'+GADS_LABEL,transaction_id:lead.id});
       lead.sent=1;try{sessionStorage.setItem('uo_lead',JSON.stringify(lead));}catch(e){}
     }
@@ -40,10 +40,24 @@
   }
 
   fb('ViewContent',{content_name:'社長室LP',fv:window.UO_FV});
+  ga('lp_view',{fv:window.UO_FV,ad:src.utm_content||'',adset:src.utm_term||'',media:src.utm_source||''});
+
+  // LP内の行動：50%スクロール・料金表の表示・動画再生（各1回）
+  var once={},one=function(k,fn){if(!once[k]){once[k]=1;fn();}};
+  window.addEventListener('scroll',function(){
+    var h=document.documentElement,r=(h.scrollTop+innerHeight)/h.scrollHeight;
+    if(r>=.5)one('s50',function(){ga('scroll_50',{fv:window.UO_FV});});
+  },{passive:true});
+  var pr=document.getElementById('price');
+  if(pr&&'IntersectionObserver' in window){new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting)one('pv',function(){ga('price_view',{fv:window.UO_FV});fb('ViewContent',{content_name:'料金'});o.disconnect();});});},{threshold:.3}).observe(pr);}
+  Array.prototype.forEach.call(document.querySelectorAll('video'),function(v){v.addEventListener('play',function(){one('vp',function(){ga('video_play',{fv:window.UO_FV});});});});
   // フォームが見えたら「フォームを開いた」
   var f=document.getElementById('adform');if(!f)return;
   var seen=false;
   if('IntersectionObserver' in window){new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting&&!seen){seen=true;fb('InitiateCheckout',{content_name:'社長室フォーム'});ga('form_view',{form_name:'社長室広告LP'});o.disconnect();}});},{threshold:.4}).observe(f);}
+
+  // 入力開始（最初の1回）
+  f.addEventListener('focusin',function(){one('fs',function(){ga('form_start',{form_name:'社長室広告LP',fv:window.UO_FV});});});
 
   f.addEventListener('submit',function(e){
     e.preventDefault();
@@ -56,7 +70,7 @@
     for(var k in src)if(k!=='_t')d[k]=src[k];
     var c=document.cookie.match(/_fbp=([^;]+)/);if(c)d.fbp=c[1];
     var c2=document.cookie.match(/_fbc=([^;]+)/);if(c2)d.fbc=c2[1];
-    try{sessionStorage.setItem('uo_lead',JSON.stringify({id:d.id,want:d.want,fv:d.fv}));}catch(x){}
+    try{sessionStorage.setItem('uo_lead',JSON.stringify({id:d.id,want:d.want,fv:d.fv,role:d.role}));}catch(x){}
     var go=function(){location.href='thanks/';};
     if(!on(ENDPOINT)){go();return;}
     fetch(ENDPOINT,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(d)}).then(go,go);
