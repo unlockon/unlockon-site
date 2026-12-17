@@ -3,8 +3,8 @@
    - 広告の流入元（utm_*・fbclid・gclid）を保存し、フォーム送信に付ける
    - フォーム送信：ENDPOINT（Apps Script）へ送ったあと完了ページへ移動。完了ページでLeadを計測 */
 (function(){
-  var META_PIXEL_ID='XXXX', GADS_ID='AW-XXXX', GADS_LABEL='XXXX';
-  var ENDPOINT='XXXX'; // Apps ScriptのウェブアプリURL（デプロイ後に差し替え）
+  var META_PIXEL_ID='29634424059531563', GADS_ID='AW-XXXX', GADS_LABEL='XXXX';
+  var ENDPOINT='https://script.google.com/macros/s/AKfycbzWrNEeXJljbr2SBX_82g8r1h_f2uPRGn1JdrXZ4u4V01GPxmTdn4dqg2tzyq8ymNXyRA/exec'; // Apps ScriptのウェブアプリURL（デプロイ後に差し替え）
   var on=function(id){return id&&id.indexOf('XXXX')<0;};
 
   // 流入元の保存（最初の値を30日保持）
