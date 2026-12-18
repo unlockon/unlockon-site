@@ -102,6 +102,7 @@ html body #top.fv.fvd p.fvlead em{color:#FFD25E!important}.fvwsec{padding:56px 0
 .fvcta{flex-direction:column;align-items:stretch;gap:8px;margin-top:18px}.fvcta .btn.fvw{text-align:center;font-size:17px;padding:15px}.fvcta span{text-align:center}
 .fvph{height:400px;margin:24px auto 0}.fvwsec{padding:36px 0!important}}
 </style>
+<style>.spbar{opacity:0;pointer-events:none;transform:translateY(16px);transition:opacity .25s,transform .25s}html.spb .spbar{opacity:1;pointer-events:auto;transform:none}</style>
 </head>
 <body>
 <header class="hdr"><div class="in">
@@ -370,5 +371,6 @@ html body #top.fv.fvd p.fvlead em{color:#FFD25E!important}.fvwsec{padding:56px 0
   document.documentElement.setAttribute('data-fv',k);
 })();
 </script><script>(function(){var f=document.getElementById('form');if(!f||!('IntersectionObserver' in window))return;new IntersectionObserver(function(es){es.forEach(function(e){document.documentElement.classList.toggle('atform',e.isIntersecting);});},{threshold:.15}).observe(f);})();</script><script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href="#cutnote"]');if(a){var d=document.getElementById("cutnote");if(d)d.open=true;}});</script>
+<script>/* スマホ固定ボタンは、FVのボタンが画面から消えてから出す */(function(){var c=document.querySelector(".fvcta");if(!c||!("IntersectionObserver" in window)){document.documentElement.classList.add("spb");return;}new IntersectionObserver(function(es){es.forEach(function(e){document.documentElement.classList.toggle("spb",!e.isIntersecting&&e.boundingClientRect.top<0);});}).observe(c);})();</script>
 </body>
 </html>
