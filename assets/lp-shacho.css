@@ -1490,3 +1490,4 @@ body .week .mini i.tg-b,body .phone .ai .hd i.tg-b,body .phone i.tg-b,.phone i.t
 .mhd b{white-space:nowrap}.mhd .ai2{font-style:normal;color:#D7263D}.mhd .tm{color:#8a8f99!important}
 .week .mhd b{color:#1B2333!important}.week .mini .mhd .tm{color:#8a8f99!important}.week .mini .mhd .tm svg{stroke:#8a8f99!important}.week .mhd .ai2{color:#D7263D!important}
 .week .mhd .ai2{font-size:inherit!important;font-weight:900}.db-kpi div:first-child strong{color:#D7263D!important}.db-kpi div.k-am strong{color:#E08A12!important}
+.phone.app .sumc~.ai{max-width:100%!important;border-radius:14px!important;box-sizing:border-box}
