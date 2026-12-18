@@ -1,7 +1,7 @@
 :root{
   --navy:#1E3560; --navy-d:#16284A; --orange:#E8792F; --beige:#F7F6F3;
   --ink:#1E2A3B; --sub:#5B6472; --line:#E3E1DC; --white:#fff;
-  --sans:"Noto Sans JP",system-ui,sans-serif; --serif:"Noto Serif JP",serif; --en:"Montserrat",sans-serif;
+  --sans:"Noto Sans JP",system-ui,sans-serif; --serif:"Noto Serif JP",serif; --en:"Noto Sans JP",sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}

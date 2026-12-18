@@ -466,7 +466,7 @@
 .bb-b{padding:12px 20px 14px;text-align:center}
 .bb-s{margin:0;font-size:14px;font-weight:700;color:#55606F}
 .bb-n{margin:2px 0 0;display:flex;align-items:baseline;justify-content:center;gap:6px;color:#16233A;font-weight:900}
-.bb-n b{font-family:Montserrat,sans-serif;font-size:72px;line-height:1;color:#2563A8}.bb-n span{font-size:30px}.bb-n small{font-size:18px}
+.bb-n b{font-family:'Noto Sans JP',sans-serif;font-size:72px;line-height:1;color:#2563A8}.bb-n span{font-size:30px}.bb-n small{font-size:18px}
 @media(max-width:640px){.bb-n b{font-size:56px}.bb-n span{font-size:24px}}
 /* 12/16 札の大きさを社長AI LPに合わせる */
 .svl{font-size:22px!important;gap:10px 16px!important;margin-bottom:14px!important;flex-wrap:wrap!important;white-space:normal!important}.svl span{font-size:24px!important;padding:6px 18px!important;border-radius:6px!important;letter-spacing:.05em!important;white-space:nowrap}
