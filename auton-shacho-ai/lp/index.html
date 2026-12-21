@@ -30,6 +30,8 @@
 .adf .lb{display:flex;align-items:center;flex-wrap:wrap}
 .adf b,.adf legend b{background:#C8323E;color:#fff;font-size:11px;padding:1px 6px;border-radius:3px;margin-left:8px;font-weight:700}
 .adf input,.adf select{font:inherit;font-weight:500;padding:13px 14px;border:1px solid #CBD3E1;border-radius:8px;background:#fff;width:100%;box-sizing:border-box}
+.adf select{-webkit-appearance:none;appearance:none;padding-right:44px;background:#fff url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2714%27 height=%278%27%3E%3Cpath d=%27M1 1l6 6 6-6%27 fill=%27none%27 stroke=%27%2313244A%27 stroke-width=%272%27/%3E%3C/svg%3E") no-repeat right 16px center;max-width:100%;min-width:0}
+.adf label,.adf fieldset{min-width:0}
 .adf input:focus,.adf select:focus{outline:2px solid var(--navy2);border-color:var(--navy2)}
 .adf fieldset{border:0;padding:0;margin:0;display:grid;gap:8px}
 .adf legend{font-weight:700;font-size:15px;margin-bottom:6px}
@@ -42,15 +44,17 @@
 @media(max-width:760px){.adf{padding:20px 16px}}
 .fvr.doc{display:flex;align-items:center;justify-content:center;height:auto!important;min-height:520px;padding:40px 0}
 .fvr.doc:before{display:none}
-.fvr.doc img{position:static!important;transform:rotate(-3deg)!important;width:100%;max-width:560px;height:auto!important;border-radius:10px;border:6px solid #fff;box-shadow:0 30px 60px rgba(5,12,30,.45)!important;filter:none!important}
-.fvr.doc .dtag{position:absolute;right:6%;bottom:56px;background:var(--gold);color:var(--ink);font-weight:900;font-size:15px;padding:10px 18px;border-radius:999px;box-shadow:0 10px 24px rgba(0,0,0,.25);line-height:1.3;text-align:center}
-.fvr.doc .dtag b{display:block;font-size:11px;font-weight:700}
+.fvr.doc{flex-direction:column;gap:22px}
+.fvr.doc img{position:static!important;transform:none!important;width:100%;max-width:560px;height:auto!important;border-radius:10px;border:6px solid #fff;box-shadow:0 30px 60px rgba(5,12,30,.45)!important;filter:none!important}
+.fvr.doc .dtag{position:static;background:var(--gold);color:var(--ink);font-weight:900;font-size:15px;padding:10px 18px;border-radius:999px;box-shadow:0 10px 24px rgba(0,0,0,.25);line-height:1.3;text-align:center}
+.fvr.doc .dtag b{display:inline;font-size:13px;font-weight:700;margin-left:10px;padding-left:10px;border-left:1px solid rgba(19,36,74,.35)}
+@media(min-width:761px){.fv .w{position:static!important}.fvr.doc{position:absolute!important;top:72px;bottom:0;left:62%;right:0;min-height:0;height:auto!important;padding:0 4%;z-index:1}.fvr.doc img{max-width:520px}}
 .dg{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
 .dg figure{margin:0}.dg img{width:100%;height:auto;border-radius:8px;box-shadow:0 12px 28px rgba(19,36,74,.14);background:#fff}
 .dg figcaption{margin-top:14px;font-weight:900;font-size:17px;display:flex;gap:10px;align-items:baseline}
 .dg figcaption b{color:#C8323E;font-size:22px}
 .dctas{justify-content:center;margin-top:40px}
-@media(max-width:760px){.fvr.doc{min-height:0;padding:28px 18px 36px;margin-left:-22px;margin-right:-22px}.fvr.doc img{max-width:340px;border-width:4px}.fvr.doc .dtag{right:14px;bottom:18px;font-size:13px;padding:8px 14px}
+@media(max-width:760px){.fvr.doc{min-height:0;padding:28px 18px 36px;margin-left:-22px;margin-right:-22px}.fvr.doc img{max-width:340px;border-width:4px}.fvr.doc .dtag{font-size:13px;padding:8px 14px}.fvr.doc{gap:16px}
 .dg{grid-template-columns:1fr;gap:22px;margin-top:28px}.dg figcaption{font-size:16px}}
 
 </style>
@@ -134,11 +138,36 @@
   <div class="ok"><span>送信は<wbr>必ず<wbr>社長の<wbr>確認後</span><span>社員は<wbr>今の<wbr>連絡手段の<wbr>まま</span><span>社長は<wbr>スマホの<wbr>アプリひとつ</span></div>
 </div></section>
 
+<section class="sec lt" id="diff"><div class="w">
+  <span class="en">Difference</span>
+  <h2 class="h2s"><span class="nw">「相談に答える」AIではなく、</span><br><em>「追いかける」AI。</em></h2>
+  <table class="cmp">
+    <tr><th></th><th>AIチャット<br>相談ツール</th><th>人の秘書<br>スタッフ</th><th class="me">AUTON<br>社長AI</th></tr>
+    <tr><td>指示・約束を<wbr>拾う</td><td><span class="mk3">×</span><small>聞いた<wbr>ときだけ</small></td><td><span class="mk3">△</span><small>立ち会った<wbr>場面だけ</small></td><td class="me"><span class="mk3">◎</span><small>会話から<wbr>自動で</small></td></tr>
+    <tr><td>終わるまで<wbr>追いかける</td><td><span class="mk3">△</span><small>一部の<wbr>製品・設定で<wbr>可</small></td><td><span class="mk3">○</span><small>人が<wbr>追いかける</small></td><td class="me"><span class="mk3">◎</span><small>AIが<wbr>毎朝<wbr>確認</small></td></tr>
+    <tr><td>返信・日程・会議の<wbr>Todo化</td><td><span class="mk3">△</span><small>毎回<wbr>頼めば<wbr>作る</small></td><td><span class="mk3">○</span><small>人が作る</small></td><td class="me"><span class="mk3">◎</span><small>AIが<wbr>先に<wbr>下書き</small></td></tr>
+    <tr><td>月の<wbr>費用の<wbr>目安</td><td><b>無料〜数千円</b></td><td><b>30万円〜</b><small>人件費</small></td><td class="me"><b>5万円</b><small>＋別途<br>初期費用</small></td></tr>
+  </table>
+  <p class="cmpn">※ 一般的な<wbr>特徴を<wbr>比べた<wbr>ものです。<wbr>各サービスの<wbr>機能や<wbr>費用は、<wbr>製品・プランに<wbr>よって<wbr>異なります。</p>
+</div></section>
+
+<section class="sec" id="fit"><div class="w">
+  <span class="en">For you</span>
+  <h2>指示や<wbr>確認が、<wbr>あちこちから<wbr>届く<br><em>社長ほど<wbr>効果が<wbr>出ます。</em></h2>
+  <div class="fit">
+    <div><h3>営業も<wbr>兼ねている<wbr>社長</h3><small>人材紹介・SES／社員20名</small><q>B社の<wbr>件、<wbr>山本に<wbr>候補者3名出させて</q><p>その<wbr>場で、<wbr>担当・<wbr>期限つきの<wbr>Todoに</p></div>
+    <div><h3>社外の<wbr>約束が<wbr>多い<wbr>社長</h3><small>不動産／個人顧客・協業先が<wbr>多い</small><q>A様の<wbr>提案資料、<wbr>木曜までに<wbr>準備する</q><p>社長自身の<wbr>約束も、<wbr>期限まで<wbr>追う</p></div>
+    <div><h3>拠点が<wbr>複数ある<wbr>社長</h3><small>2事業・3拠点／連絡先が<wbr>ばらばら</small><q>〇〇の<wbr>件、<wbr>今週中に<wbr>進めて<wbr>おいて</q><p>全拠点の<wbr>止まりが、<wbr>毎朝<wbr>1枚で<wbr>届く</p></div>
+    <div><h3>会議が<wbr>多い<wbr>社長</h3><small>幹部8名・週1回の<wbr>経営会議</small><q>来週までに<wbr>各自まとめて<wbr>おいて</q><p>次の<wbr>会議の<wbr>前に、<wbr>進み具合が<wbr>わかる</p></div>
+  </div>
+  <div class="tgt"><div><b>年商3億円以上</b>で、<wbr>社長が<wbr>直接指示を<wbr>出す<wbr>相手が<b>5人以上</b>の会社</div><div><b>年商1〜3億円</b>でも、<wbr>協業先・外注先との<wbr>やり取りが<wbr>多い<wbr>社長</div></div>
+</div></section>
 
 
 
 
-<section class="sec" id="price"><div class="w">
+
+<section class="sec lt" id="price"><div class="w">
   <div class="prw">
     <div>
       <span class="en">Price</span>
@@ -164,6 +193,43 @@
         <div><dt>指示を<wbr>受けるだけの<wbr>方</dt><dd>10名まで<wbr>無料</dd><small>11人目から<wbr>5名ごとに<wbr>月1万円</small></div>
       </dl></div>
   <p class="fine">※金額は<wbr>すべて<wbr>税別です。<wbr>※ご契約月の<wbr>翌月に<wbr>初期設定・試運転<wbr>（月額なし）、<wbr>翌々<wbr>月1日から<wbr>利用開始・月額と<wbr>12か<wbr>月契約が<wbr>始まります<wbr>（例：12月契約→1月に<wbr>初期設定・試運転→2月1日開始）。<wbr>当社都合で<wbr>初期設定が<wbr>延びた<wbr>場合は、<wbr>開始日も<wbr>後ろに<wbr>ずらします。<wbr>※先着5社の<wbr>お申込みが<wbr>対象です<wbr>（5社に<wbr>達した<wbr>時点で<wbr>終了）。<wbr>無料は<wbr>利用開始月の<wbr>月額のみで、<wbr>初期費用は<wbr>かかります。<wbr>無料の<wbr>月も<wbr>12か<wbr>月の<wbr>契約に<wbr>含みます。<wbr>※Web会議ツールの<wbr>有料プラン代は<wbr>含みません。</p>
+</div></section>
+
+<section class="sec" id="safe"><div class="w">
+  <span class="en">Security</span>
+  <h2>社長の<wbr>連絡を<wbr>預かるから、<br><em>預かり方を<wbr>決めています。</em></h2>
+  <div class="sf">
+    <div><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><h3>学習に<wbr>使わない<wbr>AIだけ</h3><p>Anthropic社<wbr>（米国）の<wbr>Claudeを<wbr>法人向けAPIで<wbr>使います。<wbr>入力・出力は<wbr>学習に<wbr>使われず、<wbr>原則30日以内に<wbr>削除されます。</p></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l16-8-6 16-2.5-6.5z"/></svg><h3>送信は<wbr>必ず<wbr>社長の<wbr>確認後</h3><p>AIが<wbr>作るのは<wbr>下書きまで。<wbr>社長が<wbr>「送る」を<wbr>押した<wbr>ものだけが<wbr>送られます。</p></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg><h3>扱う<wbr>範囲は<wbr>契約で<wbr>決める</h3><p>読み取る<wbr>連絡手段と<wbr>情報の<wbr>範囲は、<wbr>契約で<wbr>決めた<wbr>範囲に<wbr>限ります。</p></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10.5" width="16" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg><h3>パスワードは<wbr>預からない</h3><p>Googleの<wbr>パスワードは<wbr>預からず、<wbr>公式の<wbr>「許可する」方式で<wbr>つなぎます。</p></div>
+  </div>
+  <details class="more"><summary>その<wbr>ほかの<wbr>取り決めを<wbr>見る</summary><ul>
+    <li>当社の<wbr>担当者が<wbr>中身を<wbr>見るのは、<wbr>設定・障害対応で<wbr>お客様の<wbr>了承を<wbr>得た<wbr>ときだけです。</li>
+    <li>Googleを<wbr>お使いの<wbr>場合、<wbr>記録は<wbr>お客様の<wbr>Googleの<wbr>中に<wbr>置き、<wbr>当社の<wbr>サーバーには<wbr>保存しません。</li>
+    <li>解約日に<wbr>AIの<wbr>接続を<wbr>止め、<wbr>接続用の<wbr>鍵を<wbr>無効に<wbr>します。<wbr>記録は<wbr>お手元に<wbr>残ります。</li>
+    <li>漏えいが<wbr>判明した<wbr>時点で<wbr>速やかに<wbr>ご報告し、<wbr>原因の<wbr>調査と<wbr>再発防止を<wbr>行います。</li>
+    <li>Microsoft 365中心の<wbr>会社など、<wbr>Googleを<wbr>お使いでない<wbr>場合の<wbr>保存先は<wbr>導入時に<wbr>ご相談ください。<wbr>賠償の<wbr>範囲は<wbr>契約で<wbr>定めます。</li>
+  </ul></details>
+
+  <div class="stepsf">
+    <div><small>お申込み月</small><h4>無料相談・<wbr>お申込み</h4><p>オンライン30分。<wbr>今の<wbr>連絡手段を<wbr>お聞きします。</p></div>
+    <div><small>翌月</small><h4>初期設定・試運転</h4><p>接続と<wbr>人物リストの<wbr>設定は<wbr>当社が<wbr>行います<wbr>（月額なし）。</p></div>
+    <div><small>翌々月1日</small><h4>利用開始</h4><p>毎朝・毎日・毎晩の<wbr>流れで<wbr>使い始めます。</p></div>
+    <div><small>以後</small><h4>使いながら<wbr>調整</h4><p>拾い方・届け方を<wbr>社長に<wbr>合わせて<wbr>直します。</p></div>
+  </div>
+
+  <div class="faq" id="faq">
+    <h3>よくある<br class="pcb">質問</h3>
+    <div>
+      <details><summary>社長は<wbr>何を<wbr>すればいいですか？</summary><p>アプリを<wbr>開くだけです。<wbr>今日やる<wbr>ことは<wbr>「今日」に、<wbr>確認が<wbr>要る<wbr>ものは<wbr>「確認」に<wbr>並びます。</p></details>
+      <details><summary>社員も<wbr>ツールを<wbr>覚える<wbr>必要は<wbr>ありますか？</summary><p>ありません。<wbr>使うのは<wbr>社長お一人です。<wbr>社員の<wbr>方は<wbr>これまで<wbr>どおりの<wbr>連絡手段で<wbr>仕事を<wbr>します。</p></details>
+      <details><summary>役員や<wbr>部長も<wbr>使えますか？</summary><p>使えます。<wbr>役員・部長など<wbr>社長と<wbr>同じように<wbr>使う方は、<wbr>1人月5万円<wbr>（税別、<wbr>別途初期費用）で<wbr>追加できます。<wbr>指示を<wbr>受けるだけの<wbr>方は<wbr>10名まで<wbr>無料です。</p></details>
+      <details><summary>LINE以外の<wbr>チャットでも<wbr>使えますか？</summary><p>使えます。<wbr>Chatwork・Slack・Teams・Google Chat・LINE WORKSなど、<wbr>普段<wbr>お使いの<wbr>チャットと<wbr>つなぎます。</p></details>
+      <details><summary>対面の<wbr>会議や<wbr>商談も<wbr>拾えますか？</summary><p>録音や、<wbr>Zoom・Meet・Teamsの<wbr>記録から<wbr>文字起こしを<wbr>して<wbr>拾います。</p></details>
+      <details><summary>個人の<wbr>LINEの<wbr>トークも<wbr>読みますか？</summary><p>読みません。<wbr>公式LINEへの<wbr>転送と、<wbr>公式LINEを<wbr>招待した<wbr>グループから<wbr>拾います。</p></details>
+    </div>
+  </div>
 </div></section>
 
 <section class="sec lt" id="form"><div class="w">
