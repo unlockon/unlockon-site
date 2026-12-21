@@ -470,3 +470,5 @@ h2{font-size:28px;line-height:1.45}
 .nt.n1{left:-30px;top:330px}.nt.n2{right:-30px;top:440px}.nt.n3{display:none}
 @media(max-width:760px){.fvr{height:340px}.fvr img{transform:translate(-50%,0);top:10px;height:480px}.nt{width:180px}.nt.n1{left:6px;top:215px}.nt.n2{right:6px;top:265px}}
 @media(max-width:760px){.nt.n1{top:170px}.nt.n2{top:205px}.fvr{mask-image:linear-gradient(#000 82%,transparent)}}
+/* 見出しの強調はグラデーションなしの紺1色（12/21） */
+.fv h1 em{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:var(--navy2)}
