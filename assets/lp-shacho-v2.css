@@ -521,3 +521,5 @@ h2{font-size:28px;line-height:1.45}
 .dk,.qb{background:var(--navy2)}
 .end{background:radial-gradient(800px 400px at 50% 0%,rgba(244,192,78,.16),transparent 70%),var(--navy2)}
 .cmp .me{background:var(--navy2)}
+.huge .hn{display:flex;width:100%}
+.huge .hn b{align-self:flex-start}.huge .hn span{align-self:flex-end}
