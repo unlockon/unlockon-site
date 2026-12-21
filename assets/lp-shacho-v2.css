@@ -523,3 +523,5 @@ h2{font-size:28px;line-height:1.45}
 .cmp .me{background:var(--navy2)}
 .huge .hn{display:flex;width:100%}
 .huge .hn b{align-self:flex-start}.huge .hn span{align-self:flex-end}
+/* 黒に近い紺を全部、明るめの紺にそろえる（12/21） */
+.chat .a,.tgt div,.price,.b-ink{background:var(--navy2)}
