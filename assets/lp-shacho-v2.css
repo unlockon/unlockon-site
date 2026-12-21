@@ -746,3 +746,7 @@ h2{font-size:28px;line-height:1.45}
 .fv .ctas{margin-top:18px!important}
 .fv .ld{margin-bottom:0}
 }
+/* 12/21 社長AIの赤を差し色に（英字の小見出し・線・悩みの番号）HPの社長AI＝赤と合わせる */
+.en,.dk .en{color:#C8323E!important}.dk .en{color:#FF6B7A!important}
+.tag2:before,.tag2:after{background:#C8323E!important}
+.pl b{background:linear-gradient(135deg,#E0505E,#C8323E)!important;-webkit-background-clip:text!important;background-clip:text!important}
