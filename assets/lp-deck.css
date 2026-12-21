@@ -796,3 +796,8 @@
 @media(max-width:760px){.dk2 .pn2 b br.sp2{display:inline!important}}
 @media(max-width:760px){.dk2 .pn2 b.p1 br:nth-of-type(2){display:inline!important}}
 @media(max-width:760px){#how.dk2 img[src*="phone_today_new"]{display:none!important}}
+/* 「社長の場合は、何時間？」を一覧から切り離す */
+.dk2 .it.cta3{background:#1B2333!important;border:none!important;border-left:none!important;border-radius:14px!important;margin-top:18px!important;box-shadow:0 10px 24px rgba(27,35,51,.18)!important;padding:18px 20px!important}
+.dk2 .it.cta3:before{display:none!important}
+.dk2 .cta3 .c3t b{color:#fff!important}
+.dk2 .cta3 .c3t span{color:#FFD25E!important}
