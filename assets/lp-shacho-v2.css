@@ -378,3 +378,12 @@ h2{font-size:28px;line-height:1.45}
 .deal .dh small{font-size:11px;color:#9AA4B8;font-weight:500;margin-left:4px}
 .deal ul{justify-content:center}
 @media(max-width:760px){.deal .dh{font-size:14.5px;padding:12px 14px}.deal .dh b{font-size:19px}}
+/* 金額→できること→削減時間の縦積み（12/21） */
+.deal{grid-template-columns:1fr;max-width:560px}
+.deal .dp{border-left:none}
+.deal ul{border-top:1px solid rgba(244,192,78,.35);padding:16px 24px;align-items:center}
+.deal ul li{width:fit-content;min-width:260px}
+/* FV見出しは3行（12/21 植田さん「改行考えて」） */
+.fv h1 .nw{white-space:nowrap}
+.fv h1{font-size:56px}
+@media(max-width:760px){.fv h1{font-size:min(8.4vw,38px)}}
