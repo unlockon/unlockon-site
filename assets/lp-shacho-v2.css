@@ -684,3 +684,7 @@ h2{font-size:28px;line-height:1.45}
 .chat .a{background:#E8F0FF;color:var(--navy2);border:1px solid #C7D8FB}
 .chat .a small{color:#2F6FD6;display:flex;align-items:center;gap:6px}
 .chat .a small:before{content:'';width:7px;height:7px;border-radius:50%;background:#2F6FD6}
+/* 12/21 FV：意味のない方眼の縦線・ぼかしを外す */
+.fv:after,.fv:before{display:none!important}
+@media(min-width:761px){.fv{background:linear-gradient(90deg,#fff 0,#fff 62%,var(--navy2) 62%)!important}.fv .w{background:none!important;box-shadow:none!important}}
+@media(min-width:761px){.fvr img{filter:drop-shadow(0 24px 36px rgba(8,20,48,.35))!important}}
