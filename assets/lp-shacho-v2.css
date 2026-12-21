@@ -753,3 +753,5 @@ h2{font-size:28px;line-height:1.45}
 /* 12/21 スマホ：アプリ画面の紺帯の下に出ていた薄い余白を消す */
 @media(max-width:760px){.fv .w{padding-bottom:0!important}.fv .scr{display:none}}
 .cut th{padding:6px;font-size:12px;font-weight:700;color:#B9C2D3;text-align:left;border-bottom:1px solid rgba(255,255,255,.18)}.cut th:last-child{text-align:right;white-space:nowrap}
+/* 12/21 仕組みの番号01〜03も赤（悩みの番号とそろえる） */
+.stp .n{color:#C8323E!important}
