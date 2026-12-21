@@ -738,3 +738,11 @@ h2{font-size:28px;line-height:1.45}
 @media(min-width:761px){.fv .ctas{display:flex!important;flex-wrap:wrap;align-items:center;column-gap:28px!important;row-gap:10px!important;width:auto!important}.fv .ctas p{width:100%!important;justify-self:auto!important;text-align:left!important;margin:0!important}}
 /* 12/21 FVの数字3つはオレンジ（植田さん決定） */
 .fv .kpi dd b{color:#E0701F!important}
+/* 12/21 スマホのFV：見出し→数字3つ→ボタンを1画面に、アプリ画面はその下 */
+@media(max-width:760px){
+.fv .w{padding-top:76px!important}
+.fvr{order:8!important;margin-top:28px!important;height:260px!important}
+.fv .kpi{margin-top:18px!important;margin-bottom:0!important}
+.fv .ctas{margin-top:18px!important}
+.fv .ld{margin-bottom:0}
+}
