@@ -727,3 +727,10 @@ h2{font-size:28px;line-height:1.45}
 .fv .kpi dd b{color:#2F6FD6!important}
 /* 12/21 数字は紺＋下に細い金の線 */
 .fv .kpi dd b{color:var(--navy2)!important;background:linear-gradient(transparent 82%,#F4C04E 82%,#F4C04E 94%,transparent 94%)}
+/* 12/21 FVの数字3つ：薄い紺の面＋紺の数字（6案）、「初月」は数字の高さにそろえる */
+.fv .kpi dd b{background:none!important;color:var(--navy2)!important}
+.fv .kpi{border-top:none!important;column-gap:10px}
+.fv .kpi div{background:#EDF1F8!important;border-radius:14px;border-left:none!important;padding:16px 12px!important;text-align:center}
+.fv .kpi div:nth-child(3) dd b{font-size:40px!important;margin-right:4px}
+.fv .kpi div:nth-child(3) dd{padding-top:12px}
+@media(max-width:760px){.fv .kpi{column-gap:6px}.fv .kpi div{padding:12px 4px!important;border-radius:10px}.fv .kpi div:nth-child(3) dd b{font-size:22px!important}.fv .kpi div:nth-child(3) dd{padding-top:6px}}
