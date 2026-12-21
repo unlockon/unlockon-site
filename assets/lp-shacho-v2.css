@@ -504,3 +504,10 @@ h2{font-size:28px;line-height:1.45}
 @media(max-width:760px){.vsn{flex-direction:column;align-items:center;text-align:center}}
 /* SPのFVは全部中央寄せで統一（12/21） */
 @media(max-width:760px){.fvl>*{text-align:center}.tag2{justify-content:center}.tag2:after{content:'';width:28px;height:2px;background:var(--gold)}.fv .ctas p{text-align:center}}
+/* ラベルは各金額のすぐ上に（12/21） */
+.vs{display:flex!important;align-items:flex-end}
+.vs .o,.vs .me{display:flex!important;flex-direction:column;align-items:flex-start}
+.vs .me b{display:block}
+.vs .o s{margin-bottom:6px;line-height:1}
+.vs .ar{margin-bottom:16px}
+@media(max-width:760px){.vs{justify-content:center}.vs .o,.vs .me{align-items:center}.vs .o s{margin-bottom:5px}.vs .ar{margin-bottom:13px}}
