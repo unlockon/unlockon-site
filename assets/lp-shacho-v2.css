@@ -725,3 +725,5 @@ h2{font-size:28px;line-height:1.45}
 #fit .fit p{font-size:14.5px;padding:10px 14px}
 }
 .fv .kpi dd b{color:#2F6FD6!important}
+/* 12/21 数字は紺＋下に細い金の線 */
+.fv .kpi dd b{color:var(--navy2)!important;background:linear-gradient(transparent 82%,#F4C04E 82%,#F4C04E 94%,transparent 94%)}
