@@ -405,3 +405,39 @@ h2{font-size:28px;line-height:1.45}
 .fv h1 .nw{font-size:.7em;display:inline-block;margin-bottom:.1em}
 .fv h1{font-size:72px;line-height:1.18}
 @media(max-width:760px){.fv h1{font-size:min(13vw,56px)}}
+/* ===== FV 組み直し（12/21夕）：枠を減らし、比較の1行で月5万円を見せる ===== */
+.fv .w{grid-template-columns:1.15fr .85fr}
+.tag2{display:flex;align-items:center;gap:10px;margin:0;font-size:17px;font-weight:900;color:#fff;letter-spacing:.06em}
+.tag2:before{content:'';width:28px;height:2px;background:var(--gold)}
+.fv .ld{margin-bottom:32px}
+.vs{display:flex;align-items:center;gap:22px;margin:0 0 14px;padding:18px 0;border-top:1px solid rgba(255,255,255,.14);border-bottom:1px solid rgba(255,255,255,.14);max-width:560px}
+.vs small{display:block;font-size:12.5px;font-weight:700;color:#9AA4B8;margin-bottom:2px;white-space:nowrap}
+.vs .o s{font-size:24px;font-weight:900;color:#8E98AB;text-decoration-thickness:2px;white-space:nowrap}
+.vs .ar{width:34px;height:2px;background:rgba(255,255,255,.35);position:relative;flex:none}
+.vs .ar:after{content:'';position:absolute;right:0;top:-4px;border:5px solid transparent;border-left:8px solid rgba(255,255,255,.55);border-right:0}
+.vs .me b{font-size:26px;font-weight:900;color:#fff;white-space:nowrap;line-height:1}
+.vs .me b span{font-size:64px;color:var(--gold);letter-spacing:-.03em;margin:0 2px}
+.vs .me em{font-style:normal;font-size:12px;color:#9AA4B8;font-weight:700;margin-left:6px}
+.vs .me{display:flex;flex-wrap:wrap;align-items:baseline}.vs .me small{width:100%}
+.vsn{list-style:none;margin:0 0 32px;padding:0;display:flex;flex-wrap:wrap;gap:6px 22px;font-size:14px;font-weight:700;color:#D8DEE8}
+.vsn li{display:flex;align-items:baseline;gap:4px}
+.vsn li:before{content:'';width:6px;height:6px;border-radius:50%;background:var(--gold);align-self:center;margin-right:4px}
+.vsn b{color:#fff;font-size:16px}.vsn small{font-size:11px;color:#9AA4B8;font-weight:500}
+.tl2{color:#D8DEE8;font-weight:700;font-size:15px;text-decoration:underline;text-underline-offset:5px;text-decoration-color:rgba(255,255,255,.35);padding:8px 6px}
+.fv .ctas{gap:20px}
+@media(max-width:760px){
+.fv .w{display:flex;flex-direction:column;align-items:stretch;padding-top:88px}
+.fvl{display:contents}
+.tag2{order:1;font-size:14px}.fv h1{order:2}.fv .ld{order:3;margin-bottom:0}
+.fvr{order:4;height:300px;margin-top:8px}
+.fvr img{height:460px;top:60%}
+.nt.n1{top:24px}.nt.n2{top:130px}
+.vs{order:5;gap:14px;padding:14px 0;margin-top:-6px}
+.vs .o s{font-size:18px}.vs small{font-size:11px}
+.vs .ar{width:20px}
+.vs .me b{font-size:20px}.vs .me b span{font-size:50px}
+.vsn{order:6;margin-bottom:22px;font-size:13px;gap:4px 14px}.vsn b{font-size:14.5px}
+.fv .ctas{order:7;gap:8px;justify-content:center}
+.tl2{font-size:14px}
+}
+@media(max-width:760px){.fvr{height:310px;margin-top:20px}.fvr img{top:14px;transform:translate(-50%,0) rotate(-4deg);height:440px}.nt.n1{top:40px}.nt.n2{top:150px}}
