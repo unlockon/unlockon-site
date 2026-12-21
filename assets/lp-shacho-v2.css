@@ -560,3 +560,5 @@ h2{font-size:28px;line-height:1.45}
 /* 上下の余白を詰める（12/21 植田さん「上下幅とりすぎ」） */
 .qb{padding:72px 24px}.sec{padding:96px 0}
 @media(max-width:760px){.qb{padding:44px 22px}.qb small{margin-top:10px}.sec{padding:60px 0}.end{padding:64px 0}}
+.h2s .nw{white-space:nowrap}
+@media(max-width:760px){h2.h2s{font-size:min(6.1vw,26px)}}
