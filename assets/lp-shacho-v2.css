@@ -618,3 +618,4 @@ h2{font-size:28px;line-height:1.45}
 .tl img{margin:0 auto;display:block}
 }
 @media(max-width:760px){.pcb2{display:none}}
+.cmp td:first-child{text-align:center}
