@@ -387,3 +387,7 @@ h2{font-size:28px;line-height:1.45}
 .fv h1 .nw{white-space:nowrap}
 .fv h1{font-size:56px}
 @media(max-width:760px){.fv h1{font-size:min(8.4vw,38px)}}
+/* FVラベルを大きく（12/21 植田さん） */
+.fv .tag{font-size:18px;font-weight:900;color:var(--gold);border:1.5px solid rgba(244,192,78,.6);background:rgba(244,192,78,.1);border-radius:999px;padding:9px 20px 9px 16px;letter-spacing:.04em}
+.fv .tag i{width:10px;height:10px}
+@media(max-width:760px){.fv .tag{font-size:15.5px;padding:8px 16px 8px 13px}}
