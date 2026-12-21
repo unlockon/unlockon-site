@@ -789,3 +789,6 @@
 .dk2 .pn2 b{white-space:nowrap;font-size:clamp(11px,3.5vw,15px)!important;line-height:1.55!important}
 .dk2 .pn2 b em{display:table;margin-top:2px}
 }
+/* 見出し：「、」「。」で改行（スマホだけ） */
+.dk2 h2 br.sp2{display:none}
+@media(max-width:760px){.dk2 h2 br.sp2{display:inline}.dk2 h2{font-size:clamp(17px,5.6vw,23px)!important}.dk2 h2 .ln.nw{white-space:nowrap}.dk2 h2[style*="--fs"]{font-size:var(--fs)!important}}
