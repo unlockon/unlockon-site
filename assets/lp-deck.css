@@ -807,3 +807,8 @@
 .dk2 .kick{display:inline-block!important;background:none!important;color:#1B2333!important;font-size:16px!important;font-weight:900!important;letter-spacing:.06em;padding:0 0 6px!important;border-radius:0!important;border-bottom:3px solid #D7263D;line-height:1.4!important;margin-bottom:16px!important}
 .dk2 .kick *{color:#1B2333!important}
 @media(max-width:760px){.dk2 .kick{font-size:14px!important;margin-bottom:12px!important}}
+.dk2 .msg .mb span{padding:5px 14px!important;white-space:nowrap}
+@media(max-width:760px){.dk2 .msg .mb span{display:inline-block!important;width:auto!important;min-width:84px;box-sizing:border-box;font-size:14px!important;padding:5px 16px!important;margin:0 0 8px!important;line-height:1.4}}
+@media(max-width:760px){.dk2 .msg .body p br{display:none}}
+@media(max-width:760px){.dk2 .msg .body p{word-break:normal!important}}
+@media(max-width:760px){.dk2 .msg .body p nobr{white-space:normal}}
