@@ -511,3 +511,13 @@ h2{font-size:28px;line-height:1.45}
 .vs .o s{margin-bottom:6px;line-height:1}
 .vs .ar{margin-bottom:16px}
 @media(max-width:760px){.vs{justify-content:center}.vs .o,.vs .me{align-items:center}.vs .o s{margin-bottom:5px}.vs .ar{margin-bottom:13px}}
+/* 濃い節を明るめの紺に（12/21 植田さん「背景色濃すぎ」） */
+.dk,.qb{background:var(--navy)}
+.end{background:radial-gradient(800px 400px at 50% 0%,rgba(244,192,78,.16),transparent 70%),var(--navy)}
+.qb small,.dk .huge p,.cut{color:#AEB8CA}
+/* SP固定バーは白地に */
+.spb{background:rgba(255,255,255,.96)!important;box-shadow:0 -6px 20px rgba(19,36,74,.12)!important;border-top:1px solid var(--line)}
+.spb .b-ghost{color:var(--navy2);border-color:var(--navy2)}
+.dk,.qb{background:var(--navy2)}
+.end{background:radial-gradient(800px 400px at 50% 0%,rgba(244,192,78,.16),transparent 70%),var(--navy2)}
+.cmp .me{background:var(--navy2)}
