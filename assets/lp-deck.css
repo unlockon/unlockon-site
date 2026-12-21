@@ -781,3 +781,11 @@
 .dk2 .steps>div{padding:12px!important}.dk2 .steps b{font-size:15px!important}.dk2 .steps small{font-size:12px!important}
 }
 @media(max-width:760px){.dk2 .mb{display:block!important}.dk2 .mb span{display:inline-block!important;margin:0 0 6px!important}.dk2 .mb p{font-size:13.5px!important}.dk2 .p4r img,.dk2 .phw img{width:48%!important}}
+/* 悩み（スマホ）：1列の横長カード、「、」までを1行目・赤字を2行目に固定 */
+@media(max-width:760px){
+.dk2 .pn2{grid-template-columns:1fr!important;gap:8px!important}
+.dk2 .pn2>div{flex-direction:row!important;text-align:left!important;padding:12px 12px!important;gap:10px!important}
+.dk2 .pn2 .pi{width:36px!important;height:36px!important}.dk2 .pn2 .pi svg{width:19px!important;height:19px!important}
+.dk2 .pn2 b{white-space:nowrap;font-size:clamp(11px,3.5vw,15px)!important;line-height:1.55!important}
+.dk2 .pn2 b em{display:table;margin-top:2px}
+}
