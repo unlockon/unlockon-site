@@ -477,3 +477,9 @@ h2{font-size:28px;line-height:1.45}
 .fvr .nt{display:none}
 .huge .hn{display:inline-flex;flex-direction:column;align-items:flex-end}
 .huge .hn span{margin-top:6px}
+/* 比較表：縦線＋左列に薄い色（12/21 植田さん） */
+.cmp td:not(.me):not(:first-child),.cmp th:not(.me):not(:first-child){border-left:1px solid var(--line)}
+.cmp td:first-child{background:var(--bg);border-left:1px solid var(--line)}
+.cmp tr:first-child th:first-child{background:none;border-bottom:1px solid var(--line)}
+.cmp tr:nth-child(2) td{border-top:1px solid var(--line)}
+.cmp tr:nth-child(2) td.me{border-top:none}
