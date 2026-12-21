@@ -472,3 +472,6 @@ h2{font-size:28px;line-height:1.45}
 @media(max-width:760px){.nt.n1{top:170px}.nt.n2{top:205px}.fvr{mask-image:linear-gradient(#000 82%,transparent)}}
 /* 見出しの強調はグラデーションなしの紺1色（12/21） */
 .fv h1 em{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:var(--navy2)}
+/* SPは通知を重ねない（12/21 配置バランス） */
+@media(max-width:760px){.fvr .nt{display:none}.fvr{height:320px}.fvr img{height:470px}}
+.fvr .nt{display:none}
