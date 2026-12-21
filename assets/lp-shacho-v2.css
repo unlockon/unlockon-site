@@ -483,3 +483,5 @@ h2{font-size:28px;line-height:1.45}
 .cmp tr:first-child th:first-child{background:none;border-bottom:1px solid var(--line)}
 .cmp tr:nth-child(2) td{border-top:1px solid var(--line)}
 .cmp tr:nth-child(2) td.me{border-top:none}
+.rp blockquote .nw2{white-space:nowrap}
+@media(max-width:760px){.rp blockquote{font-size:min(6.6vw,28px)}}
