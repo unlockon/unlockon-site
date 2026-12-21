@@ -393,3 +393,11 @@ h2{font-size:28px;line-height:1.45}
 @media(max-width:760px){.fv .tag{font-size:15.5px;padding:8px 16px 8px 13px}}
 /* ロゴの間は半角スペース分（12/21 植田さん） */
 .logo{gap:0}.logo b{margin-left:.28em}.logo small{margin-left:10px}
+/* 金色を減らす：金は見出しの強調・5万円・ボタンだけ（12/21 植田さん「黄色多く見える」） */
+.fv .tag{color:#fff;border-color:rgba(255,255,255,.28);background:rgba(255,255,255,.06)}
+.deal{border-color:rgba(255,255,255,.16)}
+.deal ul,.deal .dh{border-top-color:rgba(255,255,255,.12)}
+.deal .dh{background:rgba(255,255,255,.03)}
+.deal .dh b{color:#fff}
+.deal li:before{background-color:rgba(255,255,255,.16);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E")}
+.dp .cp{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.35)}
