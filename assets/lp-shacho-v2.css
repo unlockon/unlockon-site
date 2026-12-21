@@ -498,3 +498,4 @@ h2{font-size:28px;line-height:1.45}
 @media(max-width:760px){.vs{column-gap:14px}.vs .o s{margin-bottom:4px}.vs .ar{margin-bottom:14px}.vs .me em{--emx:118px;margin-bottom:6px}}
 .vs .me em{position:static;left:auto;margin:0 0 0 6px;font-size:12px}
 .vs .o s{margin-bottom:4px}
+.vs{align-items:baseline}.vs .o s{align-self:baseline;margin-bottom:0}.vs .me b{align-self:baseline}
