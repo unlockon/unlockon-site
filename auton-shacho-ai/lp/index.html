@@ -40,6 +40,19 @@
 .adf .btn{width:100%;justify-content:center;padding:20px 24px;font-size:17px}
 .b-u,.u{background:linear-gradient(transparent 62%,#FFE9A0 62%)}
 @media(max-width:760px){.adf{padding:20px 16px}}
+.fvr.doc{display:flex;align-items:center;justify-content:center;height:auto!important;min-height:520px;padding:40px 0}
+.fvr.doc:before{display:none}
+.fvr.doc img{position:static!important;transform:rotate(-3deg)!important;width:100%;max-width:560px;height:auto!important;border-radius:10px;border:6px solid #fff;box-shadow:0 30px 60px rgba(5,12,30,.45)!important;filter:none!important}
+.fvr.doc .dtag{position:absolute;right:6%;bottom:56px;background:var(--gold);color:var(--ink);font-weight:900;font-size:15px;padding:10px 18px;border-radius:999px;box-shadow:0 10px 24px rgba(0,0,0,.25);line-height:1.3;text-align:center}
+.fvr.doc .dtag b{display:block;font-size:11px;font-weight:700}
+.dg{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
+.dg figure{margin:0}.dg img{width:100%;height:auto;border-radius:8px;box-shadow:0 12px 28px rgba(19,36,74,.14);background:#fff}
+.dg figcaption{margin-top:14px;font-weight:900;font-size:17px;display:flex;gap:10px;align-items:baseline}
+.dg figcaption b{color:#C8323E;font-size:22px}
+.dctas{justify-content:center;margin-top:40px}
+@media(max-width:760px){.fvr.doc{min-height:0;padding:28px 18px 36px;margin-left:-22px;margin-right:-22px}.fvr.doc img{max-width:340px;border-width:4px}.fvr.doc .dtag{right:14px;bottom:18px;font-size:13px;padding:8px 14px}
+.dg{grid-template-columns:1fr;gap:22px;margin-top:28px}.dg figcaption{font-size:16px}}
+
 </style>
 </head>
 <body>
@@ -47,7 +60,7 @@
 
 <header class="hd" id="hd"><div class="w">
   <a class="logo" href="#top">AUTON <b>社長AI</b><small>by UNLOCK ON</small></a>
-  <nav class="nav"><a href="#how">仕組み</a><a href="#day">社長の1日</a><a href="#price">料金</a><a href="#form">無料資料</a></nav>
+  <nav class="nav"><a href="#how">仕組み</a><a href="#doc">資料の中身</a><a href="#price">料金</a><a href="#form">無料資料</a></nav>
   <div class="bt"><a class="btn b-gold" href="#form">無料資料</a></div>
 </div></header>
 
@@ -73,11 +86,9 @@
       <p>＋別途初期費用・<wbr>12か月契約</p>
     </div>
   </div>
-  <div class="fvr">
-    <img src="../img/phone_today_new.png" alt="AUTON 社長AIの「今日」の画面" width="330" height="600">
-    <div class="nt n1"><small>8:00</small>B社長への<wbr>返信文が<wbr>できました。<wbr>確認して<wbr>送るだけです。</div>
-    <div class="nt n2"><small>13:10</small>A社の<wbr>商談メモから、<wbr>Todoを<wbr>3件登録しました。</div>
-    <div class="nt n3"><small>17:30</small>山本さんの<wbr>見積もり、<wbr>期限まであと<wbr>1日です。</div>
+  <div class="fvr doc">
+    <img src="img/doc_cover.jpg" alt="無料資料「忙しい社長の毎日、AIに任せる10の仕事」の表紙" width="1200" height="675">
+    <span class="dtag">無料資料<b>PDF・全11ページ</b></span>
   </div>
 </div><span class="scr">SCROLL</span></section>
 
@@ -95,6 +106,18 @@
 </div></section>
 <div class="qb"><p>これ、<em>社長が<wbr>やる<wbr>仕事</em>ですか？</p><small>社長の<wbr>時間は、<wbr>会社で<wbr>いちばん<wbr>大事な<wbr>時間です。</small></div>
 
+<section class="sec lt" id="doc"><div class="w">
+  <span class="en">Free PDF</span>
+  <h2>資料で<wbr>分かること</h2>
+  <p class="sub">「忙しい<wbr>社長の<wbr>毎日、<wbr>AIに<wbr>任せる<wbr>10の仕事」<wbr>（PDF・全11ページ）を、<wbr>メールで<wbr>お送りします。</p>
+  <div class="dg">
+    <figure><img src="img/doc_p5.jpg" alt="資料のページ：社長の手間、AIに渡せる仕事" loading="lazy" width="900" height="506"><figcaption><b>01</b>AIに<wbr>渡せる<wbr>10の仕事と、<wbr>減る時間</figcaption></figure>
+    <figure><img src="img/doc_p6.jpg" alt="資料のページ：AUTON 社長AIのある社長の1日" loading="lazy" width="900" height="506"><figcaption><b>02</b>導入後の<wbr>社長の<wbr>1日</figcaption></figure>
+    <figure><img src="img/doc_p10.jpg" alt="資料のページ：料金と、資料請求の方へ" loading="lazy" width="900" height="506"><figcaption><b>03</b>料金と、<wbr>導入の<wbr>流れ</figcaption></figure>
+  </div>
+  <div class="ctas dctas"><a class="btn b-gold arw" href="#form">無料資料を<wbr>受け取る</a></div>
+</div></section>
+
 <section class="sec" id="how"><div class="w">
   <span class="en">How it works</span>
   <h2>つなぐだけ。<wbr>あとは<wbr>AIが、<br><em>拾って、<wbr>用意して、<wbr>追いかける。</em></h2>
@@ -108,68 +131,12 @@
     </div>
   </div>
 
-  <div class="steps">
-    <div class="stp"><span class="n">01</span><div><h3><small>CATCH</small>どこで<wbr>出した<wbr>指示も、<wbr>拾う。</h3><p>会議・LINE・電話・<wbr>メール。<wbr>社長が<wbr>出した<wbr>指示と<wbr>約束を、<wbr>AIが<wbr>担当と<wbr>期限つきの<wbr>Todoに<wbr>します。</p></div>
-      <div class="chat"><div class="u"><small>社長<wbr>（チャット）</small>山本さん、<wbr>来週中に<wbr>見積もり出しと<wbr>いて</div><div class="a"><small>AIが登録</small>見積もりの<wbr>提出／山本さん<wbr>／12/18まで</div></div></div>
-    <div class="stp"><span class="n">02</span><div><h3><small>PREPARE</small>返信も<wbr>段取りも、<wbr>先に<wbr>用意。</h3><p>商談の<wbr>あとの<wbr>御礼、<wbr>返信、<wbr>候補日時、<wbr>次の<wbr>商談の<wbr>事前シート。<wbr>AIが<wbr>先に<wbr>下書きし、<wbr>社長は<wbr>確認するだけです。</p></div>
-      <div class="chat"><div class="u"><small>13:00 商談が<wbr>終わる</small>A社 田中社長との<wbr>商談</div><div class="a"><small>AIが用意</small>御礼文と<wbr>次回の<wbr>候補日時が<wbr>できました。<wbr>確認して<wbr>「送る」を<wbr>押すだけです。</div></div></div>
-    <div class="stp"><span class="n">03</span><div><h3><small>FOLLOW</small>終わるまで、<wbr>追いかける。</h3><p>期限が<wbr>近い<wbr>もの・止まっている<wbr>ものを<wbr>毎朝<wbr>1枚で<wbr>知らせ、<wbr>催促文まで<wbr>用意します。</p></div>
-      <div class="chat"><div class="a"><small>毎朝<wbr>8:00</small>止まっている<wbr>仕事が<wbr>3件あります。<wbr>採用面接の<wbr>日程／山本さん<wbr>／着手な<wbr>し</div><div class="u"><small>社長</small>催促しておいて</div></div></div>
-  </div>
   <div class="ok"><span>送信は<wbr>必ず<wbr>社長の<wbr>確認後</span><span>社員は<wbr>今の<wbr>連絡手段の<wbr>まま</span><span>社長は<wbr>スマホの<wbr>アプリひとつ</span></div>
 </div></section>
 
-<section class="sec lt" id="day"><div class="w">
-  <span class="en">A day with AUTON</span>
-  <h2>社長は、<wbr>スマホで<br><em>確認して、<wbr>押すだけ。</em></h2>
-  <p class="sub">朝、<wbr>商談の<wbr>あと、<wbr>移動中、<wbr>夜。<wbr>社長の<wbr>1日に<wbr>合わせて、<wbr>AIが<wbr>先回りします。</p>
-  <div class="tl">
-    <div><span class="tm">8:00<small>朝</small></span><h3>今日やることが、<wbr>1画面に</h3><p>返事が要るもの・予定・<br class="pcb2">頼んだことが、<wbr>まとまって届く</p><img src="../img/phone_today_new.png" alt="今日の画面"></div>
-    <div><span class="tm">13:00<small>商談のあと</small></span><h3>御礼も返信も、<wbr>押すだけ</h3><p>夜に書いていた文面が、<br class="pcb2">もうできている</p><img src="../img/phone_chk_new.png" alt="確認の画面"></div>
-    <div><span class="tm">15:00<small>移動中</small></span><h3>話しかければ、<wbr>Todoに</h3><p>あとで連絡しようと<br class="pcb2">忘れていたことも、<wbr>その場で</p><img src="../img/phone_talk_new.png" alt="話す画面"></div>
-    <div><span class="tm">21:00<small>夜</small></span><h3>約束は、<wbr>聞けば分かる</h3><p>「C社長に何を約束してる？」<br class="pcb2">にAIが答える</p><img src="../img/phone_ask_new.png" alt="聞く画面"></div>
-  </div>
-</div></section>
 
-<section class="sec dk" id="jobs"><div class="w">
-  <span class="en">What AI takes over</span>
-  <div class="jw">
-    <div>
-      <h2>社長の手間、<br><span style="white-space:nowrap">10の仕事を<em>AIに渡す。</em></span></h2>
-      <div class="huge"><small>合わせて、<wbr>毎月</small><div class="hn"><b>30〜50</b><span>時間の<wbr>削減見込み</span></div><p>当社試算。<wbr>1日あたり約80〜140分。<wbr>効果は<wbr>業務量や<wbr>ご利用の<wbr>状況に<wbr>よって<wbr>異なります。</p></div>
-    </div>
-    <div class="bars">
-      <div class="bar">返信・新規の<wbr>下書き<i style="--v:100%"></i><b>月8〜12時間</b></div>
-      <div class="bar">候補日時の<wbr>提出<i style="--v:50%"></i><b>月4〜6時間</b></div>
-      <div class="bar">商談・面談の<wbr>事前シート<i style="--v:50%"></i><b>月4〜6時間</b></div>
-      <div class="bar">Web会議の<wbr>Todo化<i style="--v:40%"></i><b>月3〜5時間</b></div>
-      <div class="bar">指示・約束の<wbr>Todo化<i style="--v:30%"></i><b>月2〜4時間</b></div>
-      <div class="bar">御礼文の<wbr>作成<i style="--v:30%"></i><b>月2〜4時間</b></div>
-      <div class="bar">お店探し<i style="--v:30%"></i><b>月2〜4時間</b></div>
-      <div class="bar">Todoの<wbr>確認・催促<i style="--v:30%"></i><b>月2〜4時間</b></div>
-      <div class="bar">対面・電話の<wbr>Todo化<i style="--v:25%"></i><b>月2〜3時間</b></div>
-      <div class="bar">カレンダー登録<i style="--v:15%"></i><b>月1〜2時間</b></div>
-    </div>
-  </div>
-  <details class="cut" id="cutnote"><summary>削減時間の<wbr>算出根拠を<wbr>見る</summary>
-    <p>手作業の<wbr>時間から、<wbr>AIが<wbr>用意した<wbr>下書き・要約を<wbr>社長が<wbr>確認する<wbr>時間を<wbr>差し引いています。<wbr>社長1人・月22営業日、<wbr>会議 月10〜16件・商談 月10〜15件・会食 月5〜7件の<wbr>場合。</p>
-    <table>
-      <tr><th>作業と<wbr>根拠</th><th>月の削減</th></tr>
-      <tr><td>返信・新規の<wbr>下書き：1日5〜7通×約6分<wbr>（メール1通の<wbr>作成 平均5分56秒：日本ビジネスメール協会 2021）</td><td>8〜12時間</td></tr>
-      <tr><td>候補日時の<wbr>提出：日程調整など<wbr>1日26.5分<wbr>（Acall 2024）の<wbr>うち5〜7割</td><td>4〜6時間</td></tr>
-      <tr><td>商談・面談の<wbr>事前シート：商談 月10〜15件×約30分<wbr>（管理職の<wbr>事前準備 平均36.7分：パーソルプロセス&amp;テクノロジー 2023）</td><td>4〜6時間</td></tr>
-      <tr><td>Web会議の<wbr>Todo化：会議 月10〜16件×決定事項・Todoの<wbr>整理 約20分<wbr>（当社の<wbr>推測。<wbr>参考：会議後の<wbr>まとめに<wbr>30分以上<wbr>かける<wbr>人46.1%）</td><td>3〜5時間</td></tr>
-      <tr><td>指示・約束の<wbr>Todo化：口頭・チャットの<wbr>指示 1日6〜10件×約1.5分<wbr>（当社の<wbr>推測）</td><td>2〜4時間</td></tr>
-      <tr><td>御礼文の<wbr>作成：御礼 月20〜35通×約8分</td><td>2〜4時間</td></tr>
-      <tr><td>お店探し：会食 月5〜7件×約30〜40分<wbr>（当社の<wbr>推測）</td><td>2〜4時間</td></tr>
-      <tr><td>Todoの<wbr>確認・催促：1日7〜13分<wbr>（当社の<wbr>推測）</td><td>2〜4時間</td></tr>
-      <tr><td>対面・電話の<wbr>Todo化：月12〜16件×約13分</td><td>2〜3時間</td></tr>
-      <tr><td>カレンダー登録：予定 月40〜60件×約2分<wbr>（移動時間を<wbr>含む、<wbr>当社の<wbr>推測）</td><td>1〜2時間</td></tr>
-      <tr><td>合計<wbr>（1か月あたり）</td><td>約30〜50時間</td></tr>
-    </table>
-    <p>調査は<wbr>いずれも<wbr>社長を<wbr>対象とした<wbr>調査ではありません。</p>
-  </details>
-</div></section>
+
+
 
 <section class="sec" id="price"><div class="w">
   <div class="prw">
