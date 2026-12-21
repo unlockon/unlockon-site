@@ -706,3 +706,5 @@ h2{font-size:28px;line-height:1.45}
 @media(max-width:760px){.fv .kpi{margin-bottom:26px!important;border-top:none}.fv .kpi + .vsn + .ctas,.fv .ctas{margin-top:26px!important}}
 .fv .kpi dt{white-space:nowrap}@media(max-width:760px){.fv .kpi dt{font-size:10px;letter-spacing:0}}
 .fv .kpi dd i{font-style:normal}.fv .kpi .m2{display:none}@media(max-width:760px){.fv .kpi .m1{display:none}.fv .kpi .m2{display:inline}}
+@media(min-width:761px){.fv .ctas{display:grid!important;width:max-content;justify-items:center;row-gap:18px}.fv .ctas .tl2{margin:0!important}.fv .ctas p{justify-self:start;margin:4px 0 0!important}}
+@media(min-width:761px){.fv .ctas p{justify-self:center;margin:-6px 0 0!important}}
