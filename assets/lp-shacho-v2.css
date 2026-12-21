@@ -547,3 +547,13 @@ h2{font-size:28px;line-height:1.45}
 .stepsf p{font-size:13px}
 }
 @media(max-width:760px){.pcb{display:none}}
+/* 代表メッセージは明るい地に（最後の申込みと境目をつける、12/21） */
+#msg{color:var(--tx)}
+#msg .en{color:var(--navy2)}
+#msg .rp blockquote em{color:var(--navy2)}
+#msg .rp p{color:#3F4A5C}
+#msg .rp p b{color:var(--ink);border-bottom-color:var(--gold)}
+#msg .sig small{color:var(--sub)}
+#msg .sig div{border-top-color:var(--line);color:var(--tx)}
+#msg .sig div b{color:var(--navy2)}
+#msg{background:#fff}
