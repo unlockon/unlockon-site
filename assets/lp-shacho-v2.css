@@ -704,3 +704,5 @@ h2{font-size:28px;line-height:1.45}
 .fv .kpi small{display:block;margin-top:5px;font-size:10px;color:var(--sub)}
 }
 @media(max-width:760px){.fv .kpi{margin-bottom:26px!important;border-top:none}.fv .kpi + .vsn + .ctas,.fv .ctas{margin-top:26px!important}}
+.fv .kpi dt{white-space:nowrap}@media(max-width:760px){.fv .kpi dt{font-size:10px;letter-spacing:0}}
+.fv .kpi dd i{font-style:normal}.fv .kpi .m2{display:none}@media(max-width:760px){.fv .kpi .m1{display:none}.fv .kpi .m2{display:inline}}
