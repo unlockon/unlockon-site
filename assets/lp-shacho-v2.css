@@ -359,3 +359,8 @@ h2{font-size:28px;line-height:1.45}
 .price{text-align:center}
 .price .yen{justify-content:center}
 .price ul{justify-content:center;text-align:left}
+/* 料金：主役（月5万）→追加料金の順（12/21） */
+.pd2{margin-top:48px}
+.pd2 h3{font-size:15px;font-weight:900;color:var(--sub);margin:0 0 4px;letter-spacing:.04em}
+.pd2 dl{display:grid;grid-template-columns:1fr 1fr;gap:0 48px}
+@media(max-width:760px){.pd2{margin-top:32px}.pd2 dl{grid-template-columns:1fr}}
