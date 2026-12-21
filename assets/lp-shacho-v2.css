@@ -562,3 +562,42 @@ h2{font-size:28px;line-height:1.45}
 @media(max-width:760px){.qb{padding:44px 22px}.qb small{margin-top:10px}.sec{padding:60px 0}.end{padding:64px 0}}
 .h2s .nw{white-space:nowrap}
 @media(max-width:760px){h2.h2s{font-size:min(6.1vw,26px)}}
+/* PCのFVを大きく（12/21 植田さん「なんか小さい」） */
+@media(min-width:761px){
+.fv .ld{font-size:20px}
+.vs{column-gap:28px;gap:28px;padding:22px 0;max-width:640px}
+.vs small{font-size:15px}
+.vs .o s{font-size:34px;margin-bottom:10px}
+.vs .ar{width:44px;margin-bottom:26px}
+.vs .me b{font-size:36px}
+.vs .me b span{font-size:104px}
+.vs .me em{font-size:14px}
+.vsn{font-size:16px;gap:8px 28px}.vsn b{font-size:19px}.vsn small{font-size:12px}
+.ctas .btn{font-size:18px;padding:22px 40px}
+.tl2{font-size:17px}
+.fvr{height:720px}.fvr img{height:700px}
+}
+@media(min-width:761px){.fv .w{padding-top:104px;padding-bottom:56px}.fv .ld{margin-bottom:24px}.vs{padding:14px 0;margin-bottom:12px}.vsn{font-size:15px;margin-bottom:26px;flex-wrap:nowrap}.vsn b{font-size:17px}.fv h1{margin:16px 0 18px}}
+/* FVにインパクト：右側を紺で大きく区切り、画面を浮かせる（12/21） */
+@media(min-width:761px){
+.fv{background:linear-gradient(90deg,#fff 0,#F5F7FB 62%,var(--navy2) 62%,var(--navy2) 100%)}
+.fv:after{mask-image:linear-gradient(90deg,#000 55%,transparent 62%)}
+.fv:before{display:none}
+.fvr:before{content:'';position:absolute;width:560px;height:560px;left:50%;top:50%;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(closest-side,rgba(244,192,78,.35),rgba(244,192,78,0))}
+.fvr img{filter:drop-shadow(0 40px 60px rgba(5,12,30,.5))}
+.fvr .tagf{position:absolute;right:-10px;bottom:60px;background:var(--gold);color:var(--ink);font-weight:900;font-size:15px;padding:10px 18px;border-radius:999px;box-shadow:0 10px 24px rgba(0,0,0,.25)}
+.hd{background:rgba(255,255,255,.96)}
+}
+@media(max-width:760px){
+.fvr{background:var(--navy2);mask-image:none;border-radius:0;margin-top:22px;height:300px}
+.fvr img{top:28px}
+}
+/* 仕組み：PCで右の3つを大きく、図と釣り合わせる（12/21） */
+@media(min-width:761px){
+.hw{grid-template-columns:1.05fr .95fr;gap:48px}
+.outs{gap:0;border-left:3px solid var(--gold);padding-left:36px}
+.outs div{font-size:28px;gap:20px;padding:22px 0;border-bottom:1px solid var(--line)}
+.outs div:last-child{border-bottom:none}
+.outs div i{width:52px;height:52px;font-size:17px}
+.outs div span{font-size:16px;display:block;margin-top:6px}
+}
