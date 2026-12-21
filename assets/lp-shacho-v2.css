@@ -485,3 +485,16 @@ h2{font-size:28px;line-height:1.45}
 .cmp tr:nth-child(2) td.me{border-top:none}
 .rp blockquote .nw2{white-space:nowrap}
 @media(max-width:760px){.rp blockquote{font-size:min(6.6vw,28px)}}
+/* 比較の左右をそろえる：ラベル行・金額行を同じ高さに（12/21） */
+.vs{display:grid;grid-template-columns:auto auto 1fr;grid-template-rows:auto auto;align-items:end;column-gap:22px;row-gap:2px}
+.vs .o,.vs .me{display:contents}
+.vs .o small{grid-column:1;grid-row:1}
+.vs .o s{grid-column:1;grid-row:2;align-self:end;margin-bottom:6px}
+.vs .ar{grid-column:2;grid-row:2;align-self:end;margin-bottom:18px}
+.vs .me small{grid-column:3;grid-row:1}
+.vs .me b,.vs .me em{grid-column:3;grid-row:2}
+.vs .me b{display:inline-block}
+.vs .me em{justify-self:start;align-self:end;margin-left:0;margin-bottom:8px;position:relative;left:var(--emx,150px)}
+@media(max-width:760px){.vs{column-gap:14px}.vs .o s{margin-bottom:4px}.vs .ar{margin-bottom:14px}.vs .me em{--emx:118px;margin-bottom:6px}}
+.vs .me em{position:static;left:auto;margin:0 0 0 6px;font-size:12px}
+.vs .o s{margin-bottom:4px}
