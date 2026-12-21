@@ -607,3 +607,14 @@ h2{font-size:28px;line-height:1.45}
 .ok span{background:var(--navy2);color:#fff;border-radius:16px;padding:22px 20px;font-size:18px;justify-content:center;text-align:center}
 .ok span:before{width:26px;height:26px;background-size:15px}
 @media(max-width:760px){.ok{grid-template-columns:1fr;gap:10px;margin-top:36px}.ok span{font-size:16px;padding:16px;justify-content:flex-start;text-align:left}}
+/* 社長の1日（PC）：中央寄せ・行数をそろえる（12/21） */
+@media(min-width:761px){
+.tl:before{display:none}
+.tl>div{text-align:center}
+.tl .tm{background:none;padding:0;display:block}
+.tl .tm small{display:block;margin:8px 0 0}
+.tl h3{font-size:19px;white-space:nowrap}
+.tl p{font-size:14px;white-space:nowrap;min-height:2.6em}
+.tl img{margin:0 auto;display:block}
+}
+@media(max-width:760px){.pcb2{display:none}}
