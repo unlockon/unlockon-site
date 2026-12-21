@@ -602,3 +602,8 @@ h2{font-size:28px;line-height:1.45}
 .outs div span{font-size:16px;display:block;margin-top:6px}
 }
 .stp .n{color:var(--navy2);-webkit-text-stroke:0}
+/* 安心ポイント3つを、等幅の3枚にして強く（12/21） */
+.ok{display:grid!important;grid-template-columns:repeat(3,1fr);gap:16px;border-top:none;padding-top:0;margin-top:56px}
+.ok span{background:var(--navy2);color:#fff;border-radius:16px;padding:22px 20px;font-size:18px;justify-content:center;text-align:center}
+.ok span:before{width:26px;height:26px;background-size:15px}
+@media(max-width:760px){.ok{grid-template-columns:1fr;gap:10px;margin-top:36px}.ok span{font-size:16px;padding:16px;justify-content:flex-start;text-align:left}}
