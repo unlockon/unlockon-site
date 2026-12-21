@@ -441,3 +441,27 @@ h2{font-size:28px;line-height:1.45}
 .tl2{font-size:14px}
 }
 @media(max-width:760px){.fvr{height:310px;margin-top:20px}.fvr img{top:14px;transform:translate(-50%,0) rotate(-4deg);height:440px}.nt.n1{top:40px}.nt.n2{top:150px}}
+/* ===== FV 白ベース（12/21 植田さん「背景は白ベースの方がいい」） ===== */
+.hd,.hd.sc{background:rgba(255,255,255,.94);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line)}
+.logo{color:var(--ink)}.logo b{color:#D7263D}.logo small{color:var(--sub)}
+.nav a{color:var(--tx)}
+.fv{background:linear-gradient(180deg,#FFFFFF 0%,#F2F5FA 100%);color:var(--ink)}
+.fv:before{background:radial-gradient(closest-side,rgba(31,59,115,.10),transparent)}
+.fv:after{background-image:linear-gradient(rgba(19,36,74,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(19,36,74,.05) 1px,transparent 1px)}
+.fv h1 em{background:linear-gradient(90deg,var(--navy2),#2F5BB0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.tag2{color:var(--navy)}
+.fv .ld{color:#4A5568}
+.vs{border-color:var(--line)}
+.vs small,.vs .me em{color:var(--sub)}
+.vs .o s{color:#9AA4B8}
+.vs .ar{background:#B8C1D2}.vs .ar:after{border-left-color:#8E98AB}
+.vs .me b{color:var(--ink)}
+.vs .me b span{color:var(--navy2);background:linear-gradient(transparent 68%,rgba(244,192,78,.75) 68%,rgba(244,192,78,.75) 92%,transparent 92%);padding:0 4px}
+.vsn{color:#4A5568}.vsn b{color:var(--ink)}.vsn small{color:var(--sub)}
+.tl2{color:var(--navy2);text-decoration-color:rgba(31,59,115,.35)}
+.fv .ctas p{color:var(--sub)}
+.fvr img{filter:drop-shadow(0 30px 50px rgba(19,36,74,.28))}
+.nt{box-shadow:0 16px 36px rgba(19,36,74,.18);border:1px solid var(--line)}
+.scr{color:#9AA4B8}
+@media(max-width:760px){.fvr{mask-image:linear-gradient(#000 72%,transparent)}}
+.vs .me b span{background:none;padding:0;color:#E0A21B}
