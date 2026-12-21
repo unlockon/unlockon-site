@@ -688,3 +688,19 @@ h2{font-size:28px;line-height:1.45}
 .fv:after,.fv:before{display:none!important}
 @media(min-width:761px){.fv{background:linear-gradient(90deg,#fff 0,#fff 62%,var(--navy2) 62%)!important}.fv .w{background:none!important;box-shadow:none!important}}
 @media(min-width:761px){.fvr img{filter:drop-shadow(0 24px 36px rgba(8,20,48,.35))!important}}
+/* 12/21 数字3つ：各列を中央寄せ、SPも同じ見せ方に */
+@media(min-width:761px){
+.fv .kpi div{text-align:center;padding:0 20px}
+.fv .kpi div:first-child{padding-left:0}
+}
+@media(max-width:760px){
+.fv .w .vs,.fv .w .vsn{display:none!important}
+.fv .kpi{order:5;display:grid;grid-template-columns:1fr 1.35fr 1fr;width:100%;margin:22px 0 0;padding:18px 0 0;border-top:1px solid #CBD3E1}
+.fv .kpi div{text-align:center;padding:0 6px;border-left:1px solid #CBD3E1}
+.fv .kpi div:first-child{border-left:none}
+.fv .kpi dt{font-size:11px;font-weight:700;color:var(--sub)}
+.fv .kpi dd{margin:4px 0 0;font-size:13px;font-weight:900;color:var(--navy2);line-height:1.1;white-space:nowrap}
+.fv .kpi dd b{font-size:30px;color:var(--navy2)}
+.fv .kpi small{display:block;margin-top:5px;font-size:10px;color:var(--sub)}
+}
+@media(max-width:760px){.fv .kpi{margin-bottom:26px!important;border-top:none}.fv .kpi + .vsn + .ctas,.fv .ctas{margin-top:26px!important}}
