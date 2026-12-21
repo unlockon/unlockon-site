@@ -710,3 +710,17 @@ h2{font-size:28px;line-height:1.45}
 @media(min-width:761px){.fv .ctas p{justify-self:center;margin:-6px 0 0!important}}
 .fv .kpi dd b{color:#E0A21B!important}
 @media(min-width:761px){.fv .ctas p{justify-self:center!important;text-align:center!important;width:auto!important}}
+/* 12/21 向いている社長：左の太線をやめ、一言＝吹き出し／AI＝青い枠に分ける */
+#fit .fit div{border:1px solid #DCE2EC!important;border-left:1px solid #DCE2EC!important;border-radius:16px;padding:28px 28px 26px!important;box-shadow:0 6px 18px rgba(19,36,74,.06);display:flex;flex-direction:column}
+#fit .fit small{order:-1;align-self:flex-start;background:#EEF2F8;color:var(--navy2);font-size:12.5px;font-weight:700;padding:4px 10px;border-radius:999px;margin:0 0 12px}
+#fit .fit h3{margin:0 0 16px}
+#fit .fit q{background:#F3F5F9;border-radius:4px 14px 14px 14px;padding:12px 16px;font-size:16px;font-weight:700;line-height:1.6}
+#fit .fit p{margin:12px 0 0;background:#E8F0FF;border:1px solid #C7D8FB;border-radius:14px 4px 14px 14px;padding:12px 16px;font-size:15.5px;line-height:1.6;color:var(--navy2)}
+#fit .fit p:before{content:'AIが';display:block;font-size:11.5px;font-weight:800;color:#2F6FD6;margin-bottom:2px}
+@media(max-width:760px){
+#fit .fit{gap:14px}
+#fit .fit div{padding:22px 18px 20px!important}
+#fit .fit h3{font-size:20px;margin-bottom:12px}
+#fit .fit q{font-size:14.5px;padding:10px 14px}
+#fit .fit p{font-size:14.5px;padding:10px 14px}
+}
