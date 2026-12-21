@@ -557,3 +557,6 @@ h2{font-size:28px;line-height:1.45}
 #msg .sig div{border-top-color:var(--line);color:var(--tx)}
 #msg .sig div b{color:var(--navy2)}
 #msg{background:#fff}
+/* 上下の余白を詰める（12/21 植田さん「上下幅とりすぎ」） */
+.qb{padding:72px 24px}.sec{padding:96px 0}
+@media(max-width:760px){.qb{padding:44px 22px}.qb small{margin-top:10px}.sec{padding:60px 0}.end{padding:64px 0}}
