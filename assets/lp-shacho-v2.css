@@ -734,3 +734,5 @@ h2{font-size:28px;line-height:1.45}
 .fv .kpi div:nth-child(3) dd b{font-size:48px!important;margin-right:4px}
 .fv .kpi div:nth-child(3) dd{padding-top:6px}
 @media(max-width:760px){.fv .kpi{column-gap:6px}.fv .kpi div{padding:12px 4px!important;border-radius:10px}.fv .kpi div:nth-child(3) dd b{font-size:26px!important}.fv .kpi div:nth-child(3) dd{padding-top:3px}}
+/* 12/21 PCのFVボタン：無料相談の右に資料リンク、注記は下で左寄せ */
+@media(min-width:761px){.fv .ctas{display:flex!important;flex-wrap:wrap;align-items:center;column-gap:28px!important;row-gap:10px!important;width:auto!important}.fv .ctas p{width:100%!important;justify-self:auto!important;text-align:left!important;margin:0!important}}
