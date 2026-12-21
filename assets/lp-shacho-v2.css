@@ -640,3 +640,24 @@ h2{font-size:28px;line-height:1.45}
 #fit .fit p{font-size:15.5px}
 .tgt div{font-size:16px;padding:20px 22px}
 }
+/* 12/21 PCのFV：取り消し線の比較をやめ、数字3つを1列に */
+.kpi{display:none}
+@media(min-width:761px){
+.fv .vs,.fv .vsn{display:none}
+.kpi{display:grid;grid-template-columns:1.1fr 1.25fr 1fr;margin:40px 0 0;padding:26px 0 0;border-top:1px solid #CBD3E1;max-width:640px}
+.kpi div{padding:0 24px;border-left:1px solid #CBD3E1}
+.kpi div:first-child{padding-left:0;border-left:none}
+.kpi dt{font-size:14px;font-weight:700;color:var(--sub);letter-spacing:.04em}
+.kpi dd{margin:4px 0 0;font-size:22px;font-weight:900;color:var(--navy2);line-height:1.1;white-space:nowrap}
+.kpi dd b{font-size:56px;letter-spacing:-.01em;margin-right:2px}
+.kpi div:first-child dd b{font-size:64px}
+.kpi small{display:block;margin-top:8px;font-size:13px;color:var(--sub);font-weight:500}
+.fv .ctas{margin-top:36px}
+}
+@media(min-width:761px){
+.fv .w .vs,.fv .w .vsn{display:none!important}
+.fv .kpi dd b{display:inline!important;font-size:56px!important;color:var(--navy2)!important}
+.fv .kpi div:first-child dd b{font-size:64px!important}
+.fv .kpi dd{display:block!important}
+}
+@media(min-width:761px){.fv .kpi div:first-child dd b{font-size:56px!important}}
