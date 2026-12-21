@@ -680,3 +680,7 @@ h2{font-size:28px;line-height:1.45}
 .br.me b{font-size:23px}
 .bars small{font-size:11px}
 }
+/* 12/21 AIの吹き出しは紺ベタをやめ、アプリの「頼んだこと」と同じ青系に */
+.chat .a{background:#E8F0FF;color:var(--navy2);border:1px solid #C7D8FB}
+.chat .a small{color:#2F6FD6;display:flex;align-items:center;gap:6px}
+.chat .a small:before{content:'';width:7px;height:7px;border-radius:50%;background:#2F6FD6}
