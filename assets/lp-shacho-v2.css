@@ -619,3 +619,24 @@ h2{font-size:28px;line-height:1.45}
 }
 @media(max-width:760px){.pcb2{display:none}}
 .cmp td:first-child{text-align:center}
+/* 12/21 見やすさ：比較表・向いている社長・対象帯 */
+.cmp th,.cmp td{border-color:#C9D0DC}
+.cmp td:first-child{background:#E9EDF4;color:var(--tx);font-size:16px}
+.cmp td{color:var(--tx)}
+#fit .fit{border-top:none;gap:16px}
+#fit .fit div{background:#fff;border:1px solid #D3D9E4!important;border-left:5px solid var(--navy2)!important;border-radius:14px;padding:30px 32px!important}
+#fit .fit h3{font-size:26px}
+#fit .fit small{font-size:14.5px;color:#4A5366}
+#fit .fit q{font-size:18px;color:var(--tx)}
+#fit .fit p{font-size:17px}
+#fit .fit p:before{font-size:14.5px;color:#4A5366}
+.tgt div{font-size:19px;padding:28px 32px}
+@media(max-width:760px){
+.cmp td:first-child{font-size:13px}
+#fit .fit div{padding:22px 20px!important}
+#fit .fit h3{font-size:21px}
+#fit .fit small{font-size:13px}
+#fit .fit q{font-size:16px}
+#fit .fit p{font-size:15.5px}
+.tgt div{font-size:16px;padding:20px 22px}
+}
