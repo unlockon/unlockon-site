@@ -323,3 +323,35 @@ h2{font-size:28px;line-height:1.45}
 .orb .nd i{width:clamp(44px,11vw,64px);aspect-ratio:1;border-radius:28%;background:var(--c);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 18px rgba(11,21,40,.16)}
 .orb .nd i svg{width:46%;height:46%;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 @media(max-width:760px){.hw{grid-template-columns:1fr;gap:36px;margin-top:36px}.orb{max-width:360px}}
+/* FV deal: ここまで全部で月5万円 */
+.deal{display:grid;grid-template-columns:1fr auto;gap:0;margin:0 0 36px;border:1px solid rgba(244,192,78,.35);border-radius:18px;background:rgba(255,255,255,.04);overflow:hidden;max-width:640px}
+.deal ul{list-style:none;margin:0;padding:22px 24px;display:flex;flex-direction:column;gap:9px}
+.deal li{position:relative;padding-left:26px;font-size:15px;font-weight:700;color:#E6EAF1;line-height:1.5}
+.deal li:before{content:'';position:absolute;left:0;top:3px;width:17px;height:17px;border-radius:50%;background:var(--gold) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230B1528' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/10px no-repeat}
+.deal li.h{margin-top:4px;padding-top:11px;border-top:1px dashed rgba(255,255,255,.18);color:#fff}
+.deal li.h:before{top:14px}
+.deal li.h b{color:var(--gold);font-size:18px}
+.deal li.h small{font-size:11px;color:#9AA4B8;font-weight:500}
+.dp{background:linear-gradient(160deg,#1C2E55,#0F1C38);padding:20px 28px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;border-left:1px solid rgba(244,192,78,.35)}
+.dp small{font-size:12.5px;color:#C9D1DF;font-weight:700}
+.dp .yn{display:flex;align-items:baseline;gap:4px;color:var(--gold);line-height:1;margin:6px 0 8px}
+.dp .yn i{font-style:normal;font-size:15px;font-weight:900;color:#fff;margin-right:4px}
+.dp .yn b{font-size:84px;font-weight:900;letter-spacing:-.03em}
+.dp .yn em{font-style:normal;font-size:26px;font-weight:900}
+.dp span{font-size:11.5px;color:#9AA4B8;font-weight:700}
+.dp .cp{margin-top:10px;background:var(--gold);color:var(--ink);padding:5px 10px;border-radius:6px;font-size:11.5px;font-weight:900}
+@media(max-width:760px){
+.deal{grid-template-columns:1fr;margin-bottom:24px}
+.deal ul{padding:16px 18px;gap:7px}
+.deal li{font-size:14px}
+.deal li.h b{font-size:16px}
+.dp{border-left:none;border-top:1px solid rgba(244,192,78,.35);padding:16px 18px;display:grid;grid-template-columns:auto 1fr;column-gap:14px;align-items:center}
+.dp small{grid-column:1/-1}
+.dp .yn{margin:4px 0 0;grid-row:2 / span 2}
+.dp .yn b{font-size:64px}
+.dp .yn em{font-size:22px}
+.dp span{grid-column:2}
+.dp .cp{margin-top:6px;justify-self:start}
+}
+/* 悩みの番号に色（12/21 植田さん「色あった方が」） */
+.pl b{color:transparent;background:linear-gradient(135deg,#F7CF6B,#E2A42B);-webkit-background-clip:text;background-clip:text;-webkit-text-stroke:0}
