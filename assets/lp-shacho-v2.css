@@ -750,3 +750,5 @@ h2{font-size:28px;line-height:1.45}
 .en,.dk .en{color:#C8323E!important}.dk .en{color:#FF6B7A!important}
 .tag2:before,.tag2:after{background:#C8323E!important}
 .pl b{background:linear-gradient(135deg,#E0505E,#C8323E)!important;-webkit-background-clip:text!important;background-clip:text!important}
+/* 12/21 スマホ：アプリ画面の紺帯の下に出ていた薄い余白を消す */
+@media(max-width:760px){.fv .w{padding-bottom:0!important}.fv .scr{display:none}}
