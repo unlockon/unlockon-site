@@ -475,3 +475,5 @@ h2{font-size:28px;line-height:1.45}
 /* SPは通知を重ねない（12/21 配置バランス） */
 @media(max-width:760px){.fvr .nt{display:none}.fvr{height:320px}.fvr img{height:470px}}
 .fvr .nt{display:none}
+.huge .hn{display:inline-flex;flex-direction:column;align-items:flex-end}
+.huge .hn span{margin-top:6px}
