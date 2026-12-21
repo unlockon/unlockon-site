@@ -401,3 +401,7 @@ h2{font-size:28px;line-height:1.45}
 .deal .dh b{color:#fff}
 .deal li:before{background-color:rgba(255,255,255,.16);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E")}
 .dp .cp{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.35)}
+/* 見出しのバランス：1行目を小さく、金の2行を大きく（12/21） */
+.fv h1 .nw{font-size:.7em;display:inline-block;margin-bottom:.1em}
+.fv h1{font-size:72px;line-height:1.18}
+@media(max-width:760px){.fv h1{font-size:min(13vw,56px)}}
