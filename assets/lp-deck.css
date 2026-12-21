@@ -802,3 +802,4 @@
 .dk2 .cta3 .c3t b{color:#fff!important}
 .dk2 .cta3 .c3t span{color:#FFD25E!important}
 .dk2 .bub i{display:table!important;margin:0 0 6px!important}
+@media(max-width:760px){.dk2 h2 .hsum{display:flex!important;flex-wrap:wrap;align-items:baseline;gap:2px 4px;width:100%;box-sizing:border-box;white-space:normal!important;margin:18px 0 4px!important;padding:10px 14px!important;font-size:14px!important;line-height:1.3}.dk2 h2 .hsum b{font-size:26px!important;margin:0 2px!important}.dk2 h2 .hsum small{font-size:11.5px!important}}
