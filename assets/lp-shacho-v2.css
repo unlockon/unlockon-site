@@ -755,3 +755,6 @@ h2{font-size:28px;line-height:1.45}
 .cut th{padding:6px;font-size:12px;font-weight:700;color:#B9C2D3;text-align:left;border-bottom:1px solid rgba(255,255,255,.18)}.cut th:last-child{text-align:right;white-space:nowrap}
 /* 12/21 仕組みの番号01〜03も赤（悩みの番号とそろえる） */
 .stp .n{color:#C8323E!important}
+/* 12/21 スマホ：FV下のアプリ画面を切らずに全部見せる／FVの数字を赤（社長AIの色）に */
+@media(max-width:760px){.fvr{height:500px!important;mask-image:none!important;-webkit-mask-image:none!important}.fvr img{height:440px!important;top:30px!important}}
+.fv .kpi dd b{color:#C8323E!important}
