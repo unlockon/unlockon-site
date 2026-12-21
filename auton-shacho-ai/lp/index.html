@@ -17,7 +17,7 @@
 <link rel="icon" href="../../assets/UNLOCKON_icon_white-bg.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&family=Great+Vibes&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../assets/lp-shacho-v2.css?v=20261222q">
 <script src="../../assets/analytics.js" defer></script>
 <script src="../../assets/ads.js" defer></script>
@@ -107,6 +107,17 @@ html body .fvr.doc .dtag.pz.pz.pz.pz,html.ss-xmas body .fvr.doc .dtag.pz.pz.pz.p
 html body .fvr.doc .dtag.pz.pz.pz.pz:before{display:block!important;content:'';position:absolute;inset:5px;border:1px solid rgba(244,210,122,.7)!important;border-radius:12px;pointer-events:none}
 html body .fvr.doc .dtag.pz.pz.pz.pz b,html.ss-xmas body .fvr.doc .dtag.pz.pz.pz.pz b{color:#F7D98A!important;opacity:1!important}
 html body .fvr.doc .dtag.pz.pz.pz.pz .gf,html.ss-xmas body .fvr.doc .dtag.pz.pz.pz.pz .gf{color:#F7D98A!important;background:none!important}
+/* 札：クリスマスカード風（深い赤＋光の粒＋金の文字）*/
+html body .fvr.doc .dtag.pz.pz.pz.pz,html.ss-xmas body .fvr.doc .dtag.pz.pz.pz.pz,html.ss-ny body .fvr.doc .dtag.pz.pz.pz.pz{background:radial-gradient(circle at 8% 22%,rgba(255,255,255,0.9) 0,rgba(255,255,255,0) 2px),radial-gradient(circle at 16% 78%,rgba(255,255,255,0.7) 0,rgba(255,255,255,0) 1.5px),radial-gradient(circle at 30% 12%,rgba(255,255,255,0.6) 0,rgba(255,255,255,0) 1.5px),radial-gradient(circle at 44% 86%,rgba(255,255,255,0.8) 0,rgba(255,255,255,0) 2px),radial-gradient(circle at 62% 18%,rgba(255,255,255,0.7) 0,rgba(255,255,255,0) 1.5px),radial-gradient(circle at 74% 80%,rgba(255,255,255,0.9) 0,rgba(255,255,255,0) 2px),radial-gradient(circle at 88% 30%,rgba(255,255,255,0.8) 0,rgba(255,255,255,0) 2px),radial-gradient(circle at 94% 70%,rgba(255,255,255,0.6) 0,rgba(255,255,255,0) 1.5px),radial-gradient(circle at 52% 50%,rgba(255,255,255,0.35) 0,rgba(255,255,255,0) 1.5px),radial-gradient(circle at 18% 30%,rgba(255,150,150,.35) 0,rgba(255,150,150,0) 26px),radial-gradient(circle at 82% 65%,rgba(255,170,150,.3) 0,rgba(255,170,150,0) 30px),radial-gradient(ellipse at 50% 40%,#D8404C 0%,#B3202E 55%,#8E1522 100%)!important;color:#F7D98A!important;border:1px solid #D9A93E!important;box-shadow:0 14px 30px rgba(142,21,34,.4),inset 0 1px 0 rgba(255,255,255,.25)!important}
+html body .fvr.doc .dtag.pz.pz.pz.pz:before{display:block!important;content:'';position:absolute;inset:5px;border:1px solid rgba(244,210,122,.75)!important;border-radius:12px;pointer-events:none}
+html body .fvr.doc .dtag.pz.pz.pz.pz,html.ss-xmas body .fvr.doc .dtag.pz.pz.pz.pz,html.ss-ny body .fvr.doc .dtag.pz.pz.pz.pz{text-shadow:0 1px 0 rgba(90,10,20,.5)}
+html body .fvr.doc .dtag.pz.pz.pz.pz b,html.ss-xmas body .fvr.doc .dtag.pz.pz.pz.pz b{color:#fff!important;opacity:1!important}
+html body .fvr.doc .dtag.pz.pz.pz.pz .gf,html.ss-xmas body .fvr.doc .dtag.pz.pz.pz.pz .gf{color:#F7D98A!important}
+html body .fvr.doc .dtag.pz.pz.pz.pz .sc{grid-column:1/-1;display:block;font:400 30px/1 'Great Vibes',cursive;font-style:normal;color:#F7D98A;text-align:center;margin-bottom:2px;letter-spacing:.02em}
+html body .fvr.doc .dtag.pz.pz.pz.pz .sc:before{content:'Merry Christmas'}
+html.ss-ny body .fvr.doc .dtag.pz.pz.pz.pz .sc:before{content:'Happy New Year'}
+html:not(.ss-xmas):not(.ss-ny) body .fvr.doc .dtag.pz.pz.pz.pz .sc{display:none}
+@media(max-width:760px){html body .fvr.doc .dtag.pz.pz.pz.pz .sc{font-size:26px}}
 .dg2{display:grid;gap:56px;margin-top:48px}
 .dr{display:grid;grid-template-columns:1.6fr 1fr;gap:48px;align-items:center}
 .dr:nth-child(even){grid-template-columns:1fr 1.6fr}.dr:nth-child(even) img{order:2}
@@ -168,7 +179,7 @@ var s=q||((m===12&&day<=25)?'xmas':((m===12&&day>=26)||(m===1&&day<=15))?'ny':''
   </div>
   <div class="fvr doc">
     <div class="stk"><img class="p3" src="img/doc_p6.jpg" alt=""><img class="p2" src="img/doc_p5.jpg" alt=""><img class="p1" src="img/doc_cover.jpg" alt="無料資料「忙しい社長の毎日、AIに任せる10の仕事」の表紙" width="1200" height="675"></div>
-    <a class="dtag pz" href="#form" style="text-decoration:none"><svg class="gf" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10h18v4H3zM5 14h14v7H5zM12 10v11" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 10c-2-4-6-5-6-2.5S10 10 12 10zm0 0c2-4 6-5 6-2.5S14 10 12 10z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>無料プレゼント中<b>PDF・全11ページ</b></a>
+    <a class="dtag pz" href="#form" style="text-decoration:none"><i class="sc" aria-hidden="true"></i><svg class="gf" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10h18v4H3zM5 14h14v7H5zM12 10v11" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 10c-2-4-6-5-6-2.5S10 10 12 10zm0 0c2-4 6-5 6-2.5S14 10 12 10z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>無料プレゼント中<b>PDF・全11ページ</b></a>
   </div>
 </div><span class="scr">SCROLL</span></section>
 
