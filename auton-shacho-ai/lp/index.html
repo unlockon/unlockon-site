@@ -48,7 +48,25 @@
 .fvr.doc img{position:static!important;transform:none!important;width:100%;max-width:560px;height:auto!important;border-radius:10px;border:6px solid #fff;box-shadow:0 30px 60px rgba(5,12,30,.45)!important;filter:none!important}
 .fvr.doc .dtag{position:static;background:var(--gold);color:var(--ink);font-weight:900;font-size:15px;padding:10px 18px;border-radius:999px;box-shadow:0 10px 24px rgba(0,0,0,.25);line-height:1.3;text-align:center}
 .fvr.doc .dtag b{display:inline;font-size:13px;font-weight:700;margin-left:10px;padding-left:10px;border-left:1px solid rgba(19,36,74,.35)}
-@media(min-width:761px){.fv .w{position:static!important}.fvr.doc{position:absolute!important;top:72px;bottom:0;left:56%;right:3%;min-height:0;height:auto!important;padding:0;z-index:1}.fvr.doc img{max-width:none!important;width:100%!important}}
+@media(min-width:761px){.fv{background:linear-gradient(90deg,#fff 0,#fff 55%,var(--navy2) 55%)!important}.fv .w{position:static!important}.fvr.doc{position:absolute!important;top:72px;bottom:0;left:55%;right:0;min-height:0;height:auto!important;z-index:1;display:flex!important;flex-direction:column;justify-content:center;align-items:center;gap:30px;padding:40px 70px 0 0!important}}
+.stk{position:relative;width:min(580px,37vw);aspect-ratio:16/9;margin:0 auto}
+.fvr.doc .stk img{position:absolute!important;inset:0;width:100%!important;max-width:none!important;height:auto!important;border-radius:8px!important;border:none!important;box-shadow:0 18px 40px rgba(5,12,30,.45)!important;transform:none}
+.fvr.doc .stk .p3{transform:translate(44px,-40px)!important;opacity:.9}.fvr.doc .stk .p2{transform:translate(22px,-20px)!important}
+@media(max-width:760px){.stk{width:calc(100% - 40px);margin:24px 40px 0 0}.fvr.doc .stk .p3{transform:translate(28px,-24px)!important}.fvr.doc .stk .p2{transform:translate(14px,-12px)!important}}
+.dg2{display:grid;gap:56px;margin-top:48px}
+.dr{display:grid;grid-template-columns:1.6fr 1fr;gap:48px;align-items:center}
+.dr:nth-child(even){grid-template-columns:1fr 1.6fr}.dr:nth-child(even) img{order:2}
+.dr img{width:100%;height:auto;border-radius:10px;box-shadow:0 18px 40px rgba(19,36,74,.16);background:#fff}
+.dr .dt b{display:block;color:#C8323E;font-size:40px;font-weight:900;line-height:1}
+.dr h3{font-size:26px;font-weight:900;margin:12px 0 14px;line-height:1.45}
+.dr p{margin:0;color:var(--sub);font-size:16px;line-height:1.9}
+@media(max-width:760px){.dg2{gap:40px;margin-top:28px}.dr,.dr:nth-child(even){grid-template-columns:1fr;gap:16px}.dr:nth-child(even) img{order:0}.dr .dt{order:-1}.dr .dt b{font-size:30px;display:inline;margin-right:10px}.dr h3{display:inline;font-size:20px}.dr p{margin-top:8px;font-size:15px}}
+.faq{display:block!important;max-width:860px;margin:88px auto 0!important}
+.faq h3{text-align:center;font-size:32px!important;margin-bottom:28px!important}.faq h3 br{display:none}
+.faq details{background:#fff;border:1px solid var(--line)!important;border-radius:12px;padding:0 24px;margin-bottom:12px}
+.faq summary{padding-left:40px!important}.faq summary:before{content:'Q';position:absolute;left:0;top:50%;transform:translateY(-50%);width:28px;height:28px;border-radius:50%;background:var(--navy2);color:#fff;font-size:14px;display:grid;place-items:center;font-weight:900}
+.faq details p{padding-left:40px}
+@media(max-width:760px){.faq{margin-top:56px!important}.faq h3{font-size:24px!important}.faq details{padding:0 16px}}
 .dg{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
 .dg figure{margin:0;display:flex;flex-direction:column-reverse;gap:14px}.dg figcaption{margin-top:0!important}.dg img{width:100%;height:auto;border-radius:8px;box-shadow:0 12px 28px rgba(19,36,74,.14);background:#fff}
 .dg figcaption{margin-top:14px;font-weight:900;font-size:17px;display:flex;gap:10px;align-items:baseline}
@@ -91,7 +109,7 @@
     </div>
   </div>
   <div class="fvr doc">
-    <img src="img/doc_cover.jpg" alt="無料資料「忙しい社長の毎日、AIに任せる10の仕事」の表紙" width="1200" height="675">
+    <div class="stk"><img class="p3" src="img/doc_p6.jpg" alt=""><img class="p2" src="img/doc_p5.jpg" alt=""><img class="p1" src="img/doc_cover.jpg" alt="無料資料「忙しい社長の毎日、AIに任せる10の仕事」の表紙" width="1200" height="675"></div>
     <span class="dtag">無料資料<b>PDF・全11ページ</b></span>
   </div>
 </div><span class="scr">SCROLL</span></section>
@@ -114,10 +132,10 @@
   <span class="en">Free PDF</span>
   <h2>資料で<wbr>分かること</h2>
   <p class="sub">「忙しい<wbr>社長の<wbr>毎日、<wbr>AIに<wbr>任せる<wbr>10の仕事」<wbr>（PDF・全11ページ）を、<wbr>メールで<wbr>お送りします。</p>
-  <div class="dg">
-    <figure><img src="img/doc_p5.jpg" alt="資料のページ：社長の手間、AIに渡せる仕事" width="900" height="506"><figcaption><b>01</b>AIに<wbr>渡せる<wbr>10の仕事と、<wbr>減る時間</figcaption></figure>
-    <figure><img src="img/doc_p6.jpg" alt="資料のページ：AUTON 社長AIのある社長の1日" width="900" height="506"><figcaption><b>02</b>導入後の<wbr>社長の<wbr>1日</figcaption></figure>
-    <figure><img src="img/doc_p8.jpg" alt="資料のページ：社長専用「AIに渡せる仕事シート」の見本" width="900" height="506"><figcaption><b>03</b>「AIに<wbr>渡せる<wbr>仕事シート」<wbr>の見本</figcaption></figure>
+  <div class="dg2">
+    <div class="dr"><img src="img/doc_p5.jpg" alt="資料のページ：社長の手間、AIに渡せる仕事" width="900" height="506"><div class="dt"><b>01</b><h3>AIに<wbr>渡せる<wbr>10の仕事と、<wbr>減る時間</h3><p>社長の手間のうち、<wbr>AIに<wbr>渡せる<wbr>10の仕事と、<wbr>それぞれ<wbr>月に<wbr>何時間<wbr>減るかの<wbr>目安を<wbr>まとめています。</p></div></div>
+    <div class="dr"><img src="img/doc_p6.jpg" alt="資料のページ：AUTON 社長AIのある社長の1日" width="900" height="506"><div class="dt"><b>02</b><h3>導入後の<wbr>社長の<wbr>1日</h3><p>朝・商談の<wbr>あと・<wbr>移動中・<wbr>夜。<wbr>AUTON 社長AIを<wbr>使う<wbr>社長の<wbr>1日を、<wbr>アプリの<wbr>画面で<wbr>見られます。</p></div></div>
+    <div class="dr"><img src="img/doc_p8.jpg" alt="資料のページ：社長専用「AIに渡せる仕事シート」の見本" width="900" height="506"><div class="dt"><b>03</b><h3>「AIに<wbr>渡せる<wbr>仕事シート」<wbr>の見本</h3><p>30分の<wbr>無料相談で<wbr>一緒に<wbr>つくる、<wbr>社長専用の<wbr>試算シートです。<wbr>何時間<wbr>減るかと、<wbr>最初に<wbr>任せる<wbr>3つが<wbr>分かります。</p></div></div>
   </div>
   <div class="ctas dctas"><a class="btn b-gold arw" href="#form">無料資料を<wbr>受け取る</a></div>
 </div></section>
