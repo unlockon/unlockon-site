@@ -355,3 +355,7 @@ h2{font-size:28px;line-height:1.45}
 }
 /* 悩みの番号に色（12/21 植田さん「色あった方が」） */
 .pl b{color:transparent;background:linear-gradient(135deg,#F7CF6B,#E2A42B);-webkit-background-clip:text;background-clip:text;-webkit-text-stroke:0}
+/* 料金カードは中央寄せ（12/21 植田さん） */
+.price{text-align:center}
+.price .yen{justify-content:center}
+.price ul{justify-content:center;text-align:left}
