@@ -465,3 +465,8 @@ h2{font-size:28px;line-height:1.45}
 .scr{color:#9AA4B8}
 @media(max-width:760px){.fvr{mask-image:linear-gradient(#000 72%,transparent)}}
 .vs .me b span{background:none;padding:0;color:#E0A21B}
+/* スマホ画面はまっすぐ、上の表示を隠さない（12/21 植田さん） */
+.fvr img{transform:translate(-50%,-50%)}
+.nt.n1{left:-30px;top:330px}.nt.n2{right:-30px;top:440px}.nt.n3{display:none}
+@media(max-width:760px){.fvr{height:340px}.fvr img{transform:translate(-50%,0);top:10px;height:480px}.nt{width:180px}.nt.n1{left:6px;top:215px}.nt.n2{right:6px;top:265px}}
+@media(max-width:760px){.nt.n1{top:170px}.nt.n2{top:205px}.fvr{mask-image:linear-gradient(#000 82%,transparent)}}
