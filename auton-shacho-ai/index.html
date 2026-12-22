@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/lp-shacho-v2.css?v=20261222q">
+<link rel="stylesheet" href="../assets/lp-shacho-v2.css?v=20261223a">
 <script src="../assets/analytics.js" defer></script>
 <script>window.UO_FV="normal";</script>
 <script src="../assets/ads.js" defer></script>
@@ -51,8 +51,9 @@
 
 <header class="hd" id="hd"><div class="w">
   <a class="logo" href="#top">AUTON <b>社長AI</b><small>by UNLOCK ON</small></a>
-  <nav class="nav"><a href="#how">仕組み</a><a href="#day">社長の1日</a><a href="#price">料金</a><a href="#faq">よく<wbr>ある<wbr>質問</a></nav>
+  <nav class="nav"><a href="#how">仕組み</a><a href="#day">社長の1日</a><a href="#jobs">10の仕事</a><a href="#price">料金</a><a href="#faq">よく<wbr>ある<wbr>質問</a></nav>
   <div class="bt"><a class="btn b-gold" href="https://calendar.app.google/yqqunZe4autxdJMt8" target="_blank" rel="noopener">無料相談</a></div>
+  <button class="mb" id="mb" type="button" aria-label="メニュー" aria-expanded="false"><span></span><span></span><span></span></button>
 </div></header>
 
 <section class="fv" id="top"><div class="w">
@@ -322,5 +323,8 @@
 var b=document.getElementById('spb'),t=document.querySelector('#top .ctas');if(!b||!t||!('IntersectionObserver' in window))return;
 new IntersectionObserver(function(e){b.classList.toggle('on',!e[0].isIntersecting&&e[0].boundingClientRect.top<0)}).observe(t);})();
 </script>
+<script>(function(){var h=document.getElementById('hd'),m=document.getElementById('mb');if(!h||!m)return;
+m.addEventListener('click',function(){var o=h.classList.toggle('op');m.setAttribute('aria-expanded',o)});
+h.querySelectorAll('.nav a').forEach(function(a){a.addEventListener('click',function(){h.classList.remove('op');m.setAttribute('aria-expanded','false')})});})();</script>
 </body>
 </html>

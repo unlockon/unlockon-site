@@ -758,3 +758,15 @@ h2{font-size:28px;line-height:1.45}
 /* 12/21 スマホ：FV下のアプリ画面を切らずに全部見せる／FVの数字を赤（社長AIの色）に */
 @media(max-width:760px){.fvr{height:500px!important;mask-image:none!important;-webkit-mask-image:none!important}.fvr img{height:440px!important;top:30px!important}}
 .fv .kpi dd b{color:#C8323E!important}
+
+/* スマホのメニュー（12/23 「10の仕事」追加に合わせて） */
+.mb{display:none}
+@media(max-width:760px){
+.mb{display:flex;flex-direction:column;justify-content:center;gap:5px;width:40px;height:40px;margin-left:10px;padding:0 9px;border:0;background:none;cursor:pointer}
+.mb span{display:block;height:2px;background:var(--ink);border-radius:2px;transition:transform .2s,opacity .2s}
+.hd.op .mb span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.hd.op .mb span:nth-child(2){opacity:0}
+.hd.op .mb span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.hd.op .nav{display:flex;flex-direction:column;gap:0;position:absolute;top:58px;left:0;right:0;background:#fff;box-shadow:0 10px 24px rgba(19,36,74,.12);border-top:1px solid var(--line);font-size:16px}
+.hd.op .nav a{padding:16px 22px;border-bottom:1px solid var(--line)}
+}
