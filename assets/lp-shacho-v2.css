@@ -203,8 +203,8 @@ h2 em{color:var(--navy2)}
 .rp p b{color:#fff;border-bottom:2px solid var(--gold)}
 .sig small{font-size:13px;color:#9AA4B8;font-weight:700}
 .sig h3{font-size:34px;font-weight:900;margin:4px 0 24px}
-.sig div{display:grid;grid-template-columns:56px 1fr;padding:12px 0;border-top:1px solid rgba(255,255,255,.12);font-size:14px;line-height:1.6;color:#D8DEE8}
-.sig div b{color:var(--gold)}
+.sig div{display:grid;grid-template-columns:96px 1fr;padding:12px 0;border-top:1px solid rgba(255,255,255,.12);font-size:14px;line-height:1.6;color:#D8DEE8}
+.sig div b{color:var(--gold);white-space:nowrap}
 /* 最後 */
 .end{text-align:center;padding:140px 0;overflow:hidden;background:radial-gradient(800px 400px at 50% 0%,rgba(244,192,78,.18),transparent 70%),var(--ink)}
 .end h2{font-size:56px}
