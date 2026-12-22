@@ -71,7 +71,7 @@
     var c=document.cookie.match(/_fbp=([^;]+)/);if(c)d.fbp=c[1];
     var c2=document.cookie.match(/_fbc=([^;]+)/);if(c2)d.fbc=c2[1];
     try{sessionStorage.setItem('uo_lead',JSON.stringify({id:d.id,want:d.want,fv:d.fv,role:d.role}));}catch(x){}
-    var go=function(){location.href='thanks/';};
+    var go=function(){location.href='/auton-shacho-ai/lp/thanks/';};  // 通常LPのフォームも同じ完了ページへ
     if(!on(ENDPOINT)){go();return;}
     fetch(ENDPOINT,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(d)}).then(go,go);
     setTimeout(go,4000);

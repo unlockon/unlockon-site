@@ -19,6 +19,30 @@
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/lp-shacho-v2.css?v=20261222q">
 <script src="../assets/analytics.js" defer></script>
+<script>window.UO_FV="normal";</script>
+<script src="../assets/ads.js" defer></script>
+<style>
+/* 通常LP：資料請求フォーム（広告用LPと同じ） */
+#form h2{text-align:center}#form .en{display:flex;justify-content:center}
+#form .fsub{text-align:center;max-width:640px;margin:0 auto 32px;color:var(--sub);line-height:1.9}
+.adf{max-width:640px;margin:0 auto;display:grid;gap:16px;background:#fff;border-radius:18px;padding:32px;box-shadow:0 10px 30px rgba(19,36,74,.08)}
+.adf label{display:grid;gap:6px;font-weight:700;font-size:15px}
+.adf .lb{display:flex;align-items:center;flex-wrap:wrap}
+.adf b,.adf legend b{background:#C8323E;color:#fff;font-size:11px;padding:1px 6px;border-radius:3px;margin-left:8px;font-weight:700}
+.adf input,.adf select{font:inherit;font-weight:500;padding:13px 14px;border:1px solid #CBD3E1;border-radius:8px;background:#fff;width:100%;box-sizing:border-box}
+.adf select{-webkit-appearance:none;appearance:none;padding-right:44px;background:#fff url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2714%27 height=%278%27%3E%3Cpath d=%27M1 1l6 6 6-6%27 fill=%27none%27 stroke=%27%2313244A%27 stroke-width=%272%27/%3E%3C/svg%3E") no-repeat right 16px center;max-width:100%;min-width:0}
+.adf label,.adf fieldset{min-width:0}
+.adf input:focus,.adf select:focus{outline:2px solid var(--navy2);border-color:var(--navy2)}
+.adf fieldset{border:0;padding:0;margin:0;display:grid;gap:8px}
+.adf legend{font-weight:700;font-size:15px;margin-bottom:6px}
+.adf .rd{display:flex;align-items:center;gap:10px;font-weight:500;border:1px solid #CBD3E1;border-radius:8px;padding:12px 14px;background:#fff}
+.adf .rd input{width:auto}
+.adf .agree{font-size:12.5px;color:var(--sub);margin:0}
+.adf .err{color:#C8323E;font-weight:700;margin:0}
+.adf .btn{width:100%;justify-content:center;padding:20px 24px;font-size:17px}
+.b-u,.u{background:linear-gradient(transparent 62%,#FFE9A0 62%)}
+@media(max-width:760px){.adf{padding:20px 16px}}
+</style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Service","name":"AUTON 社長AI","serviceType":"社長専用AIエージェント","description":"メール・LINEの返信や御礼の下書き、日程調整、会議後のTodo整理、商談・面談の事前シートなど社長の手間をAIが引き受け、指示と約束は終わるまで追いかける社長専用AIエージェント。","provider":{"@type":"Organization","name":"株式会社UNLOCK ON","url":"https://unlockon.jp/"},"areaServed":"JP","audience":{"@type":"BusinessAudience","name":"年商3億円以上の会社の社長"},"offers":{"@type":"Offer","price":"50000","priceCurrency":"JPY","description":"社長お一人あたり月額5万円（税別）。別途初期費用がかかります。12か月契約。"}}
 </script>
@@ -49,7 +73,7 @@
     <ul class="vsn"><li>毎月<b>30〜50時間</b>の<wbr>手間を<wbr>削減<small>（当社試算）</small></li><li><b>先着5社</b>利用開始月の<wbr>月額無料</li></ul>
     <div class="ctas">
       <a class="btn b-gold arw" href="https://calendar.app.google/yqqunZe4autxdJMt8" target="_blank" rel="noopener">30分の<wbr>無料相談を<wbr>予約する</a>
-      <a class="tl2" href="/auton-shacho-ai/lp/#form">先に無料資料を見る</a>
+      <a class="tl2" href="#form">先に無料資料を見る</a>
       <p>＋別途初期費用・<wbr>12か月契約</p>
     </div>
   </div>
@@ -258,20 +282,41 @@
   </div>
 </div></section>
 
+<section class="sec" id="form"><div class="w">
+<span class="en">Free PDF</span>
+<h2>まずは<wbr>資料で、<br><em>確かめてください。</em></h2>
+<p class="fsub">「忙しい社長の毎日、AIに任せる10の仕事」（PDF）をメールでお送りします。<br/>30分の無料相談では、<b class="u">社長専用『AIに渡せる仕事シート』</b>をその場で一緒につくります。</p>
+<form class="adf" id="adform" novalidate="">
+<label><span class="lb">会社名<b>必須</b></span><input autocomplete="organization" name="company" required=""/></label>
+<label><span class="lb">お名前<b>必須</b></span><input autocomplete="name" name="name" required=""/></label>
+<label><span class="lb">役職<b>必須</b></span><select name="role" required=""><option value="">選んでください</option><option>代表取締役・社長</option><option>取締役・役員</option><option>部長・管理職</option><option>その他</option></select></label>
+<label><span class="lb">メールアドレス<b>必須</b></span><input autocomplete="email" name="email" required="" type="email"/></label>
+<label><span class="lb">電話番号<b>必須</b></span><input autocomplete="tel" name="tel" required="" type="tel"/></label>
+<label><span class="lb">年商<b>必須</b></span><select name="revenue" required=""><option value="">選んでください</option><option>1億円未満</option><option>1〜3億円</option><option>3〜5億円</option><option>5〜20億円</option><option>20億円以上</option></select></label>
+<label><span class="lb">社内の指示は、主にどこで出していますか<b>必須</b></span><select name="channel" required=""><option value="">選んでください</option><option>LINE</option><option>チャット（Chatwork・Slack・Teamsなど）</option><option>メール</option><option>口頭・電話が中心</option></select></label>
+<fieldset><legend>ご希望<b>必須</b></legend>
+<label class="rd"><input checked="" name="want" required="" type="radio" value="資料のみ"/>資料だけ受け取る</label>
+<label class="rd"><input name="want" type="radio" value="資料＋相談"/>資料を受け取り、30分の無料相談も予約する</label>
+</fieldset>
+<p class="agree">送信いただいた情報は、資料の送付とご連絡にのみ使います。<a href="/privacy.html" rel="noopener" target="_blank">プライバシーポリシー</a></p>
+<p class="err" hidden="" id="aderr">未入力の項目があります。</p>
+<button class="btn b-gold arw" id="adsend" type="submit">無料で受け取る</button>
+</form>
+</div></section>
 <section class="end dk" id="contact"><div class="w">
   <span class="en">Start</span>
   <h2>会社の<wbr>AI化は、<br><em>まず<wbr>社長の<wbr>仕事から。</em></h2>
   <p class="msg">社長が<wbr>使わない<wbr>AIを、<wbr>社員は<wbr>使いません。<br>社長が<wbr>後回しに<wbr>すれば、<wbr>会社ごと<wbr>AI化に<wbr>乗り遅れます。<br><b>まず<wbr>社長が、<wbr>最初の<wbr>一人に。</b></p>
   <div class="ctas">
     <a class="btn b-gold arw" href="https://calendar.app.google/yqqunZe4autxdJMt8" target="_blank" rel="noopener">30分の<wbr>無料相談を<wbr>予約する</a>
-    <a class="btn b-ghost" href="/auton-shacho-ai/lp/#form">無料資料を<wbr>受け取る</a>
+    <a class="btn b-ghost" href="#form">無料資料を<wbr>受け取る</a>
     <p>先着5社限定　利用開始月の<wbr>月額無料<wbr>（＋別途初期費用）</p>
   </div>
 </div></section>
 
 <footer class="ft"><a href="/">株式会社UNLOCK ON</a><a href="/auton-keiei-kanri/">AUTON 経営管理</a><a href="/auton-eigyo-kanri/">AUTON 営業管理</a><a href="/auton-shukyaku-unyou/">AUTON 集客運用</a><a href="/privacy.html">プライバシーポリシー</a><br>© 2026 UNLOCK ON</footer>
 
-<div class="spb" id="spb"><a class="btn b-gold" href="https://calendar.app.google/yqqunZe4autxdJMt8" target="_blank" rel="noopener">無料相談 30分</a><a class="btn b-ghost" href="/auton-shacho-ai/lp/#form">無料資料</a></div>
+<div class="spb" id="spb"><a class="btn b-gold" href="https://calendar.app.google/yqqunZe4autxdJMt8" target="_blank" rel="noopener">無料相談 30分</a><a class="btn b-ghost" href="#form">無料資料</a></div>
 <script>
 (function(){var h=document.getElementById('hd');function f(){h.classList.toggle('sc',window.scrollY>20)}f();addEventListener('scroll',f,{passive:true});
 var b=document.getElementById('spb'),t=document.querySelector('#top .ctas');if(!b||!t||!('IntersectionObserver' in window))return;
