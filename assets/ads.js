@@ -51,6 +51,9 @@
   var pr=document.getElementById('price');
   if(pr&&'IntersectionObserver' in window){new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting)one('pv',function(){ga('price_view',{fv:window.UO_FV});fb('ViewContent',{content_name:'料金'});o.disconnect();});});},{threshold:.3}).observe(pr);}
   Array.prototype.forEach.call(document.querySelectorAll('video'),function(v){v.addEventListener('play',function(){one('vp',function(){ga('video_play',{fv:window.UO_FV});});});});
+  // 無料相談（予約ページ）へのクリック：予約ページにはタグを置けないため、押した時点で計測
+  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="calendar.app.google"]');if(!a)return;
+    ga('consult_click',{fv:window.UO_FV,ad:src.utm_content||'',media:src.utm_source||''});fb('Contact',{content_name:'無料相談'});},true);
   // フォームが見えたら「フォームを開いた」
   var f=document.getElementById('adform');if(!f)return;
   var seen=false;
