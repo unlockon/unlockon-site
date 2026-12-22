@@ -51,6 +51,9 @@
   var pr=document.getElementById('price');
   if(pr&&'IntersectionObserver' in window){new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting)one('pv',function(){ga('price_view',{fv:window.UO_FV});fb('ViewContent',{content_name:'料金'});o.disconnect();});});},{threshold:.3}).observe(pr);}
   Array.prototype.forEach.call(document.querySelectorAll('video'),function(v){v.addEventListener('play',function(){one('vp',function(){ga('video_play',{fv:window.UO_FV});});});});
+  // 無料相談（予約ページ）へのクリック：予約ページにはタグを置けないため、押した時点で計測
+  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="calendar.app.google"]');if(!a)return;
+    ga('consult_click',{fv:window.UO_FV,ad:src.utm_content||'',media:src.utm_source||''});fb('Contact',{content_name:'無料相談'});},true);
   // フォームが見えたら「フォームを開いた」
   var f=document.getElementById('adform');if(!f)return;
   var seen=false;
@@ -71,7 +74,7 @@
     var c=document.cookie.match(/_fbp=([^;]+)/);if(c)d.fbp=c[1];
     var c2=document.cookie.match(/_fbc=([^;]+)/);if(c2)d.fbc=c2[1];
     try{sessionStorage.setItem('uo_lead',JSON.stringify({id:d.id,want:d.want,fv:d.fv,role:d.role}));}catch(x){}
-    var go=function(){location.href='thanks/';};
+    var go=function(){location.href='/auton-shacho-ai/lp/thanks/';};  // 通常LPのフォームも同じ完了ページへ
     if(!on(ENDPOINT)){go();return;}
     fetch(ENDPOINT,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(d)}).then(go,go);
     setTimeout(go,4000);
