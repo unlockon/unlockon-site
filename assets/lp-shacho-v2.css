@@ -773,3 +773,4 @@ h2{font-size:28px;line-height:1.45}
 
 /* 通常LPのFV：スマホ画面（ホーム）は紺の面の真ん中に、画面の高さに合わせた大きさで（12/24 植田さん） */
 @media(min-width:761px){.fv .w{position:static}.fvr{position:static}.fvr img.fvph{left:81%;top:50%;height:min(660px,calc(100vh - 190px));min-height:460px;width:auto;transform:translate(-50%,-47%)!important}}
+@media(min-width:761px){.fvr:before{left:81%}}
