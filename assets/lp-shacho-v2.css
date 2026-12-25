@@ -770,3 +770,6 @@ h2{font-size:28px;line-height:1.45}
 .hd.op .nav{display:flex;flex-direction:column;gap:0;position:absolute;top:58px;left:0;right:0;background:#fff;box-shadow:0 10px 24px rgba(19,36,74,.12);border-top:1px solid var(--line);font-size:16px}
 .hd.op .nav a{padding:16px 22px;border-bottom:1px solid var(--line)}
 }
+
+/* 通常LPのFV：スマホ画面（ホーム）は紺の面の真ん中に、画面の高さに合わせた大きさで（12/24 植田さん） */
+@media(min-width:761px){.fv .w{position:static}.fvr{position:static}.fvr img.fvph{left:81%;top:50%;height:min(660px,calc(100vh - 190px));min-height:460px;width:auto;transform:translate(-50%,-47%)!important}}
