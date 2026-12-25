@@ -775,3 +775,4 @@ h2{font-size:28px;line-height:1.45}
 @media(min-width:761px){.fv .w{position:static}.fvr{position:static}.fvr img.fvph{left:81%;top:50%;height:min(660px,calc(100vh - 190px));min-height:460px;width:auto;transform:translate(-50%,-47%)!important}}
 @media(min-width:761px){.fvr:before{left:81%}}
 .fvr:has(.fvph):before{display:none}
+@media(min-width:761px){.fv .ctas{width:max-content!important}.fv .ctas p{text-align:center!important}}
