@@ -144,6 +144,20 @@ html body .fvr.doc .dtag.pz.pz.pz.pz{-webkit-text-stroke:1px #F7D98A}html body .
 @media(max-width:760px){.fvr.doc{min-height:0;padding:28px 18px 36px;margin-left:-22px;margin-right:-22px}.fvr.doc img{max-width:340px;border-width:4px}.fvr.doc .dtag{font-size:13px;padding:8px 14px}.fvr.doc{gap:16px}
 .dg{grid-template-columns:1fr;gap:22px;margin-top:28px}.dg figcaption{font-size:16px}}
 
+/* 12/28 短いLP（見出し＝広告・3項目フォームを2画面目）*/
+.fv h1 em{white-space:nowrap}
+.fvk{font-size:22px!important;font-weight:900;color:var(--ink);margin-top:14px!important}
+.fvk b{color:#C8323E;font-size:1.35em}.fvk small{display:block;font-size:12px;font-weight:500;color:var(--sub);margin-top:2px}
+[hidden]{display:none!important}
+.b-line{background:#06C755!important;color:#fff!important;border-color:#06C755!important}
+.lnb{max-width:640px;margin:0 auto 20px;text-align:center}.lnb .btn{width:100%;justify-content:center;padding:20px;font-size:17px}.lnb p{margin:10px 0 0;color:var(--sub);font-size:13px}
+#price h2,#price .en{text-align:center}#price .en{display:flex;justify-content:center}
+#price .bars{max-width:640px;margin:32px auto 0}
+.cpn{max-width:640px;margin:28px auto 0;background:var(--navy2);color:#fff;border-radius:12px;padding:16px 20px;text-align:center;line-height:1.7}
+.cpn b{color:#FFD25E}.cpn small{display:block;font-size:12px;opacity:.8}
+.cl2{text-align:center;color:var(--sub);font-size:14px;margin-top:18px}.cl2 a{color:var(--navy2);font-weight:700}
+#form{padding-top:56px!important}
+@media(max-width:760px){.fv h1 em{font-size:.86em}.fvk{font-size:19px!important}.fvr.doc{padding:20px 18px 24px!important}#form{padding-top:40px!important}.fv .ctas p{font-size:12px}}
 </style>
 <script>
 (function(){var q=new URLSearchParams(location.search).get('season');var d=new Date(Date.now()+9*36e5),m=d.getUTCMonth()+1,day=d.getUTCDate();
@@ -155,39 +169,43 @@ var s=q||((m===12&&day<=25)?'xmas':((m===12&&day>=26)||(m===1&&day<=15))?'ny':''
 
 <header class="hd" id="hd"><div class="w">
   <a class="logo" href="#top">AUTON <b>社長AI</b><small>by UNLOCK ON</small></a>
-  <nav class="nav"><a href="#how">仕組み</a><a href="#doc">資料の中身</a><a href="#price">料金</a><a href="https://calendar.app.google/yqqunZe4autxdJMt8" target="_blank" rel="noopener">無料相談</a></nav>
+  <nav class="nav"><a href="#doc">資料の中身</a><a href="#price">料金</a></nav>
   <div class="bt"><a class="btn b-gold" href="#form">無料資料</a></div>
 </div></header>
 
 <section class="fv" id="top"><div class="w">
   <div class="fvl">
     <p class="tag2">社長専用<wbr>AIエージェント<wbr>アプリ</p>
-    <h1><span class="nw">社長が言ったことを、</span><br><em>AIが最後まで<br>追いかける。</em></h1>
-    <p class="ld">会議も、<wbr>電話も、<wbr><span style="white-space:nowrap">LINE・メール・チャットも。</span><br>社長の<wbr>指示と<wbr>約束を、<wbr>AIが<wbr>拾います。</p>
-    <div class="vs">
-      <div class="o"><small>秘書を雇うと</small><s>月30万円〜</s></div>
-      <span class="ar" aria-hidden="true"></span>
-      <div class="me"><small>AUTON 社長AIなら</small><b>月<span>5</span>万円<em>税別</em></b></div>
-    </div>
-    <dl class="kpi">
-      <div><dt>月額（税別）</dt><dd><b>5</b>万円</dd></div>
-      <div><dt>削減できる手間（当社試算）</dt><dd><i class="m1">月</i><b>30〜50</b>時間<i class="m2">／月</i></dd></div>
-      <div><dt>1月末までの申込限定</dt><dd><b>初月</b>無料</dd></div>
-    </dl>
-    <ul class="vsn"><li>毎月<b>30〜50時間</b>の<wbr>手間を<wbr>削減<small>（当社試算）</small></li><li><b>1月末までの申込</b>で<wbr>利用開始月の<wbr>月額無料</li></ul>
+    <h1><span class="nw">社長の業務を、</span><br><em>月30〜50時間<br>減らす。</em></h1>
+    <p class="ld fvk">それが、<wbr><b>月額5万円</b>。<small>（税別・当社試算）</small></p>
+    <p class="ld">会議・LINE・メール・チャットで<wbr>社長が言ったことを、<wbr>AIが拾って、<wbr>終わるまで追いかけます。</p>
     <div class="ctas">
+      <a class="btn b-line arw" data-line hidden href="#">LINEで<wbr>無料資料を<wbr>受け取る</a>
       <a class="btn b-gold arw" href="#form">無料資料を<wbr>受け取る</a>
-      <a class="tl2" href="https://calendar.app.google/yqqunZe4autxdJMt8" target="_blank" rel="noopener">30分の無料相談を予約する</a>
-      <p>＋別途初期費用・<wbr>12か月契約</p>
+      <p>入力は<wbr>3項目・<wbr>30秒<wbr>で終わります</p>
     </div>
   </div>
   <div class="fvr doc">
     <div class="stk"><img class="p3" src="img/doc_p6.jpg" alt=""><img class="p2" src="img/doc_p5.jpg" alt=""><img class="p1" src="img/doc_cover.jpg" alt="無料資料「忙しい社長の毎日、AIに任せる10の仕事」の表紙" width="1200" height="675"></div>
     <a class="dtag pz" href="#form" style="text-decoration:none"><svg class="gf" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10h18v4H3zM5 14h14v7H5zM12 10v11" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 10c-2-4-6-5-6-2.5S10 10 12 10zm0 0c2-4 6-5 6-2.5S14 10 12 10z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>無料プレゼント中<b>PDF・全11ページ</b></a>
   </div>
-</div><span class="scr">SCROLL</span></section>
+</div></section>
 
-
+<section class="sec lt" id="form"><div class="w">
+<span class="en">Free PDF</span>
+<h2>まずは<wbr>資料で、<wbr><em>確かめてください。</em></h2>
+<p class="fsub">「忙しい社長の毎日、AIに任せる10の仕事」（PDF・全11ページ）を、すぐにメールでお送りします。<br>営業の電話はしません。</p>
+<div class="lnb" data-line-box hidden><a class="btn b-line arw" data-line href="#">LINEで<wbr>受け取る<wbr>（友だち追加だけ）</a><p>メールで受け取る方は、下のフォームへ</p></div>
+<form class="adf" id="adform" novalidate="">
+<label><span class="lb">会社名<b>必須</b></span><input autocomplete="organization" name="company" required=""/></label>
+<label><span class="lb">お名前<b>必須</b></span><input autocomplete="name" name="name" required=""/></label>
+<label><span class="lb">メールアドレス<b>必須</b></span><input autocomplete="email" name="email" required="" type="email" inputmode="email"/></label>
+<input type="hidden" name="want" value="資料のみ"><input type="hidden" name="revenue" value="未回答"><input type="hidden" name="channel" value="未回答">
+<p class="agree">送信いただいた情報は、資料の送付とご連絡にのみ使います。<a href="../../privacy.html" rel="noopener" target="_blank">プライバシーポリシー</a></p>
+<p class="err" hidden="" id="aderr">未入力の項目があります。</p>
+<button class="btn b-gold arw" id="adsend" type="submit">無料で資料を受け取る</button>
+</form>
+</div></section>
 
 <section class="sec" id="pain"><div class="w">
   <span class="en">Problem</span>
@@ -201,7 +219,7 @@ var s=q||((m===12&&day<=25)?'xmas':((m===12&&day>=26)||(m===1&&day<=15))?'ny':''
 </div></section>
 <div class="qb"><p>これ、<em>社長が<wbr>やる<wbr>仕事</em>ですか？</p><small>社長の<wbr>時間は、<wbr>会社で<wbr>いちばん<wbr>大事な<wbr>時間です。</small></div>
 
-<section class="sec lt" id="doc"><div class="w">
+<section class="sec" id="doc"><div class="w">
   <span class="en">Free PDF</span>
   <h2>資料で<wbr>分かること</h2>
   <p class="sub">「忙しい<wbr>社長の<wbr>毎日、<wbr>AIに<wbr>任せる<wbr>10の仕事」<wbr>（PDF・全11ページ）を、<wbr>メールで<wbr>お送りします。</p>
@@ -213,147 +231,29 @@ var s=q||((m===12&&day<=25)?'xmas':((m===12&&day>=26)||(m===1&&day<=15))?'ny':''
   <div class="ctas dctas"><a class="btn b-gold arw" href="#form">無料資料を<wbr>受け取る</a></div>
 </div></section>
 
-<section class="sec" id="how"><div class="w">
-  <span class="en">How it works</span>
-  <h2>つなぐだけ。<wbr>あとは<wbr>AIが、<br><em>拾って、<wbr>用意して、<wbr>追いかける。</em></h2>
-  <p class="sub">今<wbr>お使いの<wbr>連絡手段に、<wbr>AIを<wbr>つなぎます。<wbr>設定は<wbr>当社が<wbr>行い、<wbr>社員の<wbr>方の<wbr>ツールは<wbr>今の<wbr>ままです。</p>
-  <div class="hw">
-    <div class="orb"><svg class="ln" viewBox="0 0 100 100" preserveAspectRatio="none"><g stroke="#C9A24A" stroke-width=".4" stroke-dasharray="1.4 1.2"><line x1="50" y1="50" x2="50.0" y2="9.0"/><line x1="50" y1="50" x2="76.4" y2="18.6"/><line x1="50" y1="50" x2="90.4" y2="42.9"/><line x1="50" y1="50" x2="85.5" y2="70.5"/><line x1="50" y1="50" x2="64.0" y2="88.5"/><line x1="50" y1="50" x2="36.0" y2="88.5"/><line x1="50" y1="50" x2="14.5" y2="70.5"/><line x1="50" y1="50" x2="9.6" y2="42.9"/><line x1="50" y1="50" x2="23.6" y2="18.6"/></g></svg><div class="nd" style="left:50.0%;top:9.0%;--c:#3F4C7A"><i><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.4"/><path d="M16 14.2c2.8.3 5 2.6 5 5.8"/></svg></i>会議</div><div class="nd" style="left:76.4%;top:18.6%;--c:#2E8A85"><i><svg viewBox="0 0 24 24"><path d="M4 5h16a1.5 1.5 0 0 1 1.5 1.5v10A1.5 1.5 0 0 1 20 18H9l-5 3.5V6.5A1.5 1.5 0 0 1 4 5z"/></svg></i>口頭</div><div class="nd" style="left:90.4%;top:42.9%;--c:#2F8F5B"><i><svg viewBox="0 0 24 24"><path d="M5 3.5h3.5l1.8 4.5-2.3 1.4a11 11 0 0 0 6.6 6.6l1.4-2.3 4.5 1.8V19a2 2 0 0 1-2 2A16.5 16.5 0 0 1 3 5.5a2 2 0 0 1 2-2z"/></svg></i>電話</div><div class="nd" style="left:85.5%;top:70.5%;--c:#2C5CA8"><i><svg viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M3 7l9 6 9-6"/></svg></i>メール</div><div class="nd" style="left:64.0%;top:88.5%;--c:#4CBF5A"><i><svg viewBox="0 0 24 24"><path d="M4 5h16a1.5 1.5 0 0 1 1.5 1.5v10A1.5 1.5 0 0 1 20 18H9l-5 3.5V6.5A1.5 1.5 0 0 1 4 5z"/><path d="M8 10h8M8 13.5h5"/></svg></i>LINE</div><div class="nd" style="left:36.0%;top:88.5%;--c:#6655D6"><i><svg viewBox="0 0 24 24"><path d="M4 5h16a1.5 1.5 0 0 1 1.5 1.5v10A1.5 1.5 0 0 1 20 18H9l-5 3.5V6.5A1.5 1.5 0 0 1 4 5z"/><path d="M8 10h8M8 13.5h5"/></svg></i>チャット</div><div class="nd" style="left:14.5%;top:70.5%;--c:#4A98E0"><i><svg viewBox="0 0 24 24"><rect x="2.5" y="6" width="13" height="12" rx="2.5"/><path d="M15.5 10.5l6-3.5v10l-6-3.5"/></svg></i>Web会議</div><div class="nd" style="left:9.6%;top:42.9%;--c:#D7263D"><i><svg viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="16" rx="2.5"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/></svg></i>カレンダー</div><div class="nd" style="left:23.6%;top:18.6%;--c:#1B2333"><i><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg></i>社員・取引先</div><div class="c"><small>AUTON</small><b>社長AI</b></div></div>
-    <div class="outs">
-      <div><i>01</i><p style="margin:0">拾う<br><span>指示と<wbr>約束を、<wbr>担当・<wbr>期限つきの<wbr>Todoに</span></p></div>
-      <div><i>02</i><p style="margin:0">用意する<br><span>返信・御礼・日程・事前シートを<wbr>先に<wbr>下書き</span></p></div>
-      <div><i>03</i><p style="margin:0">追いかける<br><span>止まった<wbr>仕事を<wbr>毎朝<wbr>知らせ、<wbr>終わるまで<wbr>追う</span></p></div>
-    </div>
-  </div>
-
-  <div class="ok"><span>送信は<wbr>必ず<wbr>社長の<wbr>確認後</span><span>社員は<wbr>今の<wbr>連絡手段の<wbr>まま</span><span>社長は<wbr>スマホの<wbr>アプリひとつ</span></div>
-</div></section>
-
-<section class="sec lt" id="diff"><div class="w">
-  <span class="en">Difference</span>
-  <h2 class="h2s"><span class="nw">「相談に答える」AIではなく、</span><br><em>「追いかける」AI。</em></h2>
-  <table class="cmp">
-    <tr><th></th><th>AIチャット<br>相談ツール</th><th>人の秘書<br>スタッフ</th><th class="me">AUTON<br>社長AI</th></tr>
-    <tr><td>指示・約束を<wbr>拾う</td><td><span class="mk3">×</span><small>聞いた<wbr>ときだけ</small></td><td><span class="mk3">△</span><small>立ち会った<wbr>場面だけ</small></td><td class="me"><span class="mk3">◎</span><small>会話から<wbr>自動で</small></td></tr>
-    <tr><td>終わるまで<wbr>追いかける</td><td><span class="mk3">△</span><small>一部の<wbr>製品・設定で<wbr>可</small></td><td><span class="mk3">○</span><small>人が<wbr>追いかける</small></td><td class="me"><span class="mk3">◎</span><small>AIが<wbr>毎朝<wbr>確認</small></td></tr>
-    <tr><td>返信・日程・会議の<wbr>Todo化</td><td><span class="mk3">△</span><small>毎回<wbr>頼めば<wbr>作る</small></td><td><span class="mk3">○</span><small>人が作る</small></td><td class="me"><span class="mk3">◎</span><small>AIが<wbr>先に<wbr>下書き</small></td></tr>
-    <tr><td>月の<wbr>費用の<wbr>目安</td><td><b>無料〜数千円</b></td><td><b>30万円〜</b><small>人件費</small></td><td class="me"><b>5万円</b><small>＋別途<br>初期費用</small></td></tr>
-  </table>
-  <p class="cmpn">※ 一般的な<wbr>特徴を<wbr>比べた<wbr>ものです。<wbr>各サービスの<wbr>機能や<wbr>費用は、<wbr>製品・プランに<wbr>よって<wbr>異なります。</p>
-</div></section>
-
-<section class="sec" id="fit"><div class="w">
-  <span class="en">For you</span>
-  <h2>指示や<wbr>確認が、<wbr>あちこちから<wbr>届く<br><em>社長ほど<wbr>効果が<wbr>出ます。</em></h2>
-  <div class="fit">
-    <div><h3>営業も<wbr>兼ねている<wbr>社長</h3><small>人材紹介・SES／社員20名</small><q>B社の<wbr>件、<wbr>山本に<wbr>候補者3名出させて</q><p>その<wbr>場で、<wbr>担当・<wbr>期限つきの<wbr>Todoに</p></div>
-    <div><h3>社外の<wbr>約束が<wbr>多い<wbr>社長</h3><small>不動産／個人顧客・協業先が<wbr>多い</small><q>A様の<wbr>提案資料、<wbr>木曜までに<wbr>準備する</q><p>社長自身の<wbr>約束も、<wbr>期限まで<wbr>追う</p></div>
-    <div><h3>拠点が<wbr>複数ある<wbr>社長</h3><small>2事業・3拠点／連絡先が<wbr>ばらばら</small><q>〇〇の<wbr>件、<wbr>今週中に<wbr>進めて<wbr>おいて</q><p>全拠点の<wbr>止まりが、<wbr>毎朝<wbr>1枚で<wbr>届く</p></div>
-    <div><h3>会議が<wbr>多い<wbr>社長</h3><small>幹部8名・週1回の<wbr>経営会議</small><q>来週までに<wbr>各自まとめて<wbr>おいて</q><p>次の<wbr>会議の<wbr>前に、<wbr>進み具合が<wbr>わかる</p></div>
-  </div>
-  <div class="tgt"><div><b>年商3億円以上</b>で、<wbr>社長が<wbr>直接指示を<wbr>出す<wbr>相手が<b>5人以上</b>の会社</div><div><b>年商1〜3億円</b>でも、<wbr>協業先・外注先との<wbr>やり取りが<wbr>多い<wbr>社長</div></div>
-</div></section>
-
-
-
-
-
 <section class="sec lt" id="price"><div class="w">
-  <div class="prw">
-    <div>
-      <span class="en">Price</span>
-      <h2>秘書を<wbr>一人<wbr>雇う<wbr>費用の、<br><em>6分の1以下。</em></h2>
-      <p class="sub">AIの<wbr>利用料も<wbr>サポートも、<wbr>月額に<wbr>含みます。</p>
-      <div class="bars">
-        <div class="br o"><span>秘書を一人雇う</span><i></i><b>月30万円〜</b></div>
-        <div class="br me"><span>AUTON 社長AI</span><i></i><b>月5万円</b></div>
-        <small>※秘書の費用は、給与・社会保険などを含む当社の目安です。社長AIは税別・別途初期費用。</small>
-      </div>
-
-    </div>
-    <div class="price">
-      <span class="cp" data-cp="on">1月末までのお申込み限定　<wbr>利用開始月の月額無料</span>
-      <div class="yen"><span>月額</span><b>5</b><i>万円</i><small>（税別）</small></div>
-      <div class="fee">＋別途初期費用・12か<wbr>月契約</div>
-      <ul><li>AIの利用料<small>学習に使わない法人向けAPI</small></li><li>サポート<small>チャットで平日10〜18時</small></li></ul>
-      <div class="ctas" style="margin-top:28px"><a class="btn b-gold arw" style="width:100%" href="#form">無料資料を<wbr>受け取る</a></div>
-    </div>
+  <span class="en">Price</span>
+  <h2>秘書を<wbr>一人<wbr>雇う<wbr>費用の、<br><em>6分の1以下。</em></h2>
+  <div class="bars">
+    <div class="br o"><span>秘書を一人雇う</span><i></i><b>月30万円〜</b></div>
+    <div class="br me"><span>AUTON 社長AI</span><i></i><b>月5万円</b></div>
+    <small>※秘書の費用は、給与・社会保険などを含む当社の目安です。社長AIは税別・別途初期費用・12か月契約。AIの利用料とサポートは月額に含みます。</small>
   </div>
-  <div class="pd pd2"><h3>人数を増やす場合</h3><dl>
-        <div><dt>使う<wbr>方の<wbr>追加</dt><dd>5万円／人</dd><small>役員・部長など、<wbr>社長と<wbr>同じように<wbr>使う<wbr>方<wbr>（別途初期費用）</small></div>
-        <div><dt>指示を<wbr>受けるだけの<wbr>方</dt><dd>10名まで<wbr>無料</dd><small>11人目から<wbr>5名ごとに<wbr>月1万円</small></div>
-      </dl></div>
-  <p class="fine">※金額は<wbr>すべて<wbr>税別です。<wbr>※ご契約月の<wbr>翌月に<wbr>初期設定・試運転<wbr>（月額なし）、<wbr>翌々<wbr>月1日から<wbr>利用開始・月額と<wbr>12か<wbr>月契約が<wbr>始まります<wbr>（例：12月契約→1月に<wbr>初期設定・試運転→2月1日開始）。<wbr>当社都合で<wbr>初期設定が<wbr>延びた<wbr>場合は、<wbr>開始日も<wbr>後ろに<wbr>ずらします。<wbr>※2027年1月31日までの<wbr>お申込みが<wbr>対象です。<wbr>無料は<wbr>利用開始月の<wbr>月額のみで、<wbr>初期費用は<wbr>かかります。<wbr>無料の<wbr>月も<wbr>12か<wbr>月の<wbr>契約に<wbr>含みます。<wbr>※Web会議ツールの<wbr>有料プラン代は<wbr>含みません。</p>
-</div></section>
-
-<section class="sec" id="safe"><div class="w">
-  <span class="en">Security</span>
-  <h2>社長の<wbr>連絡を<wbr>預かるから、<br><em>預かり方を<wbr>決めています。</em></h2>
-  <div class="sf">
-    <div><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><h3>学習に<wbr>使わない<wbr>AIだけ</h3><p>Anthropic社<wbr>（米国）の<wbr>Claudeを<wbr>法人向けAPIで<wbr>使います。<wbr>入力・出力は<wbr>学習に<wbr>使われず、<wbr>原則30日以内に<wbr>削除されます。</p></div>
-    <div><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l16-8-6 16-2.5-6.5z"/></svg><h3>送信は<wbr>必ず<wbr>社長の<wbr>確認後</h3><p>AIが<wbr>作るのは<wbr>下書きまで。<wbr>社長が<wbr>「送る」を<wbr>押した<wbr>ものだけが<wbr>送られます。</p></div>
-    <div><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg><h3>扱う<wbr>範囲は<wbr>契約で<wbr>決める</h3><p>読み取る<wbr>連絡手段と<wbr>情報の<wbr>範囲は、<wbr>契約で<wbr>決めた<wbr>範囲に<wbr>限ります。</p></div>
-    <div><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10.5" width="16" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg><h3>パスワードは<wbr>預からない</h3><p>Googleの<wbr>パスワードは<wbr>預からず、<wbr>公式の<wbr>「許可する」方式で<wbr>つなぎます。</p></div>
-  </div>
-  <details class="more"><summary>その<wbr>ほかの<wbr>取り決めを<wbr>見る</summary><ul>
-    <li>当社の<wbr>担当者が<wbr>中身を<wbr>見るのは、<wbr>設定・障害対応で<wbr>お客様の<wbr>了承を<wbr>得た<wbr>ときだけです。</li>
-    <li>Googleを<wbr>お使いの<wbr>場合、<wbr>記録は<wbr>お客様の<wbr>Googleの<wbr>中に<wbr>置き、<wbr>当社の<wbr>サーバーには<wbr>保存しません。</li>
-    <li>解約日に<wbr>AIの<wbr>接続を<wbr>止め、<wbr>接続用の<wbr>鍵を<wbr>無効に<wbr>します。<wbr>記録は<wbr>お手元に<wbr>残ります。</li>
-    <li>漏えいが<wbr>判明した<wbr>時点で<wbr>速やかに<wbr>ご報告し、<wbr>原因の<wbr>調査と<wbr>再発防止を<wbr>行います。</li>
-    <li>Microsoft 365中心の<wbr>会社など、<wbr>Googleを<wbr>お使いでない<wbr>場合の<wbr>保存先は<wbr>導入時に<wbr>ご相談ください。<wbr>賠償の<wbr>範囲は<wbr>契約で<wbr>定めます。</li>
-  </ul></details>
-
-  <div class="stepsf">
-    <div><small>お申込み月</small><h4>無料相談・<wbr>お申込み</h4><p>オンライン30分。<wbr>今の<wbr>連絡手段を<wbr>お聞きします。</p></div>
-    <div><small>翌月</small><h4>初期設定・試運転</h4><p>接続と<wbr>人物リストの<wbr>設定は<wbr>当社が<wbr>行います<wbr>（月額なし）。</p></div>
-    <div><small>翌々月1日</small><h4>利用開始</h4><p>毎朝・毎日・毎晩の<wbr>流れで<wbr>使い始めます。</p></div>
-    <div><small>以後</small><h4>使いながら<wbr>調整</h4><p>拾い方・届け方を<wbr>社長に<wbr>合わせて<wbr>直します。</p></div>
-  </div>
-
-  <div class="faq" id="faq">
-    <h3>よくある<br class="pcb">質問</h3>
-    <div>
-      <details><summary>社長は<wbr>何を<wbr>すればいいですか？</summary><p>アプリを<wbr>開くだけです。<wbr>今日やる<wbr>ことは<wbr>「今日」に、<wbr>確認が<wbr>要る<wbr>ものは<wbr>「確認」に<wbr>並びます。</p></details>
-      <details><summary>社員も<wbr>ツールを<wbr>覚える<wbr>必要は<wbr>ありますか？</summary><p>ありません。<wbr>使うのは<wbr>社長お一人です。<wbr>社員の<wbr>方は<wbr>これまで<wbr>どおりの<wbr>連絡手段で<wbr>仕事を<wbr>します。</p></details>
-      <details><summary>役員や<wbr>部長も<wbr>使えますか？</summary><p>使えます。<wbr>役員・部長など<wbr>社長と<wbr>同じように<wbr>使う方は、<wbr>1人月5万円<wbr>（税別、<wbr>別途初期費用）で<wbr>追加できます。<wbr>指示を<wbr>受けるだけの<wbr>方は<wbr>10名まで<wbr>無料です。</p></details>
-      <details><summary>LINE以外の<wbr>チャットでも<wbr>使えますか？</summary><p>使えます。<wbr>Chatwork・Slack・Teams・Google Chat・LINE WORKSなど、<wbr>普段<wbr>お使いの<wbr>チャットと<wbr>つなぎます。</p></details>
-      <details><summary>対面の<wbr>会議や<wbr>商談も<wbr>拾えますか？</summary><p>録音や、<wbr>Zoom・Meet・Teamsの<wbr>記録から<wbr>文字起こしを<wbr>して<wbr>拾います。</p></details>
-      <details><summary>個人の<wbr>LINEの<wbr>トークも<wbr>読みますか？</summary><p>読みません。<wbr>公式LINEへの<wbr>転送と、<wbr>公式LINEを<wbr>招待した<wbr>グループから<wbr>拾います。</p></details>
-    </div>
-  </div>
-</div></section>
-
-<section class="sec lt" id="form"><div class="w">
-<span class="en">Free PDF</span>
-<h2>まずは<wbr>資料で、<br><em>確かめてください。</em></h2>
-<p class="fsub">「忙しい社長の毎日、AIに任せる10の仕事」（PDF）をメールでお送りします。<br/>30分の無料相談では、<b class="u">社長専用『AIに渡せる仕事シート』</b>をその場で一緒につくります。</p>
-<form class="adf" id="adform" novalidate="">
-<label><span class="lb">会社名<b>必須</b></span><input autocomplete="organization" name="company" required=""/></label>
-<label><span class="lb">お名前<b>必須</b></span><input autocomplete="name" name="name" required=""/></label>
-<label><span class="lb">役職<b>必須</b></span><select name="role" required=""><option value="">選んでください</option><option>代表取締役・社長</option><option>取締役・役員</option><option>部長・管理職</option><option>その他</option></select></label>
-<label><span class="lb">メールアドレス<b>必須</b></span><input autocomplete="email" name="email" required="" type="email"/></label>
-<label><span class="lb">電話番号<b>必須</b></span><input autocomplete="tel" name="tel" required="" type="tel"/></label>
-<label><span class="lb">年商<b>必須</b></span><select name="revenue" required=""><option value="">選んでください</option><option>1億円未満</option><option>1〜3億円</option><option>3〜5億円</option><option>5〜20億円</option><option>20億円以上</option></select></label>
-<label><span class="lb">社内の指示は、主にどこで出していますか<b>必須</b></span><select name="channel" required=""><option value="">選んでください</option><option>LINE</option><option>チャット（Chatwork・Slack・Teamsなど）</option><option>メール</option><option>口頭・電話が中心</option></select></label>
-<fieldset><legend>ご希望<b>必須</b></legend>
-<label class="rd"><input checked="" name="want" required="" type="radio" value="資料のみ"/>資料だけ受け取る</label>
-<label class="rd"><input name="want" type="radio" value="資料＋相談"/>資料を受け取り、30分の無料相談も予約する</label>
-</fieldset>
-<p class="agree">送信いただいた情報は、資料の送付とご連絡にのみ使います。<a href="../../privacy.html" rel="noopener" target="_blank">プライバシーポリシー</a></p>
-<p class="err" hidden="" id="aderr">未入力の項目があります。</p>
-<button class="btn b-gold arw" id="adsend" type="submit">無料で受け取る</button>
-</form>
+  <p class="cpn" data-cp="on"><b>1月末までのお申込み限定</b>　利用開始月の月額無料<small>（2027年1月31日までのお申込みが対象。初期費用はかかります）</small></p>
+  <div class="ctas dctas"><a class="btn b-gold arw" href="#form">無料資料を<wbr>受け取る</a></div>
+  <p class="cl2">資料を読んで気になったら、<a href="https://calendar.app.google/yqqunZe4autxdJMt8" target="_blank" rel="noopener">30分の無料相談</a>もできます。</p>
 </div></section>
 
 <footer class="ft"><a href="/">株式会社UNLOCK ON</a><a href="/auton-shacho-ai/">AUTON 社長AI</a><a href="/privacy.html">プライバシーポリシー</a><br>© 2026 UNLOCK ON</footer>
 
-<div class="spb" id="spb"><a class="btn b-gold" href="#form">無料資料を受け取る</a><a class="btn b-ghost" href="https://calendar.app.google/yqqunZe4autxdJMt8" target="_blank" rel="noopener">無料相談</a></div>
-<script>window.UO_FV="v2";document.documentElement.setAttribute("data-fv","v2");</script>
+<div class="spb" id="spb"><a class="btn b-gold" href="#form" style="flex:1">無料資料を受け取る（30秒）</a></div>
+<script>window.UO_FV="v3";document.documentElement.setAttribute("data-fv","v3");</script>
 <script>/* 1月末までのお申込み限定キャンペーン：2027/2/1 0:00（日本時間）に限定の表示を自動で消す */(function(){var END=Date.now()>=Date.parse("2027-02-01T00:00:00+09:00");if(!END)return;document.documentElement.classList.add("cp-end");document.querySelectorAll("[data-cp=on]").forEach(function(e){e.hidden=true;e.style.display="none"});document.querySelectorAll("[data-cp=off]").forEach(function(e){e.hidden=false})})();</script>
 <script>
 (function(){var h=document.getElementById('hd');function f(){h.classList.toggle('sc',window.scrollY>20)}f();addEventListener('scroll',f,{passive:true});
 var b=document.getElementById('spb'),t=document.querySelector('#top .ctas');if(!b||!t||!('IntersectionObserver' in window))return;
 new IntersectionObserver(function(e){b.classList.toggle('on',!e[0].isIntersecting&&e[0].boundingClientRect.top<0)}).observe(t);})();
 </script>
+<script>/* LINE友だち追加URLを入れると、LINEボタンが表示されメインになる */(function(){var LINE_URL='';if(!LINE_URL)return;document.querySelectorAll('[data-line]').forEach(function(a){a.href=LINE_URL;a.target='_blank';a.rel='noopener';a.hidden=false;a.addEventListener('click',function(){if(window.fbq)fbq('track','Lead',{content_name:'LINE追加'});if(window.gtag)gtag('event','line_click',{fv:window.UO_FV});});});document.querySelectorAll('[data-line-box]').forEach(function(b){b.hidden=false});})();</script>
 </body>
 </html>
