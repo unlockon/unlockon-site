@@ -147,8 +147,17 @@ html body .fvr.doc .dtag.pz.pz.pz.pz{-webkit-text-stroke:1px #F7D98A}html body .
 /* 12/28 短いLP（見出し＝広告・3項目フォームを2画面目）*/
 .fv h1 em{white-space:nowrap}
 .fvk{font-size:22px!important;font-weight:900;color:var(--ink);margin-top:14px!important}
-.fvk b{color:#C8323E;font-size:1.35em}.fvk small{display:block;font-size:12px;font-weight:500;color:var(--sub);margin-top:2px}
+.fvk b{color:#C8323E;font-size:1.35em}.fvk small{display:block;font-size:12px;font-weight:500;color:var(--sub);margin-top:-6px;line-height:1.3}
+.chs{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:24px 0 14px}.chs i{font-style:normal;line-height:1.3;display:inline-flex;align-items:center;gap:4px;background:color-mix(in srgb,var(--c) 12%,#fff);color:var(--c);font-weight:800;font-size:13px;padding:6px 11px 6px 9px;border-radius:999px}.chs svg{width:16px;height:16px;fill:none;stroke:var(--c);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}.chs{gap:6px!important;flex-wrap:nowrap!important}
+.fvs{font-size:17px!important;color:var(--ink)!important;font-weight:500;line-height:1.7!important}.fvs b{display:block;font-weight:900;font-size:1.15em;color:var(--navy2);background:linear-gradient(transparent 72%,#E8505B 72%,#E8505B 94%,transparent 94%);display:inline}
 [hidden]{display:none!important}
+/* 12/28 札をLPのトンマナに（明朝・キラキラ・クリスマス柄をやめる）*/
+html body .fvr.doc .dtag.pz.pz.pz.pz.pz{background:#C8323E!important;color:#fff!important;border:none!important;box-shadow:0 10px 24px rgba(200,50,62,.28)!important;text-shadow:none!important;-webkit-text-stroke:0!important;font-family:'Noto Sans JP',sans-serif!important;font-weight:900!important;letter-spacing:.02em!important;border-radius:999px!important}
+html body .fvr.doc .dtag.pz.pz.pz.pz.pz:before,html body .fvr.doc .dtag.pz.pz.pz.pz.pz .sc{display:none!important}
+html body .fvr.doc .dtag.pz.pz.pz.pz.pz .gf{color:#fff!important}
+html body .fvr.doc .dtag.pz.pz.pz.pz.pz b{font-family:'Noto Sans JP',sans-serif!important;color:#FFE9A0!important;-webkit-text-stroke:0!important;font-weight:700!important;letter-spacing:.02em!important}
+
+.fv .ctas p.easy{display:flex;align-items:center;justify-content:flex-start;width:fit-content;margin:10px auto 0!important;font-size:15px!important;font-weight:700;color:var(--navy2)!important;background:none;border:0;padding:0}.fv .ctas p.easy:before{content:"";flex:none;width:20px;height:20px;border-radius:50%;margin-right:6px;background:#2F8F5B url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27 fill=%27none%27 stroke=%27%23fff%27 stroke-width=%273.5%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27%3E%3Cpath d=%27M6 12.5l4 4 8-9%27/%3E%3C/svg%3E") center/14px no-repeat}.fv .ctas p.easy b{font-weight:900}.easyw{display:grid;justify-content:center;gap:2px;margin-top:2px}.fv .ctas .easyw p.easy{margin:0!important}.fv .ctas{text-align:center}
 .b-line{background:#06C755!important;color:#fff!important;border-color:#06C755!important}
 .lnb{max-width:640px;margin:0 auto 20px;text-align:center}.lnb .btn{width:100%;justify-content:center;padding:20px;font-size:17px}.lnb p{margin:10px 0 0;color:var(--sub);font-size:13px}
 #price h2,#price .en{text-align:center}#price .en{display:flex;justify-content:center}
@@ -157,7 +166,7 @@ html body .fvr.doc .dtag.pz.pz.pz.pz{-webkit-text-stroke:1px #F7D98A}html body .
 .cpn b{color:#FFD25E}.cpn small{display:block;font-size:12px;opacity:.8}
 .cl2{text-align:center;color:var(--sub);font-size:14px;margin-top:18px}.cl2 a{color:var(--navy2);font-weight:700}
 #form{padding-top:56px!important}
-@media(max-width:760px){.fv h1 em{font-size:.86em}.fvk{font-size:19px!important}.fvr.doc{padding:20px 18px 24px!important}#form{padding-top:40px!important}.fv .ctas p{font-size:12px}}
+@media(max-width:760px){.fv h1 em{font-size:.76em}.fvk{font-size:19px!important}.fvr.doc{padding:20px 18px 24px!important}#form{padding-top:40px!important}.fv .ctas p{font-size:12px}}
 </style>
 <script>
 (function(){var q=new URLSearchParams(location.search).get('season');var d=new Date(Date.now()+9*36e5),m=d.getUTCMonth()+1,day=d.getUTCDate();
@@ -176,13 +185,14 @@ var s=q||((m===12&&day<=25)?'xmas':((m===12&&day>=26)||(m===1&&day<=15))?'ny':''
 <section class="fv" id="top"><div class="w">
   <div class="fvl">
     <p class="tag2">社長専用<wbr>AIエージェント<wbr>アプリ</p>
-    <h1><span class="nw">社長の業務を、</span><br><em>月30〜50時間<br>減らす。</em></h1>
+    <h1><span class="nw">社長の業務を、</span><br><em>月30〜50時間<br>減らす</em></h1>
     <p class="ld fvk">それが、<wbr><b>月額5万円</b>。<small>（税別・当社試算）</small></p>
-    <p class="ld">会議・LINE・メール・チャットで<wbr>社長が言ったことを、<wbr>AIが拾って、<wbr>終わるまで追いかけます。</p>
+    <p class="ld fvs"><span class="chs"><i style="--c:#3F4C7A"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.4"/><path d="M16 14.2c2.8.3 5 2.6 5 5.8"/></svg>会議</i><i style="--c:#06A848"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16a1.5 1.5 0 0 1 1.5 1.5v10A1.5 1.5 0 0 1 20 18H9l-5 3.5V6.5A1.5 1.5 0 0 1 4 5z"/><path d="M8 10h8M8 13.5h5"/></svg>LINE</i><i style="--c:#2C5CA8"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M3 7l9 6 9-6"/></svg>メール</i><i style="--c:#6655D6"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16a1.5 1.5 0 0 1 1.5 1.5v10A1.5 1.5 0 0 1 20 18H9l-5 3.5V6.5A1.5 1.5 0 0 1 4 5z"/></svg>チャット</i></span>社長が言ったことを、<wbr><b>AIが拾って、<wbr>終わるまで追いかける。</b></p>
     <div class="ctas">
       <a class="btn b-line arw" data-line hidden href="#">LINEで<wbr>無料資料を<wbr>受け取る</a>
       <a class="btn b-gold arw" href="#form">無料資料を<wbr>受け取る</a>
-      <p>入力は<wbr>3項目・<wbr>30秒<wbr>で終わります</p>
+      <div class="easyw"><p class="easy"><b>入力は3項目</b>・<b>30秒</b>で終わります</p>
+      <p class="easy"><b>電話番号は不要</b>・<b>営業電話はしません</b></p></div>
     </div>
   </div>
   <div class="fvr doc">
@@ -194,7 +204,7 @@ var s=q||((m===12&&day<=25)?'xmas':((m===12&&day>=26)||(m===1&&day<=15))?'ny':''
 <section class="sec lt" id="form"><div class="w">
 <span class="en">Free PDF</span>
 <h2>まずは<wbr>資料で、<wbr><em>確かめてください。</em></h2>
-<p class="fsub">「忙しい社長の毎日、AIに任せる10の仕事」（PDF・全11ページ）を、すぐにメールでお送りします。<br>営業の電話はしません。</p>
+<p class="fsub">「忙しい社長の毎日、AIに任せる10の仕事」（PDF・全11ページ）を、すぐにメールでお送りします。<br><b>電話番号は不要で、営業電話もしません。</b></p>
 <div class="lnb" data-line-box hidden><a class="btn b-line arw" data-line href="#">LINEで<wbr>受け取る<wbr>（友だち追加だけ）</a><p>メールで受け取る方は、下のフォームへ</p></div>
 <form class="adf" id="adform" novalidate="">
 <label><span class="lb">会社名<b>必須</b></span><input autocomplete="organization" name="company" required=""/></label>
