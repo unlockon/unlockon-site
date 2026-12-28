@@ -148,7 +148,16 @@ html body .fvr.doc .dtag.pz.pz.pz.pz{-webkit-text-stroke:1px #F7D98A}html body .
 .fv h1 em{white-space:nowrap}
 .fvk{font-size:22px!important;font-weight:900;color:var(--ink);margin-top:14px!important}
 .fvk b{color:#C8323E;font-size:1.35em}.fvk small{display:block;font-size:12px;font-weight:500;color:var(--sub);margin-top:2px}
+.chs{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:4px 0 12px}.chs i{font-style:normal;line-height:1.3;background:#fff;border:1.5px solid var(--navy2);color:var(--navy2);font-weight:800;font-size:14px;padding:6px 14px;border-radius:999px}
+.fvs{font-size:17px!important;color:var(--ink)!important;font-weight:500;line-height:1.7!important}.fvs b{display:block;font-weight:900;font-size:1.15em;color:var(--navy2);background:linear-gradient(transparent 62%,#FFE9A0 62%);display:inline}
 [hidden]{display:none!important}
+/* 12/28 札をLPのトンマナに（明朝・キラキラ・クリスマス柄をやめる）*/
+html body .fvr.doc .dtag.pz.pz.pz.pz.pz{background:var(--navy2)!important;color:#fff!important;border:none!important;box-shadow:0 10px 24px rgba(19,36,74,.22)!important;text-shadow:none!important;-webkit-text-stroke:0!important;font-family:'Noto Sans JP',sans-serif!important;font-weight:900!important;letter-spacing:.02em!important;border-radius:999px!important}
+html body .fvr.doc .dtag.pz.pz.pz.pz.pz:before,html body .fvr.doc .dtag.pz.pz.pz.pz.pz .sc{display:none!important}
+html body .fvr.doc .dtag.pz.pz.pz.pz.pz .gf{color:#FFD25E!important}
+html body .fvr.doc .dtag.pz.pz.pz.pz.pz b{font-family:'Noto Sans JP',sans-serif!important;color:#FFD25E!important;-webkit-text-stroke:0!important;font-weight:700!important;letter-spacing:.02em!important}
+
+.fv .ctas p.easy{display:flex;align-items:center;justify-content:center;width:fit-content;margin:14px auto 0!important;font-size:15px!important;font-weight:700;color:var(--navy2)!important;background:#fff;border:1.5px solid #CBD3E1;border-radius:999px;padding:6px 16px}.fv .ctas p.easy:before{content:"✓";color:#fff;background:#2F8F5B;border-radius:50%;width:18px;height:18px;font-size:12px;display:inline-grid;place-items:center;margin-right:4px}.fv .ctas p.easy b{font-weight:900}.fv .ctas{text-align:center}
 .b-line{background:#06C755!important;color:#fff!important;border-color:#06C755!important}
 .lnb{max-width:640px;margin:0 auto 20px;text-align:center}.lnb .btn{width:100%;justify-content:center;padding:20px;font-size:17px}.lnb p{margin:10px 0 0;color:var(--sub);font-size:13px}
 #price h2,#price .en{text-align:center}#price .en{display:flex;justify-content:center}
@@ -178,11 +187,11 @@ var s=q||((m===12&&day<=25)?'xmas':((m===12&&day>=26)||(m===1&&day<=15))?'ny':''
     <p class="tag2">社長専用<wbr>AIエージェント<wbr>アプリ</p>
     <h1><span class="nw">社長の業務を、</span><br><em>月30〜50時間<br>減らす。</em></h1>
     <p class="ld fvk">それが、<wbr><b>月額5万円</b>。<small>（税別・当社試算）</small></p>
-    <p class="ld">会議・LINE・メール・チャットで<wbr>社長が言ったことを、<wbr>AIが拾って、<wbr>終わるまで追いかけます。</p>
+    <p class="ld fvs"><span class="chs"><i>会議</i><i>LINE</i><i>メール</i><i>チャット</i></span>社長が言ったことを、<wbr><b>AIが拾って、<wbr>終わるまで追いかける。</b></p>
     <div class="ctas">
       <a class="btn b-line arw" data-line hidden href="#">LINEで<wbr>無料資料を<wbr>受け取る</a>
       <a class="btn b-gold arw" href="#form">無料資料を<wbr>受け取る</a>
-      <p>入力は<wbr>3項目・<wbr>30秒<wbr>で終わります</p>
+      <p class="easy"><b>入力は3項目</b>・<b>30秒</b>で終わります</p>
     </div>
   </div>
   <div class="fvr doc">
