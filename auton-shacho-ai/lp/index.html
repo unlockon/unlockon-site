@@ -264,6 +264,6 @@ var s=q||((m===12&&day<=25)?'xmas':((m===12&&day>=26)||(m===1&&day<=15))?'ny':''
 var b=document.getElementById('spb'),t=document.querySelector('#top .ctas');if(!b||!t||!('IntersectionObserver' in window))return;
 new IntersectionObserver(function(e){b.classList.toggle('on',!e[0].isIntersecting&&e[0].boundingClientRect.top<0)}).observe(t);})();
 </script>
-<script>/* LINE友だち追加URLを入れると、LINEボタンが表示されメインになる */(function(){var LINE_URL='';if(!LINE_URL)return;document.querySelectorAll('[data-line]').forEach(function(a){a.href=LINE_URL;a.target='_blank';a.rel='noopener';a.hidden=false;a.addEventListener('click',function(){if(window.fbq)fbq('track','Lead',{content_name:'LINE追加'});if(window.gtag)gtag('event','line_click',{fv:window.UO_FV});});});document.querySelectorAll('[data-line-box]').forEach(function(b){b.hidden=false});})();</script>
+<script>/* LINE友だち追加URLを入れると、LINEボタンが表示されメインになる */(function(){var LINE_URL='https://line.me/R/ti/p/@000bjqid';if(!LINE_URL)return;document.querySelectorAll('[data-line]').forEach(function(a){a.href=LINE_URL;a.target='_blank';a.rel='noopener';a.hidden=false;a.addEventListener('click',function(){if(window.fbq)fbq('track','Lead',{content_name:'LINE追加'});if(window.gtag)gtag('event','line_click',{fv:window.UO_FV});});});document.querySelectorAll('[data-line-box]').forEach(function(b){b.hidden=false});})();</script>
 </body>
 </html>
